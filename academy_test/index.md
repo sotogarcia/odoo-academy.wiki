@@ -1,6 +1,19 @@
 # Tests
 
+Esta guía está pensada para ayudarte a comprender y gestionar todos los 
+aspectos relacionados con el módulo de creación y administración de tests 
+dentro de Odoo. Desde el manejo básico de preguntas hasta la gestión en masa 
+mediante asistentes, aquí encontrarás explicaciones claras y 
+procedimientos paso a paso para optimizar tu trabajo diario con evaluaciones.
+
 ## El uso diario 
+
+En esta sección se abordan las acciones más habituales que realizarás al 
+trabajar con preguntas, tests y plantillas. Aprenderás cómo localizar, crear y 
+modificar ítems, así como utilizar los asistentes diseñados para facilitar 
+tareas repetitivas, como la importación de preguntas o la generación de nuevos 
+exámenes. El objetivo es ayudarte a manejar con fluidez las herramientas del 
+día a día.
 
 - [Las preguntas](questions.md)
 	- Localizar
@@ -37,6 +50,13 @@
 	- Indicar los criterios sobre la marcha
 
 ## Consideraciones
+
+Además de las tareas operativas, existen elementos estructurales y de gestión 
+que es importante tener en cuenta para un uso eficiente de la plataforma. Esta 
+sección cubre la organización de la información (temas, versiones, niveles de 
+dificultad, etc.), la gestión de permisos entre usuarios y el sistema de 
+mensajería y recordatorios que facilita el trabajo colaborativo y el 
+seguimiento de tareas pendientes.
 
 - [La estructura de la información](information-structure.md)
 	- Los temas
