@@ -15,7 +15,7 @@ tareas repetitivas, como la importación de preguntas o la generación de nuevos
 exámenes. El objetivo es ayudarte a manejar con fluidez las herramientas del 
 día a día.
 
-- [**Las preguntas**](questions.md)
+- [**Las preguntas**](questions)
 	- [Localizar](questions.md#localizar)
 	- [Crear](questions.md#crear)
 	- [Modificar](questions.md#modificar)
@@ -23,29 +23,29 @@ día a día.
 	- [Estados](questions.md#estados)
 	- [Eliminar](questions.md#eliminar)
 	- [Propiedad intelectual](questions.md#propiedad-intelectual)
-- [**Asistente para importar preguntas**](import-wizard.md)
+- [**Asistente para importar preguntas**](import-wizard)
 	- Estructura del archivo para importación
     - Pasos del asistente
-- [**Categorización**](categorization.md)
+- [**Categorización**](categorization)
 	- Categorizar una pregunta
 	- Vista de Categoriación manual
 	- Actualización de temas
-- [**Asistente para categorización masiva**](bulk-categorization-wizard.md)
+- [**Asistente para categorización masiva**](bulk-categorization-wizard)
 	- Requisitos
     - Pasos del asistente
-- [**Los test**](tests.md)
+- [**Los test**](tests)
 	- Localizar
 	- Crear
 	- Modificar
 	- Archivar/Desarchivar
 	- Eliminar
-- [**Las plantillas**](templates.md)
+- [**Las plantillas**](templates)
 	- Localizar
 	- Crear
 	- Modificar
 	- Archivar/Desarchivar
 	- Eliminar
-- [**Asistente para la creación de test**](test-creation-wizard.md)
+- [**Asistente para la creación de test**](test-creation-wizard)
 	- Pasos del asistente
 	- Usar una plantilla existente
 	- Indicar los criterios sobre la marcha
@@ -56,7 +56,7 @@ En esta sección se describe el funcionamiento del sistema de impugnaciones,
 una herramienta clave para garantizar la atencuión al alumnado y la mejora 
 continua en la elaboración de preguntas para test.
 
-- [**Las impugnaciones**](impugnments.md)
+- [**Las impugnaciones**](impugnments)
     - ¿Cómo se generan?
 	- Sus estados
 	- Localizar
@@ -74,16 +74,16 @@ dificultad, etc.), la gestión de permisos entre usuarios y el sistema de
 mensajería y recordatorios que facilita el trabajo colaborativo y el 
 seguimiento de tareas pendientes.
 
-- [**La estructura de la información**](information-structure.md)
+- [**La estructura de la información**](information-structure)
 	- Los temas
 	- Las versiones
 	- Las categorías
 	- Los niveles de dificultad
 	- Las etiquetas
-- [**Los permisos**](permissions.md)
+- [**Los permisos**](permissions)
 	- Titular
 	- Delegar
-- [**Mensajería**](messaging.md)
+- [**Mensajería**](messaging)
 	- Mensajería interna
 	- Recordatorios de categoriación
 	- Recordatorios de revisión pendiente
