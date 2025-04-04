@@ -16,12 +16,13 @@ exámenes. El objetivo es ayudarte a manejar con fluidez las herramientas del
 día a día.
 
 - [**Las preguntas**](questions.md)
-	- Localizar
-	- Crear
-	- Modificar
-	- Editar como texto
-	- Archivar/Desarchivar
-	- Eliminar
+	- [Localizar](questions.md#localizar)
+	- [Crear](questions.md#crear)
+	- [Modificar](questions.md#modificar)
+	- [Editar como texto](questions.md#editar-como-texto)
+	- [Estados](questions.md#estados)
+	- [Eliminar](questions.md#eliminar)
+	- [Propiedad intelectual](questions.md#propiedad-intelectual)
 - [**Asistente para importar preguntas**](import-wizard.md)
 	- Estructura del archivo para importación
     - Pasos del asistente
