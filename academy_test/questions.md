@@ -37,6 +37,9 @@
 
 > Indicar que se pueden modificar masivamente como texto
 
+> Explicar la estructura del contenido. Es la misma que para el asistente de 
+> importación, por lo que quizá convenga ponerla en una página aparte.
+
 ## Estados
 
 > Borrador/Lista
