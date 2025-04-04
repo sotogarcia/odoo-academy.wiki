@@ -15,39 +15,54 @@ tareas repetitivas, como la importación de preguntas o la generación de nuevos
 exámenes. El objetivo es ayudarte a manejar con fluidez las herramientas del 
 día a día.
 
-- [Las preguntas](questions.md)
+- [**Las preguntas**](questions.md)
 	- Localizar
 	- Crear
 	- Modificar
 	- Editar como texto
 	- Archivar/Desarchivar
 	- Eliminar
-- [Asistente para importar preguntas](import-wizard.md)
+- [**Asistente para importar preguntas**](import-wizard.md)
 	- Estructura del archivo para importación
     - Pasos del asistente
-- [Categorización](categorization.md)
+- [**Categorización**](categorization.md)
 	- Categorizar una pregunta
 	- Vista de Categoriación manual
 	- Actualización de temas
-- [Asistente para categorización masiva](bulk-categorization-wizard.md)
+- [**Asistente para categorización masiva**](bulk-categorization-wizard.md)
 	- Requisitos
     - Pasos del asistente
-- [Los test](tests.md)
+- [**Los test**](tests.md)
 	- Localizar
 	- Crear
 	- Modificar
 	- Archivar/Desarchivar
 	- Eliminar
-- [Las plantillas](templates.md)
+- [**Las plantillas**](templates.md)
 	- Localizar
 	- Crear
 	- Modificar
 	- Archivar/Desarchivar
 	- Eliminar
-- [Asistente para la creación de test](test-creation-wizard.md)
+- [**Asistente para la creación de test**](test-creation-wizard.md)
 	- Pasos del asistente
 	- Usar una plantilla existente
 	- Indicar los criterios sobre la marcha
+	
+## Impugnaciones
+
+En esta sección se describe el funcionamiento del sistema de impugnaciones, 
+una herramienta clave para garantizar la atencuión al alumnado y la mejora 
+continua en la elaboración de preguntas para test.
+
+- [**Las impugnaciones**](impugnments.md)
+    - ¿Cómo se generan?
+	- Sus estados
+	- Localizar
+	- Contestar
+	- Cerrar y/o archivar
+	- Eliminar
+- Directrices en el trato con el alumnado
 
 ## Consideraciones
 
@@ -58,17 +73,18 @@ dificultad, etc.), la gestión de permisos entre usuarios y el sistema de
 mensajería y recordatorios que facilita el trabajo colaborativo y el 
 seguimiento de tareas pendientes.
 
-- [La estructura de la información](information-structure.md)
+- [**La estructura de la información**](information-structure.md)
 	- Los temas
 	- Las versiones
 	- Las categorías
 	- Los niveles de dificultad
 	- Las etiquetas
-- [Los permisos](permissions.md)
+- [**Los permisos**](permissions.md)
 	- Titular
 	- Delegar
-- [Mensajería](messaging.md)
+- [**Mensajería**](messaging.md)
 	- Mensajería interna
 	- Recordatorios de categoriación
 	- Recordatorios de revisión pendiente
+	- Notificacione de impugnación
 	
