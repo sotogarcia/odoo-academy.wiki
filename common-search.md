@@ -49,6 +49,30 @@ Por ejemplo:
 
 La condición aplicada será:
 
+```(Estado = Abierto o Estado = En Progreso) y Responsable = Yo```
+
+Esto permite búsquedas muy precisas sin necesidad de conocimientos técnicos por parte del usuario.
+
+
+## Búsquedas avanzadas
+
+Odoo permite realizar búsquedas avanzadas mediante operadores y condiciones específicas. Esta funcionalidad resulta especialmente útil cuando es necesario localizar registros que no pueden obtenerse mediante filtros simples o predefinidos.
+
+Entre las opciones disponibles, se incluyen:
+
+- Buscar por campos que no están visibles en la vista principal.
+- Utilizar operadores como *contiene*, *no contiene*, *es igual a*, *es diferente de*, *está vacío*, *no está vacío*, entre otros.
+- Combinar condiciones con lógica **AND** o **OR**, según sea necesario.
+
+Estas búsquedas se construyen desde el menú de filtros avanzados, accediendo a la opción **Añadir filtro personalizado**, o bien a través del constructor de filtros interactivo.
+
+![Filtro personalizado](images/common-search-custom-filter.png)
+
+En el ejemplo anterior, se está creando un filtro personalizado para localizar registros cuya **Ciudad** sea igual a **Vigo** o igual a **Pontevedra**. Se han definido dos condiciones utilizando el mismo campo y operador, y se ha activado la lógica **OR** (mostrada mediante el selector circular a la izquierda).
+
+Una vez definidas las condiciones, es posible aplicar el filtro directamente o seguir añadiendo más criterios mediante el botón **Agregar condición**. Esta flexibilidad permite construir búsquedas complejas sin necesidad de escribir código o utilizar expresiones avanzadas.
+
+
 ## Agrupaciones
 
 La opción de *Agrupar por* permite organizar los registros en categorías desplegables según el valor de un campo. Es especialmente útil en vistas Kanban y Lista. Por ejemplo, se puede agrupar por estado, por responsable o por fecha.
@@ -73,15 +97,4 @@ Para guardar la búsqueda actual, se ha accedido al menú **Favoritos** y se ha 
 Las búsquedas guardadas quedan disponibles en el mismo menú para ser reutilizadas con un solo clic.
 
 ![Usar filtro guardado en favoritos](images/common-search-apply-favourite.png)
-
-## Búsquedas avanzadas
-
-Odoo permite realizar búsquedas avanzadas mediante operadores y condiciones específicas. Por ejemplo:
-
-- Buscar por campos ocultos en la vista principal.
-- Usar operadores como *contiene*, *no contiene*, *es igual a*, *es diferente de*, etc.
-- Combinar condiciones con lógica AND/OR.
-
-Estas búsquedas se construyen desde el menú de filtros avanzados o a través del constructor de búsquedas.
-
 
