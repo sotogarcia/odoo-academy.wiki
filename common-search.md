@@ -12,37 +12,21 @@ A medida que se escribe en el cuadro de búsqueda, Odoo sugiere automáticamente
 
 > **NOTA**: Es importante tener en cuenta que este tipo de búsqueda es siempre **parcial**: **no se requiere una coincidencia exacta**. Basta con que el texto introducido coincida con una parte del contenido del campo para que el registro sea incluido en los resultados.
 
-## Filtros prestablecidos
 
-Los filtros permiten restringir la visualización a los registros que cumplen ciertas condiciones. Una vista de Odoo puede incluir filtros predeterminados y siempre permite crear filtros personalizados. Entre los más comunes están:
-
-![Búsqueda empleando filtros](images/common-search-filters.png)
-
-Los filtros pueden combinarse entre sí, lo que permite afinar la búsqueda para adaptarla a necesidades específicas. Estas combinaciones también pueden guardarse como favoritas para un acceso rápido.
-
-![Búsqueda empleando filtros](images/common-search-combined-filters.png)
-
-### Lógica de combinación de filtros
-
-Cuando se seleccionan varios filtros en el cuadro de búsqueda, Odoo aplica por defecto una lógica **AND** (*y lógica*): los registros que se mostrarán deben cumplir **todas** las condiciones seleccionadas.
-
-Por ejemplo, si se selecciona el filtro "Estado: Abierto" y el filtro "Responsable: Yo", Odoo mostrará únicamente los registros que estén abiertos **y** asignados al usuario actual.
+Es decir, se mostrarán únicamente los contactos que estén marcados como individuos **y además** tengan activada la opción "Es estudiante".
 
 ### Grupos de filtros (lógica OR)
 
-Los filtros también pueden estar organizados en **grupos**, separados visualmente por líneas en el menú desplegable. Cuando se selecciona más de un filtro dentro de un mismo grupo, se aplica una lógica **OR** (*o lógica*): se mostrarán los registros que cumplan **al menos una** de las condiciones del grupo.
+Los filtros también pueden estar organizados en **grupos**, separados visualmente por líneas en el menú desplegable. Cuando se seleccionan varios filtros dentro de un mismo grupo, se aplica una lógica **OR** (*o lógica*): se mostrarán los registros que cumplan **al menos una** de las condiciones del grupo.
 
-Por ejemplo, si dentro del grupo "Estado" se seleccionan "Abierto" y "En Progreso", el resultado incluirá todos los registros que estén en estado **Abierto o En Progreso**.
+Por ejemplo, si se marcan las opciones "Clientes" y "Proveedores" dentro del grupo de tipos de contacto, se obtendrán todos aquellos registros que sean **Clientes o Proveedores**.
 
 ### Combinaciones mixtas
 
 Es posible combinar filtros de distintos grupos. En ese caso, se aplica una lógica combinada: condiciones **AND** entre grupos y **OR** dentro de un mismo grupo.
 
-Por ejemplo:
-- Grupo A: "Estado = Abierto **o** En Progreso"
-- Grupo B: "Responsable = Yo"
+Esto permite construir búsquedas muy específicas y útiles, incluso sin necesidad de conocimientos técnicos.
 
-La condición aplicada será:
 
 
 ## Agrupaciones
