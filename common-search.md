@@ -4,11 +4,13 @@ El cuadro de búsqueda de Odoo permite filtrar, agrupar y buscar entre los regis
 
 ## Búsqueda por texto libre
 
-El campo principal del cuadro de búsqueda permite realizar búsquedas rápidas introduciendo texto. Odoo buscará coincidencias en los campos configurados como relevantes para la búsqueda, como nombres, códigos u otros identificadores, según el modelo en uso.
+El campo principal del cuadro de búsqueda permite realizar búsquedas rápidas introduciendo texto. Odoo buscará coincidencias **parciales** en los campos configurados como relevantes para la búsqueda, como nombres, códigos u otros identificadores, según el modelo en uso.
 
-A medida que se escribe en el cuadro de búsqueda, Odoo sugiere automáticamente una lista de campos sobre los que se puede aplicar la misma. Al seleccionar uno de ellos (por ejemplo, haciendo clic), el sistema filtrará los registros comparando el texto introducido con los valores del campo elegido en todos los registros disponibles.
+A medida que se escribe en el cuadro de búsqueda, Odoo sugiere automáticamente una lista de campos sobre los que se puede efectuar la misma. Al seleccionar uno de ellos (por ejemplo, haciendo clic), el sistema filtrará los registros comparando el texto introducido con los valores del campo elegido en todos los registros disponibles.
 
-Es importante tener en cuenta que este tipo de búsqueda es siempre parcial: no se requiere una coincidencia exacta. Basta con que el texto introducido coincida con una parte del contenido del campo para que el registro sea incluido en los resultados.
+![Búsqueda por texto libre](images/common-search-libre-text.png)
+
+> **NOTA**: Es importante tener en cuenta que este tipo de búsqueda es siempre **parcial**: **no se requiere una coincidencia exacta**. Basta con que el texto introducido coincida con una parte del contenido del campo para que el registro sea incluido en los resultados.
 
 ## Filtros
 
