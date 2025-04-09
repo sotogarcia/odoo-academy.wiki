@@ -6,7 +6,11 @@ En Odoo, las vistas determinan cómo se muestra la información en la interfaz d
 
 La vista **Kanban** presenta los registros como tarjetas organizadas en columnas, lo que facilita una visión rápida del estado o categoría de cada elemento. Cada tarjeta puede mostrar información clave del registro, por lo que es una vista adecuada para obtener una visión preliminar de los elementos y acceder rápidamente a sus acciones más comunes.
 
+![Vista Kanban](images/common-view-kanban.png)
+
 En algunos casos, la vista Kanban puede representar flujos de trabajo visuales, como tableros de tareas o seguimiento de impugnaciones. En este tipo de situaciones es común la posibilidad de arrastrar las tarjetas de una columna a otra para actualizar su estado, facilitando así el control del progreso y la reorganización de los elementos.
+
+![Cambiando el estado](images/common-view-kanban-changing-state.png)
 
 ## Lista
 
