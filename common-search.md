@@ -53,6 +53,8 @@ La condición aplicada será:
 
 La opción de *Agrupar por* permite organizar los registros en categorías desplegables según el valor de un campo. Es especialmente útil en vistas Kanban y Lista. Por ejemplo, se puede agrupar por estado, por responsable o por fecha.
 
+![Agrupar por](images/common-search-group-by.png)
+
 Además de los grupos predeterminados, los usuarios pueden agrupar por cualquier campo disponible.
 
 ## Favoritos
