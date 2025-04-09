@@ -1,6 +1,6 @@
 # Cuadro de Búsqueda
 
-El cuadro de búsqueda de Odoo permite filtrar, agrupar y buscar entre los registros de un modelo de manera flexible y eficiente. Está disponible en la mayoría de [vistas](common-search) ([kanban](common-search#kanban), [lista](common-search#lista), [pivot](common-search#pivot), etc.), y su uso adecuado mejora significativamente la experiencia de usuario.
+El cuadro de búsqueda de Odoo permite filtrar, agrupar y buscar entre los registros de un modelo de manera flexible y eficiente. Está disponible en la mayoría de [vistas](common-views) ([kanban](common-views#kanban), [lista](common-views#lista), [pivot](common-views#pivot), etc.), y su uso adecuado mejora significativamente la experiencia de usuario.
 
 ## Búsqueda por texto libre
 
