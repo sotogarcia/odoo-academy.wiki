@@ -20,6 +20,8 @@ Los filtros permiten restringir la visualización a los registros que cumplen ci
 
 Los filtros pueden ser combinados entre sí, siendo además posible guardar estas combinaciones como favoritos.
 
+![Búsqueda empleando filtros](images/common-search-combined-filters.png)
+
 ## Agrupaciones
 
 La opción de *Agrupar por* permite organizar los registros en categorías desplegables según el valor de un campo. Es especialmente útil en vistas Kanban y Lista. Por ejemplo, se puede agrupar por estado, por responsable o por fecha.
