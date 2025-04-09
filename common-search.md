@@ -55,11 +55,24 @@ La opción de *Agrupar por* permite organizar los registros en categorías despl
 
 ![Agrupar por](images/common-search-group-by.png)
 
-Además de los grupos predeterminados, los usuarios pueden agrupar por cualquier campo disponible.
+Además de los grupos predeterminados, es posible agrupar por cualquier campo disponible.
 
 ## Favoritos
 
 El menú de favoritos permite guardar búsquedas personalizadas, incluyendo filtros y agrupaciones. Esto es muy útil para usuarios que trabajan habitualmente con un mismo conjunto de datos. También se pueden configurar como vistas por defecto.
+
+![Guardar búsqueda en favoritos](images/common-search-add-favourite.png)
+
+En el ejemplo anterior, se ha creado una búsqueda combinando un grupo de ciudades gallegas mediante condiciones **OR** (como Ferrol, Lugo, A Coruña, Ourense, Pontevedra y Vigo) junto con el filtro "Es estudiante". Esta combinación permite visualizar únicamente a estudiantes procedentes de ciudades gallegas.
+
+Para guardar la búsqueda actual, se ha accedido al menú **Favoritos** y se ha introducido el nombre **"Estudiantes ciudades gallegas"**. Al guardar, es posible:
+
+- Marcar la opción **Usar por defecto**, para que se aplique automáticamente cada vez que se acceda a esa vista.
+- Marcar la opción **Compartir con todos los usuarios**, lo que la hace visible y accesible a toda la organización.
+
+Las búsquedas guardadas quedan disponibles en el mismo menú para ser reutilizadas con un solo clic.
+
+![Usar filtro guardado en favoritos](images/common-search-apply-favourite.png)
 
 ## Búsquedas avanzadas
 
