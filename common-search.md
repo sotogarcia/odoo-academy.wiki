@@ -18,9 +18,32 @@ Los filtros permiten restringir la visualización a los registros que cumplen ci
 
 ![Búsqueda empleando filtros](images/common-search-filters.png)
 
-Los filtros pueden ser combinados entre sí, siendo además posible guardar estas combinaciones como favoritos.
+Los filtros pueden combinarse entre sí, lo que permite afinar la búsqueda para adaptarla a necesidades específicas. Estas combinaciones también pueden guardarse como favoritas para un acceso rápido.
 
 ![Búsqueda empleando filtros](images/common-search-combined-filters.png)
+
+### Lógica de combinación de filtros
+
+Cuando se seleccionan varios filtros en el cuadro de búsqueda, Odoo aplica por defecto una lógica **AND** (*y lógica*): los registros que se mostrarán deben cumplir **todas** las condiciones seleccionadas.
+
+Por ejemplo, si se selecciona el filtro "Estado: Abierto" y el filtro "Responsable: Yo", Odoo mostrará únicamente los registros que estén abiertos **y** asignados al usuario actual.
+
+### Grupos de filtros (lógica OR)
+
+Los filtros también pueden estar organizados en **grupos**, separados visualmente por líneas en el menú desplegable. Cuando se selecciona más de un filtro dentro de un mismo grupo, se aplica una lógica **OR** (*o lógica*): se mostrarán los registros que cumplan **al menos una** de las condiciones del grupo.
+
+Por ejemplo, si dentro del grupo "Estado" se seleccionan "Abierto" y "En Progreso", el resultado incluirá todos los registros que estén en estado **Abierto o En Progreso**.
+
+### Combinaciones mixtas
+
+Es posible combinar filtros de distintos grupos. En ese caso, se aplica una lógica combinada: condiciones **AND** entre grupos y **OR** dentro de un mismo grupo.
+
+Por ejemplo:
+- Grupo A: "Estado = Abierto **o** En Progreso"
+- Grupo B: "Responsable = Yo"
+
+La condición aplicada será:
+
 
 ## Agrupaciones
 
