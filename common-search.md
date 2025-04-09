@@ -12,9 +12,11 @@ A medida que se escribe en el cuadro de búsqueda, Odoo sugiere automáticamente
 
 > **NOTA**: Es importante tener en cuenta que este tipo de búsqueda es siempre **parcial**: **no se requiere una coincidencia exacta**. Basta con que el texto introducido coincida con una parte del contenido del campo para que el registro sea incluido en los resultados.
 
-## Filtros
+## Filtros prestablecidos
 
 Los filtros permiten restringir la visualización a los registros que cumplen ciertas condiciones. Una vista de Odoo puede incluir filtros predeterminados y siempre permite crear filtros personalizados. Entre los más comunes están:
+
+![Búsqueda empleando filtros](images/common-search-filters.png)
 
 Los filtros pueden ser combinados entre sí, siendo además posible guardar estas combinaciones como favoritos.
 
