@@ -24,7 +24,7 @@ Los filtros pueden combinarse entre sí, lo que permite afinar la búsqueda para
 
 Cuando se seleccionan varios filtros en el cuadro de búsqueda, Odoo aplica por defecto una lógica **AND** (*y lógica*): los registros que se mostrarán deben cumplir **todas** las condiciones seleccionadas.
 
-![Búsqueda empleando filtros](images/common-search-and-combined-filters.png)
+![Lógica AND](images/common-search-and-combined-filters.png)
 
 Por ejemplo, en la imagen anterior se han activado los filtros **"Individuos"** y **"Es estudiante"**. Esto significa que Odoo mostrará únicamente los registros que cumplan ambas condiciones simultáneamente:
 
@@ -34,7 +34,7 @@ Los filtros también pueden estar organizados en **grupos**, separados visualmen
 
 Por ejemplo, si dentro del grupo "Estado" se seleccionan "Abierto" y "En Progreso", el resultado incluirá todos los registros que estén en estado **Abierto o En Progreso**.
 
-![Búsqueda empleando filtros](images/common-search-and-combined-filters.png)
+![Lógica OR](images/common-search-or-combined-filters.png)
 
 Por ejemplo, en la imagen anterior se han activado los filtros **"Clientes"** y **"Proveedores"** y ambos pertenecen al mismo grupo, es decir, están situados entre las mismas líneas transversales del menú. Esto significa que Odoo mostrará tanto los registros que cumplan una condición como los que cumplan la otra.
 
