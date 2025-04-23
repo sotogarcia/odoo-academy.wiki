@@ -57,13 +57,13 @@ Esta es la vista principal para la creación y modificación individual de pregu
 
 > Para más información puede consultar el documento sobre vistas en Odoo [Vistas](common-views#formulario)
 
-### Filtros disponibles
+### Filtros predefinidos
 
 El sistema incorpora una serie de filtros predefinidos que facilitan la localización de preguntas según distintos criterios. Estos filtros permiten acotar la búsqueda de forma rápida y eficiente, mostrando solo los registros relevantes según el contexto de uso.
 
 ![FP](images/academy-tets-questions-predefined-filters.png)
 
-Los filtros disponibles habitualmente son los siguientes:
+Los filtros predefinidos habitualmente son los siguientes:
 
 - **Todas las preguntas disponibles**: muestra el banco completo de preguntas cuyo estado es «Lista» y que no dependen de otras preguntas.
 - **Mis preguntas**: restringe los resultados a aquellas preguntas cuya responsabilidad recae sobre la persona usuaria actual.
@@ -74,7 +74,32 @@ Los filtros disponibles habitualmente son los siguientes:
 - **Preguntas para revisar**: muestra únicamente aquellas preguntas que se encuentran en estado «Borrador», y por tanto requieren revisión o validación.
 - **Preguntas dependientes**: muestra exclusivamente aquellas preguntas que requieren de otras preguntas previas para poder ser respondidas.
 
-También es posible añadir filtros personalizados mediante la opción **Añadir filtro personalizado**, lo que permite definir criterios específicos basados en campos concretos del modelo de preguntas.
+### Filtros personalizados
+
+Además de los filtros predefinidos, es posible construir **filtros personalizados** que permiten realizar búsquedas específicas combinando condiciones sobre distintos campos del modelo de preguntas. Esta funcionalidad se encuentra en la parte inferior del menú **Filtros**, bajo el título *Añadir filtro personalizado*.
+
+![Filtro personalizado sobre preguntas](images/academy-tets-questions-custom-filters.png)
+
+En este apartado pueden añadirse una o más condiciones, seleccionando el campo, el operador lógico (por ejemplo, *es igual a*, *contiene*, *no contiene*, etc.) y el valor correspondiente.
+
+#### Ejemplo práctico
+
+En la imagen anterior se han definido los siguientes criterios:
+
+- **Tema contiene "constitución española"** (añadido como búsqueda de texto libre)
+- **Categorías es igual a Artículo 13**
+- **Categorías es igual a Artículo 49**
+
+Estas dos últimas condiciones han sido agrupadas mediante lógica **OR**, lo que significa que la búsqueda devolverá preguntas que:
+
+1. Pertenezcan a un tema que contenga el texto *"constitución española"*, **y además**
+2. Estén clasificadas **en la categoría Artículo 13 o en la categoría Artículo 49**
+
+La condición se puede expresar de forma lógica como:
+
+```(Tema contiene "constitución española") Y (Categoría = Artículo 13 O Categoría = Artículo 49)```
+
+Este tipo de combinaciones resulta especialmente útil para localizar conjuntos de preguntas que abordan distintos aspectos de un mismo bloque temático o normativo.
 
 
 > Poner enlace a uso común de filtros
