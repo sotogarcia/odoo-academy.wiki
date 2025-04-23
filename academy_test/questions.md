@@ -27,6 +27,8 @@ La vista **Kanban** muestra las preguntas en forma de tarjetas que permiten una 
 
 ![Vista kanban](images/academy-tets-questions-kanban.png)
 
+> Para más información puede consultar el documento sobre vistas en Odoo [Vistas](common-views.md#kanban)
+
 ### Vista Lista (Tree)
 
 La vista **Lista**, también conocida como vista **Tree**, permite visualizar las preguntas en formato de tabla. Esta vista es especialmente relevante, ya que **es la única que permite seleccionar varias preguntas simultáneamente**, facilitando la ejecución de acciones masivas como eliminación, asignación de etiquetas, cambio de dificultad o categorización.
@@ -35,11 +37,15 @@ La vista **Lista**, también conocida como vista **Tree**, permite visualizar la
 
 Además, esta vista permite ordenar por cualquier columna (tema, categoría, dificultad, etc.) y aplicar filtros y agrupaciones según criterios personalizados.
 
+> Para más información puede consultar el documento sobre vistas en Odoo [Vistas](common-views.md#tree)
+
 ### Vista Pivot
 
 La vista **Pivot** permite obtener estadísticas sobre el conjunto de preguntas, agrupándolas por diversos campos como tema, autor, nivel de dificultad o estado. Esta vista está orientada al análisis cuantitativo y es útil para supervisar el equilibrio del banco de preguntas, detectar áreas con baja cobertura o identificar autores más activos.
 
 ![Vista pivot](images/academy-tets-questions-pivot.png)
+
+> Para más información puede consultar el documento sobre vistas en Odoo [Vistas](common-views.md#pivot)
 
 ### Vista Formulario
 
@@ -49,6 +55,8 @@ La vista **Formulario** permite acceder al detalle completo de una única pregun
 
 Esta es la vista principal para la creación y modificación individual de preguntas.
 
+> Para más información puede consultar el documento sobre vistas en Odoo [Vistas](common-views.md#form)
+
 ### Filtros disponibles
 
 El sistema incorpora una serie de filtros predefinidos que facilitan la localización de preguntas según distintos criterios. Estos filtros permiten acotar la búsqueda de forma rápida y eficiente, mostrando solo los registros relevantes según el contexto de uso.
@@ -57,14 +65,14 @@ El sistema incorpora una serie de filtros predefinidos que facilitan la localiza
 
 Los filtros disponibles habitualmente son los siguientes:
 
-- **Todas las preguntas disponibles**: muestra el banco completo de preguntas accesibles.
-- **Mis preguntas**: restringe la vista a aquellas preguntas creadas por la persona usuaria actual.
-- **Mis preguntas disponibles**: muestra solo aquellas preguntas propias que están habilitadas para ser utilizadas en cuestionarios.
-- **Mis preguntas con autoría disponibles**: incluye también las preguntas que, aunque no son de creación propia, están asignadas como disponibles por autoría colaborativa.
-- **Preguntas sin categorizar**: permite detectar preguntas que aún no han sido asignadas a un tema o categoría.
-- **Preguntas con duplicados**: facilita la revisión de cuestiones que podrían estar repetidas en el sistema.
-- **Preguntas para revisar**: muestra las preguntas marcadas con la necesidad de ser evaluadas o validadas.
-- **Preguntas dependientes**: agrupa las preguntas que requieren condiciones específicas para su uso (por ejemplo, en un itinerario didáctico condicionado).
+- **Todas las preguntas disponibles**: muestra el banco completo de preguntas cuyo estado es «Lista» y que no dependen de otras preguntas.
+- **Mis preguntas**: restringe los resultados a aquellas preguntas cuya responsabilidad recae sobre la persona usuaria actual.
+- **Mis preguntas disponibles**: muestra únicamente aquellas preguntas propias (es decir, con responsabilidad asignada a la persona usuaria actual), cuyo estado es «Lista» y que no presentan dependencias con otras preguntas.
+- **Mis preguntas con autoría disponibles**: incluye solo aquellas preguntas marcadas como de autoría propia, cuyo estado es «Lista», que no dependen de otras preguntas y cuya responsabilidad recae sobre la persona usuaria actual.
+- **Preguntas sin categorizar**: muestra únicamente aquellas preguntas asociadas a temas o categorías provisionales o no definitivos.
+- **Preguntas con duplicados**: restringe los resultados a aquellas preguntas cuya redacción ha sido detectada como duplicada en el sistema. La detección de duplicados no se realiza en tiempo real, sino que se calcula mediante una tarea programada que se ejecuta periódicamente.
+- **Preguntas para revisar**: muestra únicamente aquellas preguntas que se encuentran en estado «Borrador», y por tanto requieren revisión o validación.
+- **Preguntas dependientes**: muestra exclusivamente aquellas preguntas que requieren de otras preguntas previas para poder ser respondidas.
 
 También es posible añadir filtros personalizados mediante la opción **Añadir filtro personalizado**, lo que permite definir criterios específicos basados en campos concretos del modelo de preguntas.
 
