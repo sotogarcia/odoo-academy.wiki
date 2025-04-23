@@ -27,7 +27,7 @@ La vista **Kanban** muestra las preguntas en forma de tarjetas que permiten una 
 
 ![Vista kanban](images/academy-tets-questions-kanban.png)
 
-> Para más información puede consultar el documento sobre vistas en Odoo [Vistas](common-views.md#kanban)
+> Para más información puede consultar el documento sobre vistas en Odoo [Vistas](common-views#kanban)
 
 ### Vista Lista (Tree)
 
@@ -37,7 +37,7 @@ La vista **Lista**, también conocida como vista **Tree**, permite visualizar la
 
 Además, esta vista permite ordenar por cualquier columna (tema, categoría, dificultad, etc.) y aplicar filtros y agrupaciones según criterios personalizados.
 
-> Para más información puede consultar el documento sobre vistas en Odoo [Vistas](common-views.md#tree)
+> Para más información puede consultar el documento sobre vistas en Odoo [Vistas](common-views#lista)
 
 ### Vista Pivot
 
@@ -45,7 +45,7 @@ La vista **Pivot** permite obtener estadísticas sobre el conjunto de preguntas,
 
 ![Vista pivot](images/academy-tets-questions-pivot.png)
 
-> Para más información puede consultar el documento sobre vistas en Odoo [Vistas](common-views.md#pivot)
+> Para más información puede consultar el documento sobre vistas en Odoo [Vistas](common-views#pivot)
 
 ### Vista Formulario
 
@@ -55,7 +55,7 @@ La vista **Formulario** permite acceder al detalle completo de una única pregun
 
 Esta es la vista principal para la creación y modificación individual de preguntas.
 
-> Para más información puede consultar el documento sobre vistas en Odoo [Vistas](common-views#form)
+> Para más información puede consultar el documento sobre vistas en Odoo [Vistas](common-views#formulario)
 
 ### Filtros disponibles
 
