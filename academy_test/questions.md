@@ -57,6 +57,33 @@ Esta es la vista principal para la creación y modificación individual de pregu
 
 > Para más información puede consultar el documento sobre vistas en Odoo [Vistas](common-views#formulario)
 
+### Filtros rápidos desde el campo de búsqueda
+
+El cuadro de búsqueda situado en la parte superior de la vista permite realizar búsquedas rápidas introduciendo texto libre. Al comenzar a escribir, se despliega automáticamente una lista de sugerencias que permite seleccionar el campo concreto en el que aplicar la búsqueda.
+
+Esta funcionalidad permite afinar la consulta de forma inmediata, sin necesidad de acceder al menú de filtros.
+
+![Filtros rápidos desde el cuadro de búsqueda](images/academy-tets-questions-quick-filters.png)
+
+Por ejemplo, al introducir el valor **"42"**, se muestran opciones como:
+
+- **Buscar Enunciado para: 42**: localizará las preguntas que contengan «42» (sin comillas) en su enunciado.
+- **Buscar Preámbulo para: 42**: localizará las preguntas que incluyan «42» (sin comillas) como parte de su preámbulo.
+- **Buscar Test para: 42**: localizará las preguntas que hayan sido utilizadas en un test cuyo título contenga «42» (sin comillas).
+- **Buscar Tema (Ley) para: 42**: localizará las preguntas asociadas a un tema cuyo nombre contenga «42» (sin comillas).
+- **Buscar Categoría (Artículo) para: 42**: localizará las preguntas vinculadas a categorías cuyo nombre contenga «42» (sin comillas).
+- **Buscar Dificultad para: 42**: localizará las preguntas que contengan «42» como parte del nombre del nivel de dificultad (no se encontrarán resultados en este caso concreto).
+- **Buscar Etiquetas para: 42**: localizará las preguntas etiquetadas con términos cuyo nombre incluya «42» (sin comillas).
+- **Buscar Responsable para: 42**: localizará las preguntas asignadas a personas cuya identificación o nombre contenga «42» (sin comillas).
+- **Buscar Respuestas para: 42**: localizará las preguntas que incluyan «42» (sin comillas) en el texto de alguna de sus respuestas.
+- **Buscar Adjuntos para: 42**: localizará las preguntas que tengan archivos adjuntos cuyo nombre contenga el fragmento «42» (sin comillas).
+- **Buscar ID de pregunta para: 42**: localizará las preguntas cuyo identificador contenga «42» (sin comillas).
+
+
+> NOTA: **Buscar Patrón para: 42** forma parte de un módulo diferente a academy_tests.
+
+Seleccionar una de estas opciones aplica automáticamente un filtro sobre el campo indicado con el valor introducido. Esta herramienta resulta especialmente útil cuando se dispone de información concreta y se desea localizar rápidamente una pregunta por su contenido, identificación o clasificación.
+
 ### Filtros predefinidos
 
 El sistema incorpora una serie de filtros predefinidos que facilitan la localización de preguntas según distintos criterios. Estos filtros permiten acotar la búsqueda de forma rápida y eficiente, mostrando solo los registros relevantes según el contexto de uso.
