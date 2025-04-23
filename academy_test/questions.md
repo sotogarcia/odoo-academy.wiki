@@ -55,7 +55,7 @@ La vista **Formulario** permite acceder al detalle completo de una única pregun
 
 Esta es la vista principal para la creación y modificación individual de preguntas.
 
-> Para más información puede consultar el documento sobre vistas en Odoo [Vistas](common-views.md#form)
+> Para más información puede consultar el documento sobre vistas en Odoo [Vistas](common-views#form)
 
 ### Filtros disponibles
 
