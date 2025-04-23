@@ -25,9 +25,13 @@ Las vistas disponibles son las siguientes:
 
 La vista **Kanban** muestra las preguntas en forma de tarjetas que permiten una lectura rápida de su enunciado. Esta presentación es especialmente útil para revisar visualmente el contenido de las preguntas sin necesidad de acceder a cada una individualmente. También permite identificar rápidamente las categorías, el autor o el estado, si están configurados para mostrarse en la tarjeta.
 
+![Vista kanban](../images/academy-tets-questions-kanban.png)
+
 ### Vista Lista (Tree)
 
 La vista **Lista**, también conocida como vista **Tree**, permite visualizar las preguntas en formato de tabla. Esta vista es especialmente relevante, ya que **es la única que permite seleccionar varias preguntas simultáneamente**, facilitando la ejecución de acciones masivas como eliminación, asignación de etiquetas, cambio de dificultad o categorización.
+
+![Vista de lista](../images/academy-tets-questions-tree.png)
 
 Además, esta vista permite ordenar por cualquier columna (tema, categoría, dificultad, etc.) y aplicar filtros y agrupaciones según criterios personalizados.
 
@@ -35,9 +39,13 @@ Además, esta vista permite ordenar por cualquier columna (tema, categoría, dif
 
 La vista **Pivot** permite obtener estadísticas sobre el conjunto de preguntas, agrupándolas por diversos campos como tema, autor, nivel de dificultad o estado. Esta vista está orientada al análisis cuantitativo y es útil para supervisar el equilibrio del banco de preguntas, detectar áreas con baja cobertura o identificar autores más activos.
 
+![Vista pivot](../images/academy-tets-questions-pivot.png)
+
 ### Vista Formulario
 
 La vista **Formulario** permite acceder al detalle completo de una única pregunta. Desde esta vista es posible revisar y editar tanto el enunciado como las respuestas alternativas, el nivel de dificultad, la categorización temática, las etiquetas y cualquier otro aspecto del registro.
+
+![Vista de formulario](../images/academy-tets-questions-form.png)
 
 Esta es la vista principal para la creación y modificación individual de preguntas.
 
