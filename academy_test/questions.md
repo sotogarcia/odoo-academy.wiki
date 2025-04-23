@@ -53,7 +53,7 @@ Esta es la vista principal para la creación y modificación individual de pregu
 
 El sistema incorpora una serie de filtros predefinidos que facilitan la localización de preguntas según distintos criterios. Estos filtros permiten acotar la búsqueda de forma rápida y eficiente, mostrando solo los registros relevantes según el contexto de uso.
 
-![Filtros predefinidos para preguntas](images/academy-tets-questions-form.png)
+![Filtros predefinidos para preguntas](images/predefined-filters.png)
 
 Los filtros disponibles habitualmente son los siguientes:
 
