@@ -1,6 +1,45 @@
 # Las preguntas
 
+Las preguntas constituyen el elemento central del módulo `academy_tests`, ya que permiten redactar cuestiones de tipo test con varias alternativas de respuesta, pudiendo definirse una o varias respuestas correctas. Son el recurso principal para la creación de evaluaciones y simulacros dirigidos al alumnado.
+
+Cada pregunta puede clasificarse en una estructura jerárquica de dos niveles:
+
+- **Tema**: representa el área temática principal a la que pertenece la pregunta.
+- **Categoría**: subnivel dentro del tema, utilizado para una clasificación más específica.
+
+Esta doble clasificación permite organizar de forma clara y estructurada el banco de preguntas, facilitando tanto su mantenimiento como la generación de exámenes equilibrados. Gracias a esta jerarquía, es posible diseñar cuestionarios que cubran de forma proporcional diferentes ámbitos de contenido dentro de un mismo examen o simulacro.
+
+Además, es posible asignar a cada pregunta un **nivel de dificultad**, con el objetivo de calibrar la evaluación y adaptar la selección de preguntas al perfil del alumnado o al tipo de prueba. Esta funcionalidad permite, por ejemplo, priorizar preguntas básicas en niveles iniciales o incorporar cuestiones más exigentes en fases avanzadas de preparación.
+
+También se incluye un apartado de **etiquetas**, que pueden utilizarse libremente para añadir palabras clave, clasificaciones adicionales o cualquier otra información que facilite búsquedas específicas, segmentación temática o identificación de aspectos pedagógicos.
+
+A continuación se explican las acciones principales que pueden realizarse sobre las preguntas:
+
 ## Localizar
+
+La acción **Vistas** permite acceder al conjunto de preguntas existentes en el sistema, incluyendo tanto las propias como aquellas creadas por otras personas con permisos para generar contenidos. Desde esta sección es posible consultar, buscar, filtrar y analizar preguntas mediante diferentes tipos de vista, cada una adaptada a un propósito específico.
+
+Las vistas disponibles son las siguientes:
+
+### Vista Kanban
+
+La vista **Kanban** muestra las preguntas en forma de tarjetas que permiten una lectura rápida de su enunciado. Esta presentación es especialmente útil para revisar visualmente el contenido de las preguntas sin necesidad de acceder a cada una individualmente. También permite identificar rápidamente las categorías, el autor o el estado, si están configurados para mostrarse en la tarjeta.
+
+### Vista Lista (Tree)
+
+La vista **Lista**, también conocida como vista **Tree**, permite visualizar las preguntas en formato de tabla. Esta vista es especialmente relevante, ya que **es la única que permite seleccionar varias preguntas simultáneamente**, facilitando la ejecución de acciones masivas como eliminación, asignación de etiquetas, cambio de dificultad o categorización.
+
+Además, esta vista permite ordenar por cualquier columna (tema, categoría, dificultad, etc.) y aplicar filtros y agrupaciones según criterios personalizados.
+
+### Vista Pivot
+
+La vista **Pivot** permite obtener estadísticas sobre el conjunto de preguntas, agrupándolas por diversos campos como tema, autor, nivel de dificultad o estado. Esta vista está orientada al análisis cuantitativo y es útil para supervisar el equilibrio del banco de preguntas, detectar áreas con baja cobertura o identificar autores más activos.
+
+### Vista Formulario
+
+La vista **Formulario** permite acceder al detalle completo de una única pregunta. Desde esta vista es posible revisar y editar tanto el enunciado como las respuestas alternativas, el nivel de dificultad, la categorización temática, las etiquetas y cualquier otro aspecto del registro.
+
+Esta es la vista principal para la creación y modificación individual de preguntas.
 
 > Poner enlace a uso común de filtros
 
