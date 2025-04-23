@@ -49,6 +49,28 @@ La vista **Formulario** permite acceder al detalle completo de una única pregun
 
 Esta es la vista principal para la creación y modificación individual de preguntas.
 
+### Filtrado
+
+### Filtros disponibles
+
+El sistema incorpora una serie de filtros predefinidos que facilitan la localización de preguntas según distintos criterios. Estos filtros permiten acotar la búsqueda de forma rápida y eficiente, mostrando solo los registros relevantes según el contexto de uso.
+
+![Filtros predefinidos para preguntas](images/academy-tets-questions-available-filters.png)
+
+Los filtros disponibles habitualmente son los siguientes:
+
+- **Todas las preguntas disponibles**: muestra el banco completo de preguntas accesibles.
+- **Mis preguntas**: restringe la vista a aquellas preguntas creadas por la persona usuaria actual.
+- **Mis preguntas disponibles**: muestra solo aquellas preguntas propias que están habilitadas para ser utilizadas en cuestionarios.
+- **Mis preguntas con autoría disponibles**: incluye también las preguntas que, aunque no son de creación propia, están asignadas como disponibles por autoría colaborativa.
+- **Preguntas sin categorizar**: permite detectar preguntas que aún no han sido asignadas a un tema o categoría.
+- **Preguntas con duplicados**: facilita la revisión de cuestiones que podrían estar repetidas en el sistema.
+- **Preguntas para revisar**: muestra las preguntas marcadas con la necesidad de ser evaluadas o validadas.
+- **Preguntas dependientes**: agrupa las preguntas que requieren condiciones específicas para su uso (por ejemplo, en un itinerario didáctico condicionado).
+
+También es posible añadir filtros personalizados mediante la opción **Añadir filtro personalizado**, lo que permite definir criterios específicos basados en campos concretos del modelo de preguntas.
+
+
 > Poner enlace a uso común de filtros
 
 > Poner enlace a uso común de vistas
