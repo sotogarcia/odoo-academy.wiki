@@ -59,10 +59,10 @@ Esta es la vista principal para la creación y modificación individual de pregu
 
 > Para más información puede consultar el documento sobre vistas en Odoo [Vistas](common-views#formulario)
 
-> **TODO**
-> Explicar cada elemento de la ficha Kanban
-> Explicar cada columna de la vista lista
-> Explicar vista pivot predeterminada
+> **TODO:**
+> Explicar cada elemento de la ficha Kanban.
+> Explicar cada columna de la vista lista.
+> Explicar vista pivot predeterminada.
 
 
 ## Filtrar preguntas
@@ -146,12 +146,81 @@ Este tipo de combinaciones resulta especialmente útil para localizar conjuntos 
 
 ## Crear
 
-> Indicar localización del botón Crear
+Además de consultar y filtrar preguntas existentes, el sistema permite crear nuevas preguntas desde una interfaz sencilla y estructurada. Este proceso comienza con la acción de creación, disponible desde la vista principal del módulo.
 
-> Captura mostrando vista formulario y pregunta final en paralelo
+### Acceso al botón de creación
 
-> Explicar cada elemento de la vista de formulario
+El botón **Crear** se encuentra situado en la parte superior izquierda de la vista de listado de preguntas. Pulsar este botón inicia el proceso de alta de una nueva pregunta.
 
+![Botón crear](images/academy-tets-questions-create-button.png)
+
+### Formulario de creación de preguntas
+
+Al pulsar el botón **Crear**, se abre un formulario diseñado para introducir toda la información necesaria asociada a una nueva pregunta.
+
+![Nueva pregunta](images/academy-tets-questions-create-form.png)
+
+El formulario está dividido en secciones que organizan los distintos elementos que componen una pregunta:
+
+- **Preámbulo** (opcional): texto introductorio que puede preceder al enunciado.
+- **Enunciado**: redacción principal de la pregunta.
+- **Respuestas**: conjunto de opciones posibles, entre las cuales se debe indicar al menos una como correcta.
+
+En la parte inferior se encuentran varias pestañas que agrupan configuraciones adicionales:
+
+- **Propiedades**: incluye campos como tipo de pregunta (teórica, práctica, etc.), tema y categoría, nivel de dificultad, versión, etiquetas, etc.
+- **Adjuntos**: permite añadir archivos relacionados con la pregunta. Si los archivos son imágenes entonces serán mostrados antes del preámbulo al generar el test.
+- **Configuración**: opciones específicas como si será publicada o la justificación de la respuesta.
+- **Dependencia**: configuración de preguntas cuya respuesta está condicionada o vinculadas a otra pregunta previa.
+#### Propiedades
+
+Esta pestaña permite definir los aspectos fundamentales que caracterizan a la pregunta. Aquí se establecen los valores relacionados con su tipología, clasificación temática, dificultad y metadatos vinculados a la gestión de versiones y propiedad intelectual.
+
+![Propiedades](images/academy-tets-questions-create-form-tabs-properties.png)
+
+Los campos disponibles son:
+
+- **Tipo**: define la naturaleza de la pregunta (por ejemplo, teórica, práctica, etc.).
+- **Dificultad**: permite asignar un nivel (bajo, medio, alto) que puede emplearse posteriormente para filtrar preguntas o equilibrar exámenes.
+- **Tema** y **Categorías**: permiten clasificar la pregunta dentro de una estructura temática jerárquica.
+- **Versiones**: se utiliza para asociar la pregunta a versiones específicas de una normativa o contenido.
+- **Etiquetas**: campo abierto que admite palabras clave para facilitar búsquedas o segmentaciones.
+
+En el bloque **Ownership** se indican:
+
+- **Titular**: persona que ostenta la titularidad de la pregunta.
+- **Delegar**: permite transferir la responsabilidad a otra persona en caso de que la persona titular no pueda hacerse cargo de la misma.
+- **Autoría**: si está marcada se entiende que la pregunta fue creada por la persona titular, en caso contraro se presume que fue obtenida de otra fuente.
+
+#### Adjuntos
+
+La pestaña **Adjuntos** permite asociar documentos, imágenes u otros archivos relevantes a una pregunta concreta. Esta funcionalidad resulta especialmente útil cuando se necesita complementar la información con material gráfico o documentos de referencia.
+
+![Adjuntos](images/academy-tets-questions-create-form-tabs-attachment.png)
+
+Desde esta pestaña se pueden añadir nuevas líneas, seleccionando archivos desde el sistema y asociándolos directamente al registro de la pregunta.
+
+#### Configuración
+
+En esta pestaña se definen aspectos adicionales sobre la presentación o publicación de la pregunta.
+
+![Configuración](images/academy-tets-questions-create-form-tabs-setup.png)
+
+Los campos disponibles incluyen:
+
+- **Descripción**: texto libre que puede utilizarse para aclaraciones, indicaciones para la edición, justificación pedagógica u observaciones internas.
+- **Publicar**: casilla de verificación que determina si la pregunta está habilitada para su uso en test públicos o compartidos.
+
+#### Dependencia
+
+La pestaña **Dependencia** permite indicar relaciones entre preguntas, ya sea porque una pregunta requiere haber respondido a otra previamente, o porque está asociada a un test específico.
+
+![Dependencia](images/academy-tets-questions-create-form-tabs-dependency.png)
+
+Contiene dos bloques:
+
+- **Tests**: muestra en qué pruebas ha sido utilizada la pregunta.
+- **Preguntas** – *Dependencia directa*: permite seleccionar otra pregunta de la que dependa esta. Esta opción se usa en estructuras condicionales donde la respuesta a una pregunta determina si se presenta otra.
 
 ## Modificar
 
