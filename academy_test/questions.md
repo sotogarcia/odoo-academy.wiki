@@ -19,7 +19,7 @@ A continuación se explican las acciones principales que pueden realizarse sobre
 
 La acción **Vistas** permite acceder al conjunto de preguntas existentes en el sistema, incluyendo tanto las propias como aquellas creadas por otras personas con permisos para generar contenidos. Desde esta sección es posible consultar, buscar, filtrar y analizar preguntas mediante diferentes tipos de vista, cada una adaptada a un propósito específico.
 
-> **NOTA:** Ver más información general sobre [vistas en Odoo](common-views)
+> Ver más información general sobre [vistas en Odoo](common-views)
 
 Las vistas disponibles son las siguientes:
 
@@ -59,13 +59,19 @@ Esta es la vista principal para la creación y modificación individual de pregu
 
 > Para más información puede consultar el documento sobre vistas en Odoo [Vistas](common-views#formulario)
 
+> **TODO**
+> Explicar cada elemento de la ficha Kanban
+> Explicar cada columna de la vista lista
+> Explicar vista pivot predeterminada
+
+
 ## Filtrar preguntas
 
 El módulo de gestión de preguntas ofrece múltiples mecanismos para filtrar y localizar registros de forma eficaz. Estos mecanismos permiten reducir el conjunto de preguntas visibles según distintos criterios, ya sea de manera inmediata desde el cuadro de búsqueda, o mediante filtros más estructurados definidos por el sistema o personalizados por la persona usuaria.
 
 A continuación se describen las distintas formas de aplicar filtros, comenzando por las opciones rápidas disponibles desde el campo de búsqueda.
 
-> **NOTA:** Ver más información general sobre [búsquedas en Odoo](common-search)
+> Ver más información general sobre [búsquedas en Odoo](common-search)
 
 #### Filtros rápidos desde el campo de búsqueda
 
@@ -137,19 +143,6 @@ La condición se puede expresar de forma lógica como:
 ```(Tema contiene "constitución española") Y (Categoría = Artículo 13 O Categoría = Artículo 49)```
 
 Este tipo de combinaciones resulta especialmente útil para localizar conjuntos de preguntas que abordan distintos aspectos de un mismo bloque temático o normativo.
-
-
-> Poner enlace a uso común de filtros
-
-> Poner enlace a uso común de vistas
-
-> Explicar cada filtro predefinido de la vista de preguntas
-
-> Explicar cada elemento de la ficha Kanban
-
-> Explicar cada columna de la vista lista
-
-> Explicar vista pivot predeterminada
 
 ## Crear
 
