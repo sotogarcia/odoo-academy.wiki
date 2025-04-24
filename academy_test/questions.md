@@ -19,6 +19,8 @@ A continuación se explican las acciones principales que pueden realizarse sobre
 
 La acción **Vistas** permite acceder al conjunto de preguntas existentes en el sistema, incluyendo tanto las propias como aquellas creadas por otras personas con permisos para generar contenidos. Desde esta sección es posible consultar, buscar, filtrar y analizar preguntas mediante diferentes tipos de vista, cada una adaptada a un propósito específico.
 
+> **NOTA:** Ver más información general sobre [vistas en Odoo](common-views)
+
 Las vistas disponibles son las siguientes:
 
 ### Vista Kanban
@@ -57,7 +59,15 @@ Esta es la vista principal para la creación y modificación individual de pregu
 
 > Para más información puede consultar el documento sobre vistas en Odoo [Vistas](common-views#formulario)
 
-### Filtros rápidos desde el campo de búsqueda
+## Filtrar preguntas
+
+El módulo de gestión de preguntas ofrece múltiples mecanismos para filtrar y localizar registros de forma eficaz. Estos mecanismos permiten reducir el conjunto de preguntas visibles según distintos criterios, ya sea de manera inmediata desde el cuadro de búsqueda, o mediante filtros más estructurados definidos por el sistema o personalizados por la persona usuaria.
+
+A continuación se describen las distintas formas de aplicar filtros, comenzando por las opciones rápidas disponibles desde el campo de búsqueda.
+
+> **NOTA:** Ver más información general sobre [búsquedas en Odoo](common-search)
+
+#### Filtros rápidos desde el campo de búsqueda
 
 El cuadro de búsqueda situado en la parte superior de la vista permite realizar búsquedas rápidas introduciendo texto libre. Al comenzar a escribir, se despliega automáticamente una lista de sugerencias que permite seleccionar el campo concreto en el que aplicar la búsqueda.
 
@@ -84,7 +94,7 @@ Por ejemplo, al introducir el valor **"42"**, se muestran opciones como:
 
 Seleccionar una de estas opciones aplica automáticamente un filtro sobre el campo indicado con el valor introducido. Esta herramienta resulta especialmente útil cuando se dispone de información concreta y se desea localizar rápidamente una pregunta por su contenido, identificación o clasificación.
 
-### Filtros predefinidos
+#### Filtros predefinidos
 
 El sistema incorpora una serie de filtros predefinidos que facilitan la localización de preguntas según distintos criterios. Estos filtros permiten acotar la búsqueda de forma rápida y eficiente, mostrando solo los registros relevantes según el contexto de uso.
 
@@ -101,7 +111,7 @@ Los filtros predefinidos habitualmente son los siguientes:
 - **Preguntas para revisar**: muestra únicamente aquellas preguntas que se encuentran en estado «Borrador», y por tanto requieren revisión o validación.
 - **Preguntas dependientes**: muestra exclusivamente aquellas preguntas que requieren de otras preguntas previas para poder ser respondidas.
 
-### Filtros personalizados
+#### Filtros personalizados
 
 Además de los filtros predefinidos, es posible construir **filtros personalizados** que permiten realizar búsquedas específicas combinando condiciones sobre distintos campos del modelo de preguntas. Esta funcionalidad se encuentra en la parte inferior del menú **Filtros**, bajo el título *Añadir filtro personalizado*.
 
@@ -109,7 +119,7 @@ Además de los filtros predefinidos, es posible construir **filtros personalizad
 
 En este apartado pueden añadirse una o más condiciones, seleccionando el campo, el operador lógico (por ejemplo, *es igual a*, *contiene*, *no contiene*, etc.) y el valor correspondiente.
 
-#### Ejemplo práctico
+##### Ejemplo práctico
 
 En la imagen anterior se han definido los siguientes criterios:
 
