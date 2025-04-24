@@ -1,0 +1,7 @@
+> Descripción de la pregunta
+Preámbulo de la pregunta
+42. ¿Enunciado de la pregunta?
+a) Respuesta incorrecta primera
+x) Respuesta correcta
+c) Respuesta incorrecta segunda
+d) Respuesta incorrecta tercera
