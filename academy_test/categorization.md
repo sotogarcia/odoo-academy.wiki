@@ -29,12 +29,28 @@
 | --- | --- | --- |
 |     |     |     |
 
+
+### Ejemplo 
+
+| Nombre del tema | Versión | Categorías a añadir |
+| --- | --- | --- |
+| Resolución de 7 de mayo de 2014 | 23/05/2014 | Artículo 1, Artículo 2, Artículo 3, Artículo 4, Artículo 5 |
+
 ## Adición de una versión
 
 
 | Tema | Versión | Categorías afectadas | Categorías a añadir | Categorías a archivar |
 | --- | --- | --- | --- | --- |
-|     |     |     |     |     |
+|     |     |     |
+|     |     |     |
+|     |     |     |
+|     |     |     |
+|     |     |     |
 
 
+### Ejemplo 
+
+| Tema | Versión | Categorías afectadas | Categorías a añadir | Categorías a archivar |
+| --- | --- | --- |
+| Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público | 02/08/2024 | Artículo 54 | Artículo 55 Bis, Artículo 84 Bis | · |
 
