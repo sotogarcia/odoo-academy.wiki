@@ -150,11 +150,6 @@ En el segundo paso se definen los valores de clasificación que se aplicarán al
 
 ![massive-categorization](images/academy-tests-questions-wizard-massive-categorization-step2.png)
 
-Una vez verificados los datos, basta con confirmar para aplicar la actualización masiva de atributos.
-
-> **NOTA:** Esta operación es irreversible desde el propio asistente. Se recomienda utilizar con precaución, especialmente cuando se seleccionan acciones de reemplazo.
-
-
 Los campos disponibles son:
 
 - **Tema**: permite asignar o cambiar el tema principal de las preguntas.
@@ -172,35 +167,90 @@ Los campos disponibles son:
 
 > Es posible combinar varios cambios en una sola ejecución del asistente.
 
+Una vez verificados los datos, basta con confirmar para aplicar la actualización masiva de atributos.
+
+> **NOTA:** Esta operación es irreversible desde el propio asistente. Se recomienda utilizar con precaución, especialmente cuando se seleccionan acciones de reemplazo.
+
 
 ## Solicitudes
 
+El módulo de test no permite la creación libre de nuevos temas ni versiones por parte de las personas usuarias. Para mantener la coherencia estructural y evitar duplicidades, la incorporación de nuevos contenidos temáticos debe ser gestionada por una persona **administradora** o un **técnico o técnica de formación habilitado/a**.
+
+Para ello, se recomienda formalizar una **solicitud** clara, indicando la información necesaria según el caso.
+
 ## Nuevo tema
 
-| Nombre del tema | Versión | Categorías a añadir |
-| --- | --- | --- |
-| &nbsp; |     |     |
-| &nbsp; |     |     |
-| &nbsp; |     |     |
+Cuando se desee incorporar un nuevo tema al banco de preguntas, la solicitud debe incluir:
 
+- El **nombre del tema** tal y como debe aparecer en el sistema.
+- La **versión inicial** (fecha o identificación del documento base).
+- Una lista de **categorías** asociadas al tema.
+- Para cada categoría, una o varias **palabras clave** (posiblemente usando expresiones regulares) que permitan asociar automáticamente preguntas a dicha categoría mediante autocategorización.
+
+Esto es especialmente importante si se espera realizar futuras importaciones masivas o utilizar la función de autocategorización.
+
+### Formato sugerido 
+
+
+```
+╔══════════════════════════════════════╗
+║                                      ║
+║ Nombre del tema:____________________ ║
+║ Versión inicial:____________________ ║
+║                                      ║
+╟──────────────────────────────────────╢
+║                                      ║
+║ ┌────────────────┬─────────────────┐ ║
+║ │ Categoría      │ Palabras clave  │ ║
+║ ├────────────────┼─────────────────┤ ║
+║ │                │                 │ ║
+║ ├────────────────┼─────────────────┤ ║
+║                 ···
+║ ├────────────────┼─────────────────┤ ║
+║ │                │                 │ ║
+║ └────────────────┴─────────────────┘ ║
+║                                      ║
+╚══════════════════════════════════════╝
+```
 
 ### Ejemplo 
 
-| Nombre del tema | Versión | Categorías a añadir |
-| --- | --- | --- |
-| Resolución de 7 de mayo de 2014 | 23/05/2014 | Artículo 1, Artículo 2, Artículo 3, Artículo 4, Artículo 5 |
+Solicito la creación del tema **Resolución de 7 de mayo de 2014** con versión inicial **23/05/2014**, incluyendo las siguientes categorías y palabras clave asociadas:
+
+
+**Nombre del tema:** *Resolución de 7 de mayo de 2014*
+**Versión inicial:** *23/05/2014*
+
+| Categoría  | Palabras clave                 |
+| ---------- | ------------------------------ |
+| Artículo 1 | \<Art[íi]culo 1\>,\<Art.? ?1\> |
+| Artículo 2 | \<Art[íi]culo 1\>,\<Art.? ?1\> |
+| Artículo 3 | \<Art[íi]culo 1\>,\<Art.? ?1\> |
+| Artículo 4 | \<Art[íi]culo 1\>,\<Art.? ?1\> |
+| Artículo 5 | \<Art[íi]culo 1\>,\<Art.? ?1\> |
 
 ## Adición de una versión
 
+En caso de que un tema ya existente sufra una modificación normativa o estructural, se debe solicitar la incorporación de una **nueva versión** indicando:
 
-| Tema | Versión inicial | Categorías afectadas | Categorías a añadir | Categorías a archivar |
-| --- | --- | --- | --- | --- |
-| &nbsp; |     |     |
-| &nbsp; |     |     |
-| &nbsp; |     |     |
+- El **tema** afectado.
+- La **nueva versión** (fecha o código).
+- Las **categorías afectadas** por los cambios.
+- Nuevas **categorías a añadir**, si procede.
+- **Categorías a archivar**, si alguna ha quedado obsoleta.
+
+### Formato sugerido 
+
+| Tema   | Versión inicial | Categorías afectadas | Categorías a añadir | Categorías a archivar |
+| ------ | --------------- | -------------------- | ------------------- | --------------------- |
+| &nbsp; |                 |                      |                     |                       |
+| &nbsp; |                 |                      |                     |                       |
+
 
 
 ### Ejemplo 
+
+Solicito la incorporación de una nueva versión para el tema *Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público*, con fecha **02/08/2024**, en los siguientes términos:
 
 | Tema | Versión | Categorías afectadas | Categorías a añadir | Categorías a archivar |
 | --- | --- | --- | --- | --- |
