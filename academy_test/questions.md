@@ -224,11 +224,25 @@ Contiene dos bloques:
 
 ## Modificar
 
-> Explicar que hay que acceder a la vista de formulario
+Para modificar una pregunta existente, primero es necesario acceder a su **vista de formulario**. Esto se hace haciendo clic sobre el título de la pregunta desde la vista de lista. Una vez dentro, se debe pulsar el botón **Editar**, situado en la parte superior izquierda.
 
-> Indicar la localización del botón Editar
+![Editar](images/academy-tests-questions-edit.png)
 
-> Explicar estados Lista/Borrador
+Al activar el modo de edición, se habilitan todos los campos del formulario con los mismos atributos y opciones que están disponibles al crear una nueva pregunta. Esto incluye el enunciado, las respuestas, la clasificación temática, el nivel de dificultad, las etiquetas, los adjuntos y las configuraciones adicionales.
+
+> Para más información sobre estos campos, consultar el apartado [## Crear](#crear).
+
+Si durante la modificación no se finaliza completamente la revisión o aún quedan aspectos por definir (como el tema o la respuesta correcta), se recomienda cambiar el **estado de la pregunta a Borrador**. Esto evita que la pregunta sea utilizada en test mientras está pendiente de validación.
+
+Una vez finalizada la edición, es importante asegurarse de que el estado se haya restablecido a **Lista**, de forma que la pregunta quede habilitada para su uso.
+
+> Para más información sobre los estados funcionales de las preguntas, consultar el apartado [## Estados](#estados).
+
+**Resumen de uso de estados durante la edición:**
+
+- **Borrador**: se utiliza mientras la pregunta está siendo redactada, corregida o revisada.
+- **Lista**: indica que la pregunta está finalizada y disponible para ser utilizada en pruebas evaluativas.
+
 
 ## Editar como texto
 
