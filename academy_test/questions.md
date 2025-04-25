@@ -65,7 +65,7 @@ Esta es la vista principal para la creación y modificación individual de pregu
 > Explicar vista pivot predeterminada.
 
 
-## Filtrar preguntas
+### Filtrar preguntas
 
 El módulo de gestión de preguntas ofrece múltiples mecanismos para filtrar y localizar registros de forma eficaz. Estos mecanismos permiten reducir el conjunto de preguntas visibles según distintos criterios, ya sea de manera inmediata desde el cuadro de búsqueda, o mediante filtros más estructurados definidos por el sistema o personalizados por la persona usuaria.
 
@@ -172,6 +172,7 @@ En la parte inferior se encuentran varias pestañas que agrupan configuraciones 
 - **Adjuntos**: permite añadir archivos relacionados con la pregunta. Si los archivos son imágenes entonces serán mostrados antes del preámbulo al generar el test.
 - **Configuración**: opciones específicas como si será publicada o la justificación de la respuesta.
 - **Dependencia**: configuración de preguntas cuya respuesta está condicionada o vinculadas a otra pregunta previa.
+
 #### Propiedades
 
 Esta pestaña permite definir los aspectos fundamentales que caracterizan a la pregunta. Aquí se establecen los valores relacionados con su tipología, clasificación temática, dificultad y metadatos vinculados a la gestión de versiones y propiedad intelectual.
@@ -192,7 +193,7 @@ En el bloque **Ownership** se indican:
 - **Delegar**: permite transferir la responsabilidad a otra persona en caso de que la persona titular no pueda hacerse cargo de la misma.
 - **Autoría**: si está marcada se entiende que la pregunta fue creada por la persona titular, en caso contraro se presume que fue obtenida de otra fuente.
 
-#### Adjuntos
+##### Adjuntos
 
 La pestaña **Adjuntos** permite asociar documentos, imágenes u otros archivos relevantes a una pregunta concreta. Esta funcionalidad resulta especialmente útil cuando se necesita complementar la información con material gráfico o documentos de referencia.
 
@@ -200,7 +201,7 @@ La pestaña **Adjuntos** permite asociar documentos, imágenes u otros archivos 
 
 Desde esta pestaña se pueden añadir nuevas líneas, seleccionando archivos desde el sistema y asociándolos directamente al registro de la pregunta.
 
-#### Configuración
+##### Configuración
 
 En esta pestaña se definen aspectos adicionales sobre la presentación o publicación de la pregunta.
 
@@ -211,7 +212,7 @@ Los campos disponibles incluyen:
 - **Descripción**: texto libre que puede utilizarse para aclaraciones, indicaciones para la edición, justificación pedagógica u observaciones internas.
 - **Publicar**: casilla de verificación que determina si la pregunta está habilitada para su uso en test públicos o compartidos.
 
-#### Dependencia
+##### Dependencia
 
 La pestaña **Dependencia** permite indicar relaciones entre preguntas, ya sea porque una pregunta requiere haber respondido a otra previamente, o porque está asociada a un test específico.
 
@@ -302,7 +303,7 @@ Cada pregunta del sistema puede encontrarse en uno de varios **estados funcional
 
 El estado más habitual en el uso diario es el de **Lista**, correspondiente a las preguntas listas para ser utilizadas. No obstante, existen otros estados, como **Borrador**, que indican que la pregunta aún no está preparada para su uso.
 
-## Borradores
+### Borradores
 
 Una pregunta se encuentra en estado **Borrador** cuando está pendiente de edición, revisión o categorización definitiva. En este estado, la pregunta no está disponible para ser añadida a cuestionarios ni evaluaciones, y debe considerarse como contenido en preparación.
 
@@ -316,7 +317,7 @@ También es posible actualizar el estado de varias preguntas simultáneamente me
 
 ![Cambio masivo](images/academy-tests-questions-massive-status.png)
 
-## Archivado
+### Archivadas
 
 El archivado es una alternativa prudente a la eliminación definitiva de preguntas. Esta funcionalidad permite retirar temporalmente preguntas del uso activo sin perder su historial, su contenido ni sus referencias. Es especialmente útil para conservar versiones anteriores, evitar duplicados activos o mantener organizado el banco de preguntas sin comprometer datos importantes.
 
