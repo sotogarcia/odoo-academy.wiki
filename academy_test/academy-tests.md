@@ -24,8 +24,8 @@ día a día.
 	- [Eliminar](questions#eliminar)
 	- [Propiedad intelectual](questions#propiedad-intelectual)
 - [**Asistente para importar preguntas**](import-wizard)
-	- Estructura del archivo para importación
-    - Pasos del asistente
+	- [Paso 1](import-wizard#paso-1)
+    - [Paso 2](import-wizard#paso-2)
 - [**Categorización**](categorization)
 	- Categorizar una pregunta
 	- Vista de Categoriación manual
