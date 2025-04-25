@@ -217,14 +217,18 @@ Solicito la creación del tema **Resolución de 7 de mayo de 2014** con versión
 
 **Versión inicial:** *23/05/2014*
 
-| Categoría  | Descripción                                     | Palabras clave                 |
-| ---------- | ----------------------------------------------- | ------------------------------ |
-| Artículo 1 | Objeto                                          | \<Art[íi]culo 1\>,\<Art.? ?1\> |
-| Artículo 2 | Aprobación de las listas de candidatos          | \<Art[íi]culo 1\>,\<Art.? ?1\> |
-| Artículo 3 | Gestión y selección de las listas de candidatos | \<Art[íi]culo 1\>,\<Art.? ?1\> |
-| Artículo 4 | Nombramiento de funcionarios interinos          | \<Art[íi]culo 1\>,\<Art.? ?1\> |
-| Artículo 5 | Recursos | \<Art[íi]culo 1\>,\<Art.? ?1\>       | \<Art[íi]culo 1\>,\<Art.? ?1\> |
-| Disposición derogatoria única |                              |                                |
+| Categoría  | Descripción                                     | Palabras clave                  |
+| ---------- | ----------------------------------------------- | ------------------------------- |
+| Preámbulo  |                                                 | \<pre[aá]mbulo\>                |
+| Artículo 1 | Objeto                                          | \<Art[íi]culo 1\>,\<Art\.? ?1\> |
+| Artículo 2 | Aprobación de las listas de candidatos          | \<Art[íi]culo 2\>,\<Art\.? ?2\> |
+| Artículo 3 | Gestión y selección de las listas de candidatos | \<Art[íi]culo 3\>,\<Art\.? ?3\> |
+| Artículo 4 | Nombramiento de funcionarios interinos          | \<Art[íi]culo 4\>,\<Art\.? ?4\> |
+| Artículo 5 | Recursos | \<Art[íi]culo 1\>,\<Art.? ?1\>       | \<Art[íi]culo 5\>,\<Art\.? ?5\> |
+| Disposición derogatoria única |                              | \<disposici[oó]n\>              |
+| Firma      |                                                 | \<firma\>                       |
+
+> *NOTA:* En las palabras clave NO se hace distición entre mayúsculas y minúsculas.
 
 ## Adición de una versión
 
