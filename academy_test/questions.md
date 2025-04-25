@@ -371,3 +371,4 @@ Los campos relevantes son:
 
 > Estos campos pueden establecerse tanto al [crear](#crear) como al [modificar](#modificar) una pregunta.
 
+> **NOTA:** Conviene leer el manifiesto en pro de la [Transparencia y respeto hacia el trabajo de las profesoras](educators-transparency)
