@@ -28,6 +28,7 @@
 | Nombre del tema | Versión | Categorías a añadir |
 | --- | --- | --- |
 |     |     |     |
+|     |     |     |
 
 
 ### Ejemplo 
@@ -43,14 +44,12 @@
 | --- | --- | --- | --- | --- |
 |     |     |     |
 |     |     |     |
-|     |     |     |
-|     |     |     |
-|     |     |     |
+
 
 
 ### Ejemplo 
 
 | Tema | Versión | Categorías afectadas | Categorías a añadir | Categorías a archivar |
-| --- | --- | --- |
+| --- | --- | --- | --- | --- |
 | Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público | 02/08/2024 | Artículo 54 | Artículo 55 Bis, Artículo 84 Bis | · |
 
