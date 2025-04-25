@@ -81,7 +81,8 @@ Para que el sistema procese varias preguntas correctamente, es imprescindible de
 
 ---
 
+## Finalizar
 
-Una vez completado este paso, debe pulsarse el botón «Proceso» en la parte superior izquierda del asistente para que genere automáticamente las preguntas aplicando los atributos definidos en el paso anterior.
+Una vez completado este paso, debe pulsarse el botón **Proceso** en la parte superior izquierda del asistente para que genere automáticamente las preguntas aplicando los atributos definidos en el paso anterior.
 
 ![Proceso](images/academy-tests-wizard-import-questions-procced.png)
