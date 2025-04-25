@@ -25,11 +25,16 @@
 
 ## Nuevo tema
 
+| Nombre del tema | Versión | Categorías a añadir |
+| --- | --- | --- |
+|     |     |     |
+
 ## Adición de una versión
 
 
-| Tema | Versión | Añadir categorías | Archivar categorías | Categorías afectadas |
+| Tema | Versión | Categorías afectadas | Categorías a añadir | Categorías a archivar |
 | --- | --- | --- | --- | --- |
+|     |     |     |     |     |
 
 
 
