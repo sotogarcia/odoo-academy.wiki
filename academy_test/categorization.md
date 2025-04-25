@@ -134,13 +134,26 @@ Para acceder al asistente, es necesario seleccionar previamente las preguntas de
 
 ![massive-categorization](images/academy-tests-questions-wizard-massive-categorization-action.png)
 
----
+Esta herramienta resulta especialmente valiosa para mantener la coherencia y trazabilidad del banco de preguntas a medida que este crece o se adapta a nuevos programas, normativas o líneas pedagógicas.
+
 
 ### Paso 1
 
-En el primer paso se definen los valores de clasificación que se aplicarán al conjunto de preguntas. Es posible especificar múltiples atributos a la vez.
+En el primer paso se muestra un resumen de las preguntas afectadas. Aquí puede revisarse el impacto de los cambios antes de aplicarlos.
 
 ![massive-categorization](images/academy-tests-questions-wizard-massive-categorization-step1.png)
+
+
+### Paso 2
+
+En el segundo paso se definen los valores de clasificación que se aplicarán al conjunto de preguntas. Es posible especificar múltiples atributos a la vez.
+
+![massive-categorization](images/academy-tests-questions-wizard-massive-categorization-step2.png)
+
+Una vez verificados los datos, basta con confirmar para aplicar la actualización masiva de atributos.
+
+> **NOTA:** Esta operación es irreversible desde el propio asistente. Se recomienda utilizar con precaución, especialmente cuando se seleccionan acciones de reemplazo.
+
 
 Los campos disponibles son:
 
@@ -158,23 +171,6 @@ Los campos disponibles son:
 - **Autoría**: permite marcar si las preguntas fueron creadas directamente (**Creación propia**) o recopiladas de otras fuentes (**De terceros**).
 
 > Es posible combinar varios cambios en una sola ejecución del asistente.
-
----
-
-### Paso 2
-
-En el segundo paso se muestra un resumen de las preguntas afectadas. Aquí puede revisarse el impacto de los cambios antes de confirmarlos.
-
-![massive-categorization](images/academy-tests-questions-wizard-massive-categorization-step2.png)
-
-Una vez verificados los datos, basta con confirmar para aplicar la actualización masiva de atributos.
-
-> **NOTA:** Esta operación es irreversible desde el propio asistente. Se recomienda utilizar con precaución, especialmente cuando se seleccionan acciones de reemplazo.
-
----
-
-Esta herramienta resulta especialmente valiosa para mantener la coherencia y trazabilidad del banco de preguntas a medida que este crece o se adapta a nuevos programas, normativas o líneas pedagógicas.
-
 
 
 ## Solicitudes
