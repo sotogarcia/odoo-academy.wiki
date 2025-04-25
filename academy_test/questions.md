@@ -241,15 +241,56 @@ Contiene dos bloques:
 
 ## Estados
 
-> Borrador/Lista
+Cada pregunta del sistema puede encontrarse en uno de varios **estados funcionales**, que determinan su disponibilidad para ser utilizada en test y otros recursos evaluativos. El cambio de estado está relacionado con el ciclo de edición y validación de las preguntas, y puede gestionarse tanto de forma manual como automatizada.
 
-> Archivar/Desarchivar
+El estado más habitual en el uso diario es el de **Lista**, correspondiente a las preguntas listas para ser utilizadas. No obstante, existen otros estados, como **Borrador**, que indican que la pregunta aún no está preparada para su uso.
+
+## Borradores
+
+Una pregunta se encuentra en estado **Borrador** cuando está pendiente de edición, revisión o categorización definitiva. En este estado, la pregunta no está disponible para ser añadida a cuestionarios ni evaluaciones, y debe considerarse como contenido en preparación.
+
+![Estados](images/academy-tests-questions-status.png)
+
+Existen tareas programadas que realizan labores de mantenimiento sobre el banco de preguntas. Algunas de estas tareas pueden devolver automáticamente una pregunta al estado **Borrador** si, por ejemplo, se detectan cambios en la estructura de temas o categorías asociadas.
+
+Para modificar el estado de una pregunta individual, puede utilizarse el botón situado en la parte superior del formulario. Este botón mostrará la opción **"Marcar como lista"** si la pregunta está en borrador, o **"Marcar como borrador"** si la pregunta ya está marcada como lista.
+
+También es posible actualizar el estado de varias preguntas simultáneamente mediante el **Asistente para categorización masiva**, que incluye entre sus funcionalidades la opción de cambiar el estado de publicación.
+
+![Cambio masivo](images/academy-tests-questions-massive-status.png)
+
+## Archivado
+
+El archivado es una alternativa prudente a la eliminación definitiva de preguntas. Esta funcionalidad permite retirar temporalmente preguntas del uso activo sin perder su historial, su contenido ni sus referencias. Es especialmente útil para conservar versiones anteriores, evitar duplicados activos o mantener organizado el banco de preguntas sin comprometer datos importantes.
+
+Las preguntas se archivan mediante la opción **Acción > Archivar** disponible en la vista de formulario o en la vista de lista.
+
+![Archivar](images/academy-tests-questions-archive.png)
+
+Una vez archivada, la pregunta muestra una banda roja con el texto **"Archivada"** en la esquina superior derecha del formulario, indicando claramente su estado.
+
+![Quitar de archivo](images/academy-tests-questions-archived.png)
+
+Para volver a activar una pregunta archivada, basta con acceder nuevamente a **Acción > Desarchivar**.
+
+Además, es posible archivar o desarchivar varias preguntas al mismo tiempo desde la vista de lista, utilizando la selección múltiple y el menú de acciones disponibles.
+
+![Quitar de archivo](images/academy-tests-questions-massive-archive.png)
 
 ## Eliminar
 
-> Eliminar en vista de formulario
+La eliminación de preguntas es una acción irreversible que debe utilizarse con precaución. A diferencia del archivado, que permite recuperar la pregunta más adelante, la eliminación definitiva borra el contenido del sistema y lo desvincula de cualquier test, plantilla o historial asociado.
 
-> Eliminar en vista de lista
+Una pregunta puede eliminarse individualmente desde la vista de formulario, utilizando el botón **Acción > Eliminar** o, en su caso, mediante la papelera si está habilitada.
+
+![Eliminar una pregunta](images/academy-tests-questions-delete.png)
+
+También es posible eliminar varias preguntas de forma simultánea desde la vista de lista. Para ello, se deben seleccionar los registros deseados y acceder a la opción **Acción > Eliminar**.
+
+![Eliminación masiva de preguntas](images/academy-tests-questions-massive-delete.png)
+
+Se recomienda utilizar esta opción solo cuando se tenga la certeza de que la pregunta no volverá a ser necesaria, y no está vinculada a resultados evaluativos, cuestionarios publicados o plantillas de uso habitual.
+
 
 ## Propiedad intelectual
 
