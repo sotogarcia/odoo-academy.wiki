@@ -128,15 +128,53 @@ Los campos pueden modificarse directamente desde esta vista. Los cambios se guar
 
 ## Categorización masiva
 
+El asistente de **Categorización masiva** permite actualizar de forma simultánea los atributos de un conjunto de preguntas seleccionadas. Esta herramienta resulta especialmente útil en procesos de revisión o mantenimiento del banco de preguntas, ya sea tras una importación inicial, una reestructuración de contenidos o una reclasificación por cambios normativos o curriculares.
+
+Para acceder al asistente, es necesario seleccionar previamente las preguntas deseadas desde la vista de lista y, a continuación, utilizar la opción **Acción > Categorización masiva**.
+
 ![massive-categorization](images/academy-tests-questions-wizard-massive-categorization-action.png)
+
+---
 
 ### Paso 1
 
+En el primer paso se definen los valores de clasificación que se aplicarán al conjunto de preguntas. Es posible especificar múltiples atributos a la vez.
+
 ![massive-categorization](images/academy-tests-questions-wizard-massive-categorization-step1.png)
+
+Los campos disponibles son:
+
+- **Tema**: permite asignar o cambiar el tema principal de las preguntas.
+- **Acción de versión**: define si las versiones seleccionadas se **añaden** a las existentes o **reemplazan** las actuales.
+- **Versiones**: versiones a aplicar (por ejemplo: "1978", "2011", "2024"...).
+- **Acción de categoría**: permite **añadir** o **reemplazar** las categorías actuales.
+- **Categorías**: lista de categorías que se asociarán.
+- **Autocategorizar**: si está activado, el sistema intentará asignar categorías automáticamente en función de palabras clave presentes en el enunciado o contexto de la pregunta. Si no se encuentran coincidencias, se aplicarán las categorías indicadas manualmente.
+- **Acción de etiqueta**: permite **añadir** o **reemplazar** etiquetas.
+- **Etiquetas**: etiquetas a aplicar.
+- **Tipo**: asigna el tipo de pregunta (Teórica, Supuesto, Práctica).
+- **Dificultad**: permite establecer el nivel de dificultad de las preguntas.
+- **Estado**: define el estado funcional de las preguntas, ya sea **Borrador** (para revisión) o **Lista** (habilitada para su uso).
+- **Autoría**: permite marcar si las preguntas fueron creadas directamente (**Creación propia**) o recopiladas de otras fuentes (**De terceros**).
+
+> Es posible combinar varios cambios en una sola ejecución del asistente.
+
+---
 
 ### Paso 2
 
+En el segundo paso se muestra un resumen de las preguntas afectadas. Aquí puede revisarse el impacto de los cambios antes de confirmarlos.
+
 ![massive-categorization](images/academy-tests-questions-wizard-massive-categorization-step2.png)
+
+Una vez verificados los datos, basta con confirmar para aplicar la actualización masiva de atributos.
+
+> **NOTA:** Esta operación es irreversible desde el propio asistente. Se recomienda utilizar con precaución, especialmente cuando se seleccionan acciones de reemplazo.
+
+---
+
+Esta herramienta resulta especialmente valiosa para mantener la coherencia y trazabilidad del banco de preguntas a medida que este crece o se adapta a nuevos programas, normativas o líneas pedagógicas.
+
 
 
 ## Solicitudes
@@ -171,4 +209,7 @@ Los campos pueden modificarse directamente desde esta vista. Los cambios se guar
 | Tema | Versión | Categorías afectadas | Categorías a añadir | Categorías a archivar |
 | --- | --- | --- | --- | --- |
 | Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público | 02/08/2024 | Artículo 54 | Artículo 55 Bis, Artículo 84 Bis | / |
+
+
+
 
