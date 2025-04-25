@@ -197,15 +197,15 @@ Para garantizar una correcta interpretación y tramitación de la solicitud, se 
 ```
 Nombre del tema:____________________ 
 Versión inicial:____________________ 
-┌────────────────┬─────────────────┐
-│ Categoría      │ Palabras clave  │
-├────────────────┼─────────────────┤
-│                │                 │
-├────────────────┼─────────────────┤
-                ···
-├────────────────┼─────────────────┤
-│                │                 │
-└────────────────┴─────────────────┘
+┌────────────────┬─────────────────┬─────────────────┐
+│ Categoría      │ Descripción     │ Palabras clave  │
+├────────────────┼─────────────────┼─────────────────┤
+│                │                 │                 │
+├────────────────┼─────────────────┼─────────────────┤
+                ···               ···
+├────────────────┼─────────────────┼─────────────────┤
+│                │                 │                 │
+└────────────────┴─────────────────┴─────────────────┘
 ```
 
 ### Ejemplo 
@@ -213,17 +213,18 @@ Versión inicial:____________________
 Solicito la creación del tema **Resolución de 7 de mayo de 2014** con versión inicial **23/05/2014**, incluyendo las siguientes categorías y palabras clave asociadas:
 
 
-**Nombre del tema:** *Resolución de 7 de mayo de 2014*
+**Nombre del tema:** *Resolución de 7 de mayo de 2014, de la Secretaría de Estado de Administraciones Públicas, por la que se establece el procedimiento de aprobación y gestión de listas de candidatos a personal funcionario interino de los Cuerpos de la Administración General del Estado, cuya selección se encomienda a la Comisión Permanente de Selección*
 
 **Versión inicial:** *23/05/2014*
 
-| Categoría  | Palabras clave                 |
-| ---------- | ------------------------------ |
-| Artículo 1 | \<Art[íi]culo 1\>,\<Art.? ?1\> |
-| Artículo 2 | \<Art[íi]culo 1\>,\<Art.? ?1\> |
-| Artículo 3 | \<Art[íi]culo 1\>,\<Art.? ?1\> |
-| Artículo 4 | \<Art[íi]culo 1\>,\<Art.? ?1\> |
-| Artículo 5 | \<Art[íi]culo 1\>,\<Art.? ?1\> |
+| Categoría  | Descripción                                     | Palabras clave                 |
+| ---------- | ----------------------------------------------- | ------------------------------ |
+| Artículo 1 | Objeto                                          | \<Art[íi]culo 1\>,\<Art.? ?1\> |
+| Artículo 2 | Aprobación de las listas de candidatos          | \<Art[íi]culo 1\>,\<Art.? ?1\> |
+| Artículo 3 | Gestión y selección de las listas de candidatos | \<Art[íi]culo 1\>,\<Art.? ?1\> |
+| Artículo 4 | Nombramiento de funcionarios interinos          | \<Art[íi]culo 1\>,\<Art.? ?1\> |
+| Artículo 5 | Recursos | \<Art[íi]culo 1\>,\<Art.? ?1\>       | \<Art[íi]culo 1\>,\<Art.? ?1\> |
+| Disposición derogatoria única |                              |                                |
 
 ## Adición de una versión
 
