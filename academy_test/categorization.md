@@ -191,26 +191,21 @@ Esto es especialmente importante si se espera realizar futuras importaciones mas
 
 ### Formato sugerido 
 
+Para garantizar una correcta interpretación y tramitación de la solicitud, se recomienda seguir el siguiente formato estructurado. Este esquema permite detallar de forma clara y ordenada toda la información necesaria para incorporar nuevas versiones dentro de un tema existente.
+
 
 ```
-╔══════════════════════════════════════╗
-║                                      ║
-║ Nombre del tema:____________________ ║
-║ Versión inicial:____________________ ║
-║                                      ║
-╟──────────────────────────────────────╢
-║                                      ║
-║ ┌────────────────┬─────────────────┐ ║
-║ │ Categoría      │ Palabras clave  │ ║
-║ ├────────────────┼─────────────────┤ ║
-║ │                │                 │ ║
-║ ├────────────────┼─────────────────┤ ║
-║                 ···
-║ ├────────────────┼─────────────────┤ ║
-║ │                │                 │ ║
-║ └────────────────┴─────────────────┘ ║
-║                                      ║
-╚══════════════════════════════════════╝
+Nombre del tema:____________________ 
+Versión inicial:____________________ 
+┌────────────────┬─────────────────┐
+│ Categoría      │ Palabras clave  │
+├────────────────┼─────────────────┤
+│                │                 │
+├────────────────┼─────────────────┤
+                ···
+├────────────────┼─────────────────┤
+│                │                 │
+└────────────────┴─────────────────┘
 ```
 
 ### Ejemplo 
@@ -219,6 +214,7 @@ Solicito la creación del tema **Resolución de 7 de mayo de 2014** con versión
 
 
 **Nombre del tema:** *Resolución de 7 de mayo de 2014*
+
 **Versión inicial:** *23/05/2014*
 
 | Categoría  | Palabras clave                 |
@@ -241,11 +237,20 @@ En caso de que un tema ya existente sufra una modificación normativa o estructu
 
 ### Formato sugerido 
 
-| Tema   | Versión inicial | Categorías afectadas | Categorías a añadir | Categorías a archivar |
-| ------ | --------------- | -------------------- | ------------------- | --------------------- |
-| &nbsp; |                 |                      |                     |                       |
-| &nbsp; |                 |                      |                     |                       |
+Para garantizar una correcta interpretación y tramitación de la solicitud, se recomienda seguir el siguiente formato estructurado. Este esquema permite detallar de forma clara y ordenada toda la información necesaria para incorporar nuevas versiones dentro de un tema existente.
 
+
+```
+┌──────┬───────────┬──────────────────────┬─────────────────────┬─────────────────────────┐
+│ Tema │ Versión   │ Categorías afectadas │Categorías a añadir  │ Categorías a archivar   │
+├──────┼───────────┼──────────────────────┼─────────────────────┼─────────────────────────┤
+│      │           │                      │                     │                         │
+├──────┼───────────┼──────────────────────┼─────────────────────┼─────────────────────────┤
+      ···         ···                    ···                   ···
+├──────┼───────────┼──────────────────────┼─────────────────────┼─────────────────────────┤
+│      │           │                      │                     │                         │
+└──────┴───────────┴──────────────────────┴─────────────────────┴─────────────────────────┘
+```
 
 
 ### Ejemplo 
