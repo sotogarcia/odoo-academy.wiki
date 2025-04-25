@@ -195,8 +195,9 @@ Para garantizar una correcta interpretación y tramitación de la solicitud, se 
 
 
 ```
-Nombre del tema:____________________ 
-Versión inicial:____________________ 
+Nombre del tema:______________________________________
+Versión inicial:______________________________________
+
 ┌────────────────┬─────────────────┬─────────────────┐
 │ Categoría      │ Descripción     │ Palabras clave  │
 ├────────────────┼─────────────────┼─────────────────┤
@@ -212,6 +213,7 @@ Versión inicial:____________________
 
 Solicito la creación del tema **Resolución de 7 de mayo de 2014** con versión inicial **23/05/2014**, incluyendo las siguientes categorías y palabras clave asociadas:
 
+---
 
 **Nombre del tema:** *Resolución de 7 de mayo de 2014, de la Secretaría de Estado de Administraciones Públicas, por la que se establece el procedimiento de aprobación y gestión de listas de candidatos a personal funcionario interino de los Cuerpos de la Administración General del Estado, cuya selección se encomienda a la Comisión Permanente de Selección*
 
@@ -227,6 +229,8 @@ Solicito la creación del tema **Resolución de 7 de mayo de 2014** con versión
 | Artículo 5 | Recursos | \<Art[íi]culo 1\>,\<Art.? ?1\>       | \<Art[íi]culo 5\>,\<Art\.? ?5\> |
 | Disposición derogatoria única |                              | \<disposici[oó]n\>              |
 | Firma      |                                                 | \<firma\>                       |
+
+---
 
 > *NOTA:* En las palabras clave NO se hace distición entre mayúsculas y minúsculas.
 
@@ -246,15 +250,15 @@ Para garantizar una correcta interpretación y tramitación de la solicitud, se 
 
 
 ```
-┌──────┬───────────┬──────────────────────┬─────────────────────┬─────────────────────────┐
-│ Tema │ Versión   │ Categorías afectadas │Categorías a añadir  │ Categorías a archivar   │
-├──────┼───────────┼──────────────────────┼─────────────────────┼─────────────────────────┤
-│      │           │                      │                     │                         │
-├──────┼───────────┼──────────────────────┼─────────────────────┼─────────────────────────┤
-      ···         ···                    ···                   ···
-├──────┼───────────┼──────────────────────┼─────────────────────┼─────────────────────────┤
-│      │           │                      │                     │                         │
-└──────┴───────────┴──────────────────────┴─────────────────────┴─────────────────────────┘
+┌──────┬───────────┬──────────────────────┬──────────────────────┬─────────────────────────┐
+│ Tema │ Versión   │ Categorías afectadas │ Categorías a añadir  │ Categorías a archivar   │
+├──────┼───────────┼──────────────────────┼──────────────────────┼─────────────────────────┤
+│      │           │                      │                      │                         │
+├──────┼───────────┼──────────────────────┼──────────────────────┼─────────────────────────┤
+      ···         ···                    ···                    ···
+├──────┼───────────┼──────────────────────┼──────────────────────┼─────────────────────────┤
+│      │           │                      │                      │                         │
+└──────┴───────────┴──────────────────────┴──────────────────────┴─────────────────────────┘
 ```
 
 
