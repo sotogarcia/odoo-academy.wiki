@@ -86,18 +86,49 @@ Las etiquetas pueden ser:
 
 Este sistema proporciona libertad clasificatoria adicional sin interferir en la estructura temática oficial, facilitando enfoques más versátiles en la gestión de preguntas.
 
-
 ## Categorización manual
 
-El módulo de test ofrece una vista de lista que facilita la categorización manual de las preguntas. Hay dos formas de acceder a ella:
+El módulo de test proporciona una **vista específica** para realizar la **categorización manual** de preguntas de forma rápida y visual. Esta funcionalidad resulta útil cuando se requiere revisar y asignar atributos de clasificación (tema, categoría, tipo, dificultad, etc.) a preguntas que ya están en el sistema.
 
-- La primera y más frecuente es marcando la opción **Verificación posterior** en el asistente para **Importar un conjunto de preguntas** (Véase [Asistente para importación](import-wizard).)
-- La segunda forma, si las preguntas ya están en el sistema se requiere modificar su clasificación, consiste en seleccionarlas en la vista de lista (Véase como [localizar preguntas](questions#localizar).) y emplear la **Acción** denominada **Categorización manual**.
+Existen dos formas principales de acceder a esta vista:
+
+---
+
+### Acceder desde el asistente para importar preguntas
+
+La forma más habitual de utilizar esta herramienta es tras importar nuevas preguntas. Para ello, basta con marcar la opción **Verificación posterior** en el [Asistente para importación](import-wizard). Al finalizar la importación, se redirige automáticamente a la vista de **Categorización manual** para completar los atributos necesarios.
+
+---
+
+### Acceder a partir de un conjunto de preguntas seleccionado
+
+También es posible acceder de forma manual desde la vista de lista, seleccionando previamente un grupo de preguntas que ya se encuentran registradas en el sistema. Para ello:
+
+1. Ir a la vista de lista de preguntas.
+2. Activar las casillas de selección.
+3. Acceder al menú **Acción**.
+4. Elegir la opción **Categorización manual**.
 
 ![Acceder a la vista](images/academy-tests-questions-manual-massive-categorization-action.png)
 
+---
+
+Antes de acceder a la vista, el sistema solicitará seleccionar qué **atributos de clasificación** se desea mostrar y modificar (tema, categoría, dificultad, tipo, etc.). Esto permite adaptar la vista a cada necesidad concreta.
+
 ![Seleccionar las columnas](images/academy-tests-questions-manual-massive-categorization-options.png)
+
+> **NOTA:** Si se mantiene activa la opción **Por defecto** dentro del apartado **Filtros**, es posible que no se visualicen todas las preguntas seleccionadas. Se recomienda desmarcar esta opción si se quiere trabajar con el conjunto completo.
+
+---
+
+Una vez dentro de la **vista de categorización manual**, se mostrará en cada fila una pregunta, con su enunciado a la izquierda y los campos seleccionados como columnas editables a la derecha.
+
 ![La vista de categorización manual](images/academy-tests-questions-manual-massive-categorization-view.png)
+
+Los campos pueden modificarse directamente desde esta vista. Los cambios se guardan **de forma automática** al salir de la celda, sin necesidad de utilizar el botón **Guardar**.
+
+> **NOTA:** La modificación manual en esta vista es especialmente útil para tareas de curación de contenidos o revisiones colaborativas del banco de preguntas.
+
 
 ## Categorización masiva
 
