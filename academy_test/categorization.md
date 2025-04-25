@@ -39,6 +39,8 @@ Por ejemplo, si el tema es la **Constitución Española**, las categorías podr�
 
 Este sistema jerárquico permite localizar, filtrar y agrupar las preguntas de forma coherente y reutilizable.
 
+### Versiones
+
 Dado que los contenidos normativos y formativos pueden variar con el tiempo, el sistema incorpora el concepto de **versiones**.
 
 Un **tema** puede tener asignadas una o varias versiones, que corresponden a distintas vigencias legales, actualizaciones curriculares o periodos de aplicación. Cada pregunta puede estar asociada a una o más de estas versiones, lo que permite mantener distintas redacciones válidas para el mismo contenido.
@@ -51,7 +53,7 @@ Por ejemplo, en el caso de la **Constitución Española**:
 
 Las preguntas asociadas a esos artículos deben especificar a qué versión hacen referencia. En el caso del artículo 49, es recomendable mantener al menos dos redacciones diferentes: una válida hasta 2023 y otra válida a partir de 2024.
 
-### Tipo
+### Tipología
 
 Las preguntas pueden tener diferentes finalidades y grados de complejidad funcional. Aunque en los cuestionarios predominan las preguntas de tipo **teórico**, el sistema contempla otras tipologías con fines evaluativos diversos.
 
@@ -86,6 +88,10 @@ Este sistema proporciona libertad clasificatoria adicional sin interferir en la 
 
 
 ## Categorización manual
+
+El módulo de test ofrece una vista de lista que facilita la categorización manual de las preguntas. Hay dos formas de acceder a ella:
+
+- La primera y más frecuente es marcando la opción **Verificación posterior** en el asistente para **Importar un conjunto de preguntas** (Véase [Asistente para importación](asistente-para-importación).)
 
 ![Acceder a la vista](images/academy-tests-questions-manual-massive-categorization-action.png)
 ![Seleccionar las columnas](images/academy-tests-questions-manual-massive-categorization-options.png)
