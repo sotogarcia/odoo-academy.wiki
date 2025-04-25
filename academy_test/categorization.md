@@ -91,9 +91,11 @@ Este sistema proporciona libertad clasificatoria adicional sin interferir en la 
 
 El módulo de test ofrece una vista de lista que facilita la categorización manual de las preguntas. Hay dos formas de acceder a ella:
 
-- La primera y más frecuente es marcando la opción **Verificación posterior** en el asistente para **Importar un conjunto de preguntas** (Véase [Asistente para importación](asistente-para-importación).)
+- La primera y más frecuente es marcando la opción **Verificación posterior** en el asistente para **Importar un conjunto de preguntas** (Véase [Asistente para importación](import-wizard).)
+- La segunda forma, si las preguntas ya están en el sistema se requiere modificar su clasificación, consiste en seleccionarlas en la vista de lista (Véase como [localizar preguntas](questions#localizar).) y emplear la **Acción** denominada **Categorización manual**.
 
 ![Acceder a la vista](images/academy-tests-questions-manual-massive-categorization-action.png)
+
 ![Seleccionar las columnas](images/academy-tests-questions-manual-massive-categorization-options.png)
 ![La vista de categorización manual](images/academy-tests-questions-manual-massive-categorization-view.png)
 
