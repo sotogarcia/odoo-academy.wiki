@@ -232,12 +232,55 @@ Contiene dos bloques:
 
 ## Editar como texto
 
-> Indicar que se puede modificar como texto
+Además de la edición tradicional mediante formulario, el sistema permite modificar preguntas en formato de texto plano. Esta funcionalidad resulta especialmente útil para realizar correcciones rápidas, revisar múltiples preguntas en bloque o adaptar textos desde fuentes externas.
 
-> Indicar que se pueden modificar masivamente como texto
+Para utilizar esta función, es necesario acceder a la **vista de lista**, activar las casillas de las preguntas deseadas y seleccionar la opción **Editar preguntas** desde el menú **Acción**.
 
-> Explicar la estructura del contenido. Es la misma que para el asistente de 
-> importación, por lo que quizá convenga ponerla en una página aparte.
+![Editar como texto](images/academy-tests-questions-action-edit-as-text.png)
+
+Al seleccionar esta opción, se abrirá una ventana emergente con un área de edición en la que se muestra el contenido de las preguntas seleccionadas en formato estructurado.
+
+![Editar como texto](images/academy-tests-questions-form-edit-as-text.png)
+
+El formato debe respetar la siguiente estructura:
+
+- El **número de pregunta** aparece al inicio, seguido de punto y espacio.
+- El **enunciado** se redacta a continuación del número.
+- Las **respuestas** se indican con letras (`a)`, `b)`, etc.). La **respuesta correcta** se marca con `x)` en lugar de la letra correspondiente.
+- Puede incluirse una **línea previa de descripción** iniciada con el carácter `>`, así como un **preámbulo** antes del enunciado.
+- Debe dejarse **una línea en blanco entre preguntas** para facilitar su separación.
+
+### Ejemplo de formato:
+
+```
+> Pregunta de ejemplo tradicional utilizada en contextos humorísticos y de lógica elemental.
+Pregunta trampa... si no se lee con atención.
+1. ¿De qué color es el caballo blanco de Santiago?
+a) Negro
+b) Marrón
+x) Blanco
+d) Gris
+```
+
+En este ejemplo pueden observarse todos los elementos admitidos en la edición como texto:
+
+- `> Pregunta de ejemplo...`  
+  Línea opcional de **descripción**. Se usa para registrar observaciones sobre la intención didáctica, el tipo de lógica aplicada o el uso habitual de la pregunta.
+
+- `Pregunta trampa...`  
+  Línea de **preámbulo**. Aparece justo antes del enunciado y sirve como introducción contextual. También puede utilizarse para formular escenarios o antecedentes.
+
+- `1. ¿De qué color es el caballo blanco de Santiago?`  
+  Línea del **enunciado**, que debe comenzar por el número de la pregunta seguido de punto y espacio. Es el texto central que plantea la cuestión.
+
+- `a) Negro`, `b) Marrón`, `d) Gris`  
+  Son las **alternativas de respuesta incorrectas**. Cada una debe comenzar con una letra seguida de paréntesis (`a)`, `b)`, `c)`, etc.), lo que permite identificarlas visualmente y mantener un formato estándar.
+
+- `x) Blanco`  
+  Es la **respuesta correcta**. En lugar de una letra, se utiliza el marcador especial `x)` para indicar que esa opción debe considerarse como válida. Solo debe emplearse una vez en preguntas de respuesta única.
+
+Para que el sistema procese varias preguntas correctamente, es imprescindible dejar **una línea en blanco entre preguntas**.
+
 
 ## Estados
 
