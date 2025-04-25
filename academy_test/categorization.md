@@ -92,13 +92,11 @@ El módulo de test proporciona una **vista específica** para realizar la **cate
 
 Existen dos formas principales de acceder a esta vista:
 
----
 
 ### Acceder desde el asistente para importar preguntas
 
 La forma más habitual de utilizar esta herramienta es tras importar nuevas preguntas. Para ello, basta con marcar la opción **Verificación posterior** en el [Asistente para importación](import-wizard). Al finalizar la importación, se redirige automáticamente a la vista de **Categorización manual** para completar los atributos necesarios.
 
----
 
 ### Acceder a partir de un conjunto de preguntas seleccionado
 
@@ -111,7 +109,6 @@ También es posible acceder de forma manual desde la vista de lista, seleccionan
 
 ![Acceder a la vista](images/academy-tests-questions-manual-massive-categorization-action.png)
 
----
 
 Antes de acceder a la vista, el sistema solicitará seleccionar qué **atributos de clasificación** se desea mostrar y modificar (tema, categoría, dificultad, tipo, etc.). Esto permite adaptar la vista a cada necesidad concreta.
 
@@ -119,7 +116,6 @@ Antes de acceder a la vista, el sistema solicitará seleccionar qué **atributos
 
 > **NOTA:** Si se mantiene activa la opción **Por defecto** dentro del apartado **Filtros**, es posible que no se visualicen todas las preguntas seleccionadas. Se recomienda desmarcar esta opción si se quiere trabajar con el conjunto completo.
 
----
 
 Una vez dentro de la **vista de categorización manual**, se mostrará en cada fila una pregunta, con su enunciado a la izquierda y los campos seleccionados como columnas editables a la derecha.
 
