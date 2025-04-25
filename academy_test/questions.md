@@ -351,6 +351,23 @@ Se recomienda utilizar esta opción solo cuando se tenga la certeza de que la pr
 
 ## Propiedad intelectual
 
-> El atributo autoría
+Cada pregunta está asociada a una persona responsable, denominada **Titular**, que asume la responsabilidad de su creación, mantenimiento y posibles usos. Esta figura puede haber redactado directamente la pregunta o haberla recopilado de otras fuentes.
 
-> Consideraciones sobre la autoría y el respeto por la propiedad intelectual
+El titular es la persona encargada de garantizar la calidad, adecuación y vigencia del contenido, así como de autorizar su uso en evaluaciones, simulacros o publicaciones. También es quien puede realizar revisiones o aceptar propuestas de mejora.
+
+**Sólo** en aquellos casos en los que la persona titular no pueda asumir estas funciones —de forma temporal o permanente— o autorice expresamente su gestión por otra persona, es posible designar una **Delegación**. Esta opción transfiere la capacidad de gestionar la pregunta a otra persona usuaria del sistema.
+
+Los campos asociados a esta gestión se encuentran en la pestaña **Propiedades**, tanto en la creación como en la modificación de una pregunta.
+
+![Propiedad intelectual](images/academy-tets-questions-create-form-tabs-properties.png)
+
+Los campos relevantes son:
+
+- **Titular**: persona a la que se asigna la responsabilidad sobre la pregunta.
+- **Delegar**: persona designada para asumir temporal o complementariamente la gestión.
+- **Autoría**: casilla que indica si la pregunta ha sido creada directamente por el titular.  
+  - Si está **activada**, implica que la redacción es original del titular.
+  - Si está **desactivada**, significa que la pregunta ha sido adaptada o recopilada desde otras fuentes, aunque su gestión sigue correspondiéndole.
+
+> Estos campos pueden establecerse tanto al [crear](#crear) como al [modificar](#modificar) una pregunta.
+
