@@ -238,7 +238,7 @@ Solicito la creación del tema **Resolución de 7 de mayo de 2014** con versión
 
 **Versión inicial:** *23/05/2014*
 
-<font size="-3">
+<div style="font-size: 10pt">
 
 | Categoría  | Descripción                                     | Palabras clave                  | Provisional |
 | ---------- | ----------------------------------------------- | ------------------------------- | ----------- |
@@ -253,7 +253,7 @@ Solicito la creación del tema **Resolución de 7 de mayo de 2014** con versión
 | Miscelánea |                                                 |                                 | No          |
 | Sin categoría |                                              |                                 | Sí          |
 
-</font>
+</div>
 
 ---
 
@@ -267,6 +267,26 @@ En caso de que un tema ya existente sufra una modificación normativa o estructu
 - Las **categorías afectadas** por los cambios.
 - Nuevas **categorías a añadir**, si procede.
 - **Categorías a archivar**, si alguna ha quedado obsoleta.
+
+### Procedimiento de incorporación de una nueva versión
+
+Cuando se solicita la incorporación de una nueva versión para un tema existente, el sistema lleva a cabo el siguiente procedimiento de actualización:
+
+- **Preguntas no afectadas:**  
+  La nueva versión se **añade automáticamente** a todas las preguntas vinculadas al tema que **no están relacionadas** con las categorías afectadas por los cambios. Estas preguntas no requieren modificación de su contenido, por lo que continúan disponibles sin necesidad de revisión.
+
+- **Preguntas afectadas:**  
+  Las preguntas vinculadas a las **categorías afectadas** serán **duplicadas**.  
+  - La copia original mantiene su vinculación a las versiones anteriores.
+  - La nueva copia se crea en **estado Borrador** y se vincula exclusivamente a la nueva versión.
+  - Estas nuevas copias deberán ser revisadas, actualizadas y validadas por las personas responsables antes de poder ser utilizadas en test.
+
+- **Notificación a responsables:**  
+  Una vez completado el proceso, el sistema enviará una **notificación automática** a las personas responsables de las preguntas duplicadas.  
+  Esta notificación informará de que tienen preguntas pendientes de revisión y validación, facilitando así la actualización controlada del banco de preguntas.
+
+> **NOTA:** Las preguntas duplicadas permanecerán en estado **Borrador** hasta que sean editadas y marcadas como **Lista** tras su revisión.
+
 
 ### Formato sugerido 
 
@@ -284,6 +304,16 @@ Para garantizar una correcta interpretación y tramitación de la solicitud, se 
 │      │           │                      │                      │                         │
 └──────┴───────────┴──────────────────────┴──────────────────────┴─────────────────────────┘
 ```
+
+- **Tema:** nombre completo del tema al que pertenece la nueva versión.
+- **Versión:** fecha o identificador que distingue la nueva versión (por ejemplo, "02/08/2024").
+- **Categorías afectadas:** categorías existentes que deben actualizarse o adaptarse debido a los cambios de versión.
+- **Categorías a añadir:** nuevas categorías que deben incorporarse como parte de la versión.
+- **Categorías a archivar:** categorías que quedarán obsoletas y deben ser desactivadas o archivadas.
+
+> **NOTA:**  
+> Si las **categorías a añadir** requieren información adicional, como **descripción**, **palabras clave** o su carácter **provisional**, debe incluirse una tabla complementaria siguiendo el formato establecido para la solicitud de [nuevos temas](#nuevo-tema).  
+> Esto permite registrar de manera precisa todos los datos necesarios para la correcta configuración de las nuevas categorías en el sistema.
 
 
 ### Ejemplo 
