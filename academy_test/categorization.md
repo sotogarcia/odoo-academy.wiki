@@ -238,6 +238,8 @@ Solicito la creación del tema **Resolución de 7 de mayo de 2014** con versión
 
 **Versión inicial:** *23/05/2014*
 
+<div style="font-size: 10pt">
+
 | Categoría  | Descripción                                     | Palabras clave                  | Provisional |
 | ---------- | ----------------------------------------------- | ------------------------------- | ----------- |
 | Preámbulo  |                                                 | \<pre[aá]mbulo\>                | No          |
@@ -250,6 +252,8 @@ Solicito la creación del tema **Resolución de 7 de mayo de 2014** con versión
 | Firma      |                                                 | \<firma\>                       | No          |
 | Miscelánea |                                                 |                                 | No          |
 | Sin categoría |                                              |                                 | Sí          |
+
+</div>
 
 ---
 
