@@ -215,9 +215,9 @@ Solicito la creación del tema **Resolución de 7 de mayo de 2014** con versión
 
 ---
 
-**Nombre del tema:** *Resolución de 7 de mayo de 2014, de la Secretaría de Estado de Administraciones Públicas*
-**Descripción:** *Resolución de 7 de mayo de 2014, de la Secretaría de Estado de Administraciones Públicas, por la que se establece el procedimiento de aprobación y gestión de listas de candidatos a personal funcionario interino de los Cuerpos de la Administración General del Estado, cuya selección se encomienda a la Comisión Permanente de Selección*
-**Versión inicial:** *23/05/2014*
+- **Nombre del tema:** *Resolución de 7 de mayo de 2014, de la Secretaría de Estado de Administraciones Públicas*
+- **Descripción:** *Resolución de 7 de mayo de 2014, de la Secretaría de Estado de Administraciones Públicas, por la que se establece el procedimiento de aprobación y gestión de listas de candidatos a personal funcionario interino de los Cuerpos de la Administración General del Estado, cuya selección se encomienda a la Comisión Permanente de Selección*
+- **Versión inicial:** *23/05/2014*
 
 | Categoría  | Descripción                                     | Palabras clave                  |
 | ---------- | ----------------------------------------------- | ------------------------------- |
