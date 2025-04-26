@@ -36,9 +36,6 @@ día a día.
 	- [Categorización manual](categorization#categorización-manual)
 	- [Categorización masiva](categorization#categorización-masiva)
 	- [Solicitud de nuevos temas](categorization#solicitud-de-nuevos-temas)
-- [**Asistente para categorización masiva**](bulk-categorization-wizard)
-	- Requisitos
-    - Pasos del asistente
 - [**Los test**](tests)
 	- Localizar
 	- Crear
