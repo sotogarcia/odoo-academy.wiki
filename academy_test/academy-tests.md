@@ -28,9 +28,14 @@ día a día.
     - [Paso 2](import-wizard#paso-2)
 - [**Categorización**](categorization)
 	- [Estructura](categorization#estructura)
-	- [Estructura](categorization#categorización-manual)
-	- [Estructura](categorization#categorización-masiva)
-	- [Estructura](categorization#solicitud-de-nuevos-temas)
+		- [Temas y categorías](categorization#temas-y-categorías)
+		- [Versiones](categorization#versiones)
+		- [Tipología](categorization#tipología)
+		- [Dificultad](categorization#eificultad)
+		- [Etiquetas](categorization#etiquetas)
+	- [Categorización manual](categorization#categorización-manual)
+	- [Categorización masiva](categorization#categorización-masiva)
+	- [Solicitud de nuevos temas](categorization#solicitud-de-nuevos-temas)
 - [**Asistente para categorización masiva**](bulk-categorization-wizard)
 	- Requisitos
     - Pasos del asistente
