@@ -172,7 +172,7 @@ Una vez verificados los datos, basta con confirmar para aplicar la actualizació
 > **NOTA:** Esta operación es irreversible desde el propio asistente. Se recomienda utilizar con precaución, especialmente cuando se seleccionan acciones de reemplazo.
 
 
-## Solicitudes
+## Solicitud de nuevos temas
 
 El módulo de test no permite la creación libre de nuevos temas ni versiones por parte de las personas usuarias. Para mantener la coherencia estructural y evitar duplicidades, la incorporación de nuevos contenidos temáticos debe ser gestionada por una persona **administradora** o un **técnico o técnica de formación habilitado/a**.
 

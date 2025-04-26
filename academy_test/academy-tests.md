@@ -27,9 +27,10 @@ día a día.
 	- [Paso 1](import-wizard#paso-1)
     - [Paso 2](import-wizard#paso-2)
 - [**Categorización**](categorization)
-	- Categorizar una pregunta
-	- Vista de Categoriación manual
-	- Actualización de temas
+	- [Estructura](categorization#estructura)
+	- [Estructura](categorization#categorización-manual)
+	- [Estructura](categorization#categorización-masiva)
+	- [Estructura](categorization#solicitud-de-nuevos-temas)
 - [**Asistente para categorización masiva**](bulk-categorization-wizard)
 	- Requisitos
     - Pasos del asistente
