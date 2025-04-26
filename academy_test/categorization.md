@@ -218,12 +218,11 @@ Versión inicial: ____________________________________________________
 
 - **Categoría**
   - **Categoría**: nombre de la categoría que se asociará dentro del tema.
-  - **Descripción**: texto breve que aclare el contenido o finalidad de la categoría.
-  - **Palabras clave**: términos o expresiones regulares que servirán para autoclasificar preguntas en esta categoría.
-  - **Provisional**: indicar **Sí** o **No** según si la categoría debe considerarse estable o sujeta a futuras modificaciones.
+  - **Descripción**: nombre largo o texto breve que aclare el contenido o finalidad de la categoría.
+  - **Palabras clave**: términos o expresiones regulares, separados por comas, que servirán para autoclasificar preguntas en esta categoría.
+  - **Provisional**: indicar **Sí** o **No** según si la categoría debe considerarse definitiva o de carácter temporal.
 
-> **NOTA:** La definición clara y precisa de las categorías y sus palabras clave facilita enormemente el proceso de autocategorización y mantiene la coherencia del banco de preguntas.
-
+> **NOTA:** Una tarea programada del sistema informará a las personas responsables de las preguntas vinculadas a temas o categorías provisionales sobre la necesidad de reclasificarlas. Este aviso facilita el mantenimiento actualizado y estructurado del banco de preguntas, promoviendo que todas las preguntas queden finalmente vinculadas a elementos definitivos.
 
 ### Ejemplo 
 
@@ -235,20 +234,22 @@ Solicito la creación del tema **Resolución de 7 de mayo de 2014** con versión
 
 **Descripción:** *Resolución de 7 de mayo de 2014, de la Secretaría de Estado de Administraciones Públicas, por la que se establece el procedimiento de aprobación y gestión de listas de candidatos a personal funcionario interino de los Cuerpos de la Administración General del Estado, cuya selección se encomienda a la Comisión Permanente de Selección*
 
+**Provisional:** *No*
+
 **Versión inicial:** *23/05/2014*
 
-| Categoría  | Descripción                                     | Palabras clave                  |
-| ---------- | ----------------------------------------------- | ------------------------------- |
-| Preámbulo  |                                                 | \<pre[aá]mbulo\>                |
-| Artículo 1 | Objeto                                          | \<Art[íi]culo 1\>,\<Art\.? ?1\> |
-| Artículo 2 | Aprobación de las listas de candidatos          | \<Art[íi]culo 2\>,\<Art\.? ?2\> |
-| Artículo 3 | Gestión y selección de las listas de candidatos | \<Art[íi]culo 3\>,\<Art\.? ?3\> |
-| Artículo 4 | Nombramiento de funcionarios interinos          | \<Art[íi]culo 4\>,\<Art\.? ?4\> |
-| Artículo 5 | Recursos | \<Art[íi]culo 1\>,\<Art.? ?1\>       | \<Art[íi]culo 5\>,\<Art\.? ?5\> |
-| Disposición derogatoria única |                              | \<disposici[oó]n\>              |
-| Firma      |                                                 | \<firma\>                       |
-| Miscelánea |                                                 |                                 |
-| Sin categoría |                                              |                                 |
+| Categoría  | Descripción                                     | Palabras clave                  | Provisional |
+| ---------- | ----------------------------------------------- | ------------------------------- | ----------- |
+| Preámbulo  |                                                 | \<pre[aá]mbulo\>                | No          |
+| Artículo 1 | Objeto                                          | \<Art[íi]culo 1\>,\<Art\.? ?1\> | No          |
+| Artículo 2 | Aprobación de las listas de candidatos          | \<Art[íi]culo 2\>,\<Art\.? ?2\> | No          |
+| Artículo 3 | Gestión y selección de las listas de candidatos | \<Art[íi]culo 3\>,\<Art\.? ?3\> | No          |
+| Artículo 4 | Nombramiento de funcionarios interinos          | \<Art[íi]culo 4\>,\<Art\.? ?4\> | No          |
+| Artículo 5 | Recursos | \<Art[íi]culo 1\>,\<Art.? ?1\>       | \<Art[íi]culo 5\>,\<Art\.? ?5\> | No          |
+| Disposición derogatoria única |                              | \<disposici[oó]n\>              | No          |
+| Firma      |                                                 | \<firma\>                       | No          |
+| Miscelánea |                                                 |                                 | No          |
+| Sin categoría |                                              |                                 | Sí          |
 
 ---
 
