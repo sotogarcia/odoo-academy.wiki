@@ -267,26 +267,6 @@ En caso de que un tema ya existente sufra una modificación normativa o estructu
 > Si las **categorías a añadir** requieren información adicional, como **descripción**, **palabras clave** o su carácter **provisional**, debe incluirse una tabla complementaria siguiendo el formato establecido para la solicitud de [nuevos temas](#nuevo-tema).  
 > Esto permite registrar de manera precisa todos los datos necesarios para la correcta configuración de las nuevas categorías en el sistema.
 
-### Procedimiento de incorporación de una nueva versión
-
-Cuando se solicita la incorporación de una nueva versión para un tema existente, el sistema lleva a cabo el siguiente procedimiento de actualización:
-
-- **Preguntas no afectadas:**  
-  La nueva versión se **añade automáticamente** a todas las preguntas vinculadas al tema que **no están relacionadas** con las categorías afectadas por los cambios. Estas preguntas no requieren modificación de su contenido, por lo que continúan disponibles sin necesidad de revisión.
-
-- **Preguntas afectadas:**  
-  Las preguntas vinculadas a las **categorías afectadas** serán **duplicadas**.  
-  - La copia original mantiene su vinculación a las versiones anteriores.
-  - La nueva copia se crea en **estado Borrador** y se vincula exclusivamente a la nueva versión.
-  - Estas nuevas copias deberán ser revisadas, actualizadas y validadas por las personas responsables antes de poder ser utilizadas en test.
-
-- **Notificación a responsables:**  
-  Una vez completado el proceso, el sistema enviará una **notificación automática** a las personas responsables de las preguntas duplicadas.  
-  Esta notificación informará de que tienen preguntas pendientes de revisión y validación, facilitando así la actualización controlada del banco de preguntas.
-
-> **NOTA:** Las preguntas duplicadas permanecerán en estado **Borrador** hasta que sean editadas y marcadas como **Lista** tras su revisión.
-
-
 ### Formato sugerido 
 
 Para garantizar una correcta interpretación y tramitación de la solicitud, se recomienda seguir el siguiente formato estructurado. Este esquema permite detallar de forma clara y ordenada toda la información necesaria para incorporar nuevas versiones dentro de un tema existente.
@@ -312,5 +292,22 @@ Solicito la incorporación de una nueva versión para el tema *Ley 40/2015, de 1
 | Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público | 02/08/2024 | Artículo 54 | Artículo 55 Bis, Artículo 84 Bis | / |
 
 
+### Procedimiento de incorporación de una nueva versión
 
+Cuando se solicita la incorporación de una nueva versión para un tema existente, el sistema lleva a cabo el siguiente procedimiento de actualización:
+
+- **Preguntas no afectadas:**  
+  La nueva versión se **añade automáticamente** a todas las preguntas vinculadas al tema que **no están relacionadas** con las categorías afectadas por los cambios. Estas preguntas no requieren modificación de su contenido, por lo que continúan disponibles sin necesidad de revisión.
+
+- **Preguntas afectadas:**  
+  Las preguntas vinculadas a las **categorías afectadas** serán **duplicadas**.  
+  - La copia original mantiene su vinculación a las versiones anteriores.
+  - La nueva copia se crea en **estado Borrador** y se vincula exclusivamente a la nueva versión.
+  - Estas nuevas copias deberán ser revisadas, actualizadas y validadas por las personas responsables antes de poder ser utilizadas en test.
+
+- **Notificación a responsables:**  
+  Una vez completado el proceso, el sistema enviará una **notificación automática** a las personas responsables de las preguntas duplicadas.  
+  Esta notificación informará de que tienen preguntas pendientes de revisión y validación, facilitando así la actualización controlada del banco de preguntas.
+
+> **NOTA:** Las preguntas duplicadas permanecerán en estado **Borrador** hasta que sean editadas y marcadas como **Lista** tras su revisión.
 
