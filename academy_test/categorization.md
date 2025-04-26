@@ -194,20 +194,36 @@ Cuando se desee incorporar un nuevo tema al banco de preguntas, la solicitud deb
 Para garantizar una correcta interpretación y tramitación de la solicitud, se recomienda seguir el siguiente formato estructurado. Este esquema permite detallar de forma clara y ordenada toda la información necesaria para incorporar nuevas versiones dentro de un tema existente.
 
 ```
-Nombre del tema:______________________________________
-Descripción....:______________________________________
-Versión inicial:______________________________________
+Nombre del tema: ____________________________________________________
+Descripción....: ____________________________________________________
+Provisional....: ____________________________________________________
+Versión inicial: ____________________________________________________
 
-┌────────────────┬─────────────────┬─────────────────┐
-│ Categoría      │ Descripción     │ Palabras clave  │
-├────────────────┼─────────────────┼─────────────────┤
-│                │                 │                 │
-├────────────────┼─────────────────┼─────────────────┤
-                ···               ···
-├────────────────┼─────────────────┼─────────────────┤
-│                │                 │                 │
-└────────────────┴─────────────────┴─────────────────┘
+┌────────────────┬─────────────────┬──────────────────┬─────────────┐
+│ Categoría      │ Descripción     │ Palabras clave   │ Provisional │
+├────────────────┼─────────────────┼──────────────────┼─────────────┤
+│                │                 │                  │             │
+├────────────────┼─────────────────┼──────────────────┼─────────────┤
+                ···               ···                ···
+├────────────────┼─────────────────┼──────────────────┼─────────────┤
+│                │                 │                  │             │
+└────────────────┴─────────────────┴──────────────────┴─────────────┘
 ```
+
+- **Tema**
+  - **Nombre del tema**: nombre que se mostrará en el sistema y que servirá para localizar preguntas asociadas.
+  - **Descripción**: nombre largo o texto explicativo que amplía el significado o alcance del nombre.
+  - **Provisional**: indicar **Sí** o **No** según si el tema es definitivo o temporal (por ejemplo, borradores en construcción o normativas en proyecto).
+  - **Versión inicial**: fecha o identificador correspondiente a la primera versión del tema.
+
+- **Categoría**
+  - **Categoría**: nombre de la categoría que se asociará dentro del tema.
+  - **Descripción**: texto breve que aclare el contenido o finalidad de la categoría.
+  - **Palabras clave**: términos o expresiones regulares que servirán para autoclasificar preguntas en esta categoría.
+  - **Provisional**: indicar **Sí** o **No** según si la categoría debe considerarse estable o sujeta a futuras modificaciones.
+
+> **NOTA:** La definición clara y precisa de las categorías y sus palabras clave facilita enormemente el proceso de autocategorización y mantiene la coherencia del banco de preguntas.
+
 
 ### Ejemplo 
 
@@ -231,6 +247,8 @@ Solicito la creación del tema **Resolución de 7 de mayo de 2014** con versión
 | Artículo 5 | Recursos | \<Art[íi]culo 1\>,\<Art.? ?1\>       | \<Art[íi]culo 5\>,\<Art\.? ?5\> |
 | Disposición derogatoria única |                              | \<disposici[oó]n\>              |
 | Firma      |                                                 | \<firma\>                       |
+| Miscelánea |                                                 |                                 |
+| Sin categoría |                                              |                                 |
 
 ---
 
