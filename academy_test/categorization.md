@@ -192,9 +192,10 @@ Cuando se desee incorporar un nuevo tema al banco de preguntas, la solicitud deb
   - **Palabras clave**: términos o expresiones regulares, separados por comas, que servirán para autoclasificar preguntas en esta categoría.
   - **Provisional**: indicar **Sí** o **No** según si la categoría debe considerarse definitiva o de carácter temporal.
 
+> *NOTA:* Las palabras clave admite expresiones regulares y NO hacen distición entre mayúsculas y minúsculas.
+
 > **NOTA:** Una tarea programada del sistema informará a las personas responsables de las preguntas vinculadas a temas o categorías provisionales sobre la necesidad de reclasificarlas. Este aviso facilita el mantenimiento actualizado y estructurado del banco de preguntas, promoviendo que todas las preguntas queden finalmente vinculadas a elementos definitivos.
 
-> *NOTA:* Las palabras clave admite expresiones regulares y NO hacen distición entre mayúsculas y minúsculas.
 
 ### Formato sugerido 
 
@@ -256,11 +257,15 @@ Solicito la creación del tema **Resolución de 7 de mayo de 2014** con versión
 
 En caso de que un tema ya existente sufra una modificación normativa o estructural, se debe solicitar la incorporación de una **nueva versión** indicando:
 
-- El **tema** afectado.
-- La **nueva versión** (fecha o código).
-- Las **categorías afectadas** por los cambios.
-- Nuevas **categorías a añadir**, si procede.
-- **Categorías a archivar**, si alguna ha quedado obsoleta.
+- **Tema:** nombre completo del tema al que pertenece la nueva versión.
+- **Versión:** fecha o identificador que distingue la nueva versión (por ejemplo, "02/08/2024").
+- **Categorías afectadas:** categorías existentes que deben actualizarse o adaptarse debido a los cambios de versión.
+- **Categorías a añadir:** nuevas categorías que deben incorporarse como parte de la versión.
+- **Categorías a archivar:** categorías que quedarán obsoletas y deben ser desactivadas o archivadas.
+
+> **NOTA:**  
+> Si las **categorías a añadir** requieren información adicional, como **descripción**, **palabras clave** o su carácter **provisional**, debe incluirse una tabla complementaria siguiendo el formato establecido para la solicitud de [nuevos temas](#nuevo-tema).  
+> Esto permite registrar de manera precisa todos los datos necesarios para la correcta configuración de las nuevas categorías en el sistema.
 
 ### Procedimiento de incorporación de una nueva versión
 
@@ -286,7 +291,6 @@ Cuando se solicita la incorporación de una nueva versión para un tema existent
 
 Para garantizar una correcta interpretación y tramitación de la solicitud, se recomienda seguir el siguiente formato estructurado. Este esquema permite detallar de forma clara y ordenada toda la información necesaria para incorporar nuevas versiones dentro de un tema existente.
 
-
 ```
 ┌──────┬───────────┬──────────────────────┬──────────────────────┬─────────────────────────┐
 │ Tema │ Versión   │ Categorías afectadas │ Categorías a añadir  │ Categorías a archivar   │
@@ -298,17 +302,6 @@ Para garantizar una correcta interpretación y tramitación de la solicitud, se 
 │      │           │                      │                      │                         │
 └──────┴───────────┴──────────────────────┴──────────────────────┴─────────────────────────┘
 ```
-
-- **Tema:** nombre completo del tema al que pertenece la nueva versión.
-- **Versión:** fecha o identificador que distingue la nueva versión (por ejemplo, "02/08/2024").
-- **Categorías afectadas:** categorías existentes que deben actualizarse o adaptarse debido a los cambios de versión.
-- **Categorías a añadir:** nuevas categorías que deben incorporarse como parte de la versión.
-- **Categorías a archivar:** categorías que quedarán obsoletas y deben ser desactivadas o archivadas.
-
-> **NOTA:**  
-> Si las **categorías a añadir** requieren información adicional, como **descripción**, **palabras clave** o su carácter **provisional**, debe incluirse una tabla complementaria siguiendo el formato establecido para la solicitud de [nuevos temas](#nuevo-tema).  
-> Esto permite registrar de manera precisa todos los datos necesarios para la correcta configuración de las nuevas categorías en el sistema.
-
 
 ### Ejemplo 
 
