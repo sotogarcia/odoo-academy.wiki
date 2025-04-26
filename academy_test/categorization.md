@@ -182,10 +182,17 @@ Para ello, se recomienda formalizar una **solicitud** clara, indicando la inform
 
 Cuando se desee incorporar un nuevo tema al banco de preguntas, la solicitud debe incluir:
 
-- El **nombre del tema** tal y como debe aparecer en el sistema.
-- La **versión inicial** (fecha o identificación del documento base).
-- Una lista de **categorías** asociadas al tema.
-- Para cada categoría, una o varias **palabras clave** que permitan asociar automáticamente preguntas a dicha categoría mediante la función de **autocategorización**.
+- **Nombre del tema**: nombre que se mostrará en el sistema y que servirá para localizar preguntas asociadas.
+- **Descripción**: nombre largo o texto explicativo que amplía el significado o alcance del nombre.
+- **Provisional**: indicar **Sí** o **No** según si el tema es definitivo o temporal (por ejemplo, borradores en construcción o normativas en proyecto).
+- **Versión inicial**: fecha o identificador correspondiente a la primera versión del tema.
+- **Categorías**: subdivisión dentro del tema que actuará como segundo nivel de clasificacion. Para cada una de las categorías debe figurar:
+  - **Categoría**: nombre de la categoría que se asociará dentro del tema.
+  - **Descripción**: nombre largo o texto breve que aclare el contenido o finalidad de la categoría.
+  - **Palabras clave**: términos o expresiones regulares, separados por comas, que servirán para autoclasificar preguntas en esta categoría.
+  - **Provisional**: indicar **Sí** o **No** según si la categoría debe considerarse definitiva o de carácter temporal.
+
+> **NOTA:** Una tarea programada del sistema informará a las personas responsables de las preguntas vinculadas a temas o categorías provisionales sobre la necesidad de reclasificarlas. Este aviso facilita el mantenimiento actualizado y estructurado del banco de preguntas, promoviendo que todas las preguntas queden finalmente vinculadas a elementos definitivos.
 
 > *NOTA:* Las palabras clave admite expresiones regulares y NO hacen distición entre mayúsculas y minúsculas.
 
@@ -199,6 +206,7 @@ Descripción....: ____________________________________________________
 Provisional....: ____________________________________________________
 Versión inicial: ____________________________________________________
 
+Categorías.....:
 ┌────────────────┬─────────────────┬──────────────────┬─────────────┐
 │ Categoría      │ Descripción     │ Palabras clave   │ Provisional │
 ├────────────────┼─────────────────┼──────────────────┼─────────────┤
@@ -209,20 +217,6 @@ Versión inicial: ____________________________________________________
 │                │                 │                  │             │
 └────────────────┴─────────────────┴──────────────────┴─────────────┘
 ```
-
-- **Tema**
-  - **Nombre del tema**: nombre que se mostrará en el sistema y que servirá para localizar preguntas asociadas.
-  - **Descripción**: nombre largo o texto explicativo que amplía el significado o alcance del nombre.
-  - **Provisional**: indicar **Sí** o **No** según si el tema es definitivo o temporal (por ejemplo, borradores en construcción o normativas en proyecto).
-  - **Versión inicial**: fecha o identificador correspondiente a la primera versión del tema.
-
-- **Categoría**
-  - **Categoría**: nombre de la categoría que se asociará dentro del tema.
-  - **Descripción**: nombre largo o texto breve que aclare el contenido o finalidad de la categoría.
-  - **Palabras clave**: términos o expresiones regulares, separados por comas, que servirán para autoclasificar preguntas en esta categoría.
-  - **Provisional**: indicar **Sí** o **No** según si la categoría debe considerarse definitiva o de carácter temporal.
-
-> **NOTA:** Una tarea programada del sistema informará a las personas responsables de las preguntas vinculadas a temas o categorías provisionales sobre la necesidad de reclasificarlas. Este aviso facilita el mantenimiento actualizado y estructurado del banco de preguntas, promoviendo que todas las preguntas queden finalmente vinculadas a elementos definitivos.
 
 ### Ejemplo 
 
