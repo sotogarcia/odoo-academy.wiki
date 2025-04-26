@@ -245,7 +245,7 @@ Solicito la creación del tema **Resolución de 7 de mayo de 2014** con versión
 | Artículo 2 | Aprobación de las listas de candidatos          | \<Art[íi]culo 2\>,\<Art\.? ?2\> | No          |
 | Artículo 3 | Gestión y selección de las listas de candidatos | \<Art[íi]culo 3\>,\<Art\.? ?3\> | No          |
 | Artículo 4 | Nombramiento de funcionarios interinos          | \<Art[íi]culo 4\>,\<Art\.? ?4\> | No          |
-| Artículo 5 | Recursos | \<Art[íi]culo 1\>,\<Art.? ?1\>       | \<Art[íi]culo 5\>,\<Art\.? ?5\> | No          |
+| Artículo 5 | Recursos                                        | \<Art[íi]culo 5\>,\<Art\.? ?5\> | No          |
 | Disposición derogatoria única |                              | \<disposici[oó]n\>              | No          |
 | Firma      |                                                 | \<firma\>                       | No          |
 | Miscelánea |                                                 |                                 | No          |
