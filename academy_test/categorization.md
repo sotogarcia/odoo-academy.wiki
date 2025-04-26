@@ -185,17 +185,17 @@ Cuando se desee incorporar un nuevo tema al banco de preguntas, la solicitud deb
 - El **nombre del tema** tal y como debe aparecer en el sistema.
 - La **versión inicial** (fecha o identificación del documento base).
 - Una lista de **categorías** asociadas al tema.
-- Para cada categoría, una o varias **palabras clave** (posiblemente usando expresiones regulares) que permitan asociar automáticamente preguntas a dicha categoría mediante autocategorización.
+- Para cada categoría, una o varias **palabras clave** que permitan asociar automáticamente preguntas a dicha categoría mediante la función de **autocategorización**.
 
-Esto es especialmente importante si se espera realizar futuras importaciones masivas o utilizar la función de autocategorización.
+> *NOTA:* Las palabras clave admite expresiones regulares y NO hacen distición entre mayúsculas y minúsculas.
 
 ### Formato sugerido 
 
 Para garantizar una correcta interpretación y tramitación de la solicitud, se recomienda seguir el siguiente formato estructurado. Este esquema permite detallar de forma clara y ordenada toda la información necesaria para incorporar nuevas versiones dentro de un tema existente.
 
-
 ```
 Nombre del tema:______________________________________
+Descripción....:______________________________________
 Versión inicial:______________________________________
 
 ┌────────────────┬─────────────────┬─────────────────┐
@@ -215,7 +215,9 @@ Solicito la creación del tema **Resolución de 7 de mayo de 2014** con versión
 
 ---
 
-**Nombre del tema:** *Resolución de 7 de mayo de 2014, de la Secretaría de Estado de Administraciones Públicas, por la que se establece el procedimiento de aprobación y gestión de listas de candidatos a personal funcionario interino de los Cuerpos de la Administración General del Estado, cuya selección se encomienda a la Comisión Permanente de Selección*
+**Nombre del tema:** *Resolución de 7 de mayo de 2014, de la Secretaría de Estado de Administraciones Públicas*
+
+**Descripción:** *Resolución de 7 de mayo de 2014, de la Secretaría de Estado de Administraciones Públicas, por la que se establece el procedimiento de aprobación y gestión de listas de candidatos a personal funcionario interino de los Cuerpos de la Administración General del Estado, cuya selección se encomienda a la Comisión Permanente de Selección*
 
 **Versión inicial:** *23/05/2014*
 
@@ -232,7 +234,6 @@ Solicito la creación del tema **Resolución de 7 de mayo de 2014** con versión
 
 ---
 
-> *NOTA:* En las palabras clave NO se hace distición entre mayúsculas y minúsculas.
 
 ## Adición de una versión
 
