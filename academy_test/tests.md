@@ -98,7 +98,7 @@ En esta pestaña se gestionan las preguntas que formarán parte del test. Desde 
 - Editar el orden de las preguntas.
 - Visualizar el contenido de cada una de ellas.
 
-![Formulario - Pestaña Preguntas](images/tests-form-view-questions.png)
+![Formulario - Pestaña Preguntas](images/test-form-view-questions.png)
 
 
 ### Detalles
@@ -110,7 +110,7 @@ En esta pestaña se definen los aspectos principales del test, tales como:
 - **Titularidad:** Persona responsable del test, autoría y colaboradores.
 - **Temas asociados:** Temas o bloques de contenido sobre los cuales versa el test.
 
-![Formulario - Pestaña Detalles](images/tests-form-view-details.png)
+![Formulario - Pestaña Detalles](images/test-form-view-details.png)
 
 
 ### Opciones
@@ -123,7 +123,7 @@ Desde esta pestaña se configuran parámetros de presentación y comportamiento,
 - **Tiempo asignado:** Tiempo máximo disponible para completar el test.
 - **Organización de las preguntas:** Saltos de página, reinicio de numeraciones, etc.
 
-![Formulario - Pestaña Opciones](images/tests-form-view-setup.png)
+![Formulario - Pestaña Opciones](images/test-form-view-setup.png)
 
 
 ## Modificar
@@ -161,9 +161,9 @@ Si durante la modificación se realizan cambios importantes que afectan a la est
 
 Existe la posibilidad de emplear el **[Asistente para importación de preguntas](import-wizard)** directamente desde el formulario de test. Este permite incorporar las preguntas al test a la par que se importan al banco de preguntas.
 
-![Iniciar el Asistente](images/tests-form-view-import-question-set.png)
+![Iniciar el Asistente](images/test-form-view-import-question-set.png)
 
-## Archivar y desarchivar
+## Archivar y Desarchivar
 
 En el sistema de gestión de tests, **archivar** un test es una acción recomendable para aquellos casos en los que se desea retirar un test de uso habitual sin eliminarlo permanentemente. Archivar un test permite conservarlo para consultas futuras, estadísticas o para posibles reutilizaciones posteriores, mientras se oculta de la operativa normal.
 
@@ -172,7 +172,7 @@ Para archivar un test:
 1. Accede a la vista de formulario del test que deseas archivar.
 2. Haz clic en el botón **Acción** y selecciona **Archivar**.
 
-![Archivar test](images/tests-form-view-archive.png)
+![Archivar test](images/test-form-view-archive.png)
 
 Una vez archivado, el test mostrará una **banda roja** en la esquina superior derecha con la etiqueta **ARCHIVADO**.
 
@@ -181,7 +181,7 @@ Para desarchivar un test:
 1. Abre el test archivado.
 2. Haz clic nuevamente en **Acción** y selecciona **Desarchivar**.
 
-![Desarchivar test](images/tests-form-view-unarchive.png)
+![Desarchivar test](images/test-form-view-unarchive.png)
 
 
 ## Eliminar
@@ -193,7 +193,7 @@ Para eliminar un test:
 1. En la vista de formulario del test que deseas eliminar, haz clic en el botón **Acción**.
 2. Selecciona **Suprimir**.
 
-![Eliminar test](images/tests-form-view-delete.png)
+![Eliminar test](images/test-form-view-delete.png)
 
 > **NOTA:** El sistema puede solicitar confirmación antes de realizar la eliminación efectiva para evitar pérdidas accidentales.
 
