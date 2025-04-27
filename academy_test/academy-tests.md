@@ -22,7 +22,7 @@ día a día.
 	- [Editar como texto](las-preguntas#editar-como-texto)
 	- [Estados](las-preguntas#estados)
 	- [Eliminar](las-preguntas#eliminar)
-- [**Asistente para importar preguntas**](asistente-de-importación)
+- [**Asistente de importación**](asistente-de-importación)
 	- [Paso 1](asistente-de-importación#paso-1)
     - [Paso 2](asistente-de-importación#paso-2)
 - [**Categorización**](categorizazión)
