@@ -75,6 +75,7 @@ seguimiento de tareas pendientes.
 		- [Solicitud de nuevos temas](information-structure#nuevo-tema)
 	- [Versiones](information-structure#nueva-versión)
 		- [Solicitud de nueva versión](information-structure#solicitud-de-nuevos-temas)
+		- [Procedimiento de incorporación de una nueva versión](information-structure#procedimiento-de-incorporación-de-una-nueva-versión)
 	- [Tipología](information-structure#tipología)
 	- [Dificultad](information-structure#eificultad)
 	- [Etiquetas](information-structure#etiquetas)
