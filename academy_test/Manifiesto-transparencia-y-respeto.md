@@ -1,4 +1,4 @@
-# Exposición de motivos: Transparencia y respeto hacia el trabajo de las profesoras
+# Manifiesto por la transparencia y respeto hacia el trabajo de las profesoras
 
 El presente documento tiene como objetivo exponer las razones fundamentales por las cuales es imprescindible que todas las profesoras tengan pleno conocimiento de las acciones que se realizan con las preguntas que generan, así como el derecho a recibir una respuesta inmediata ante cualquier duda o consulta relacionada. 
 

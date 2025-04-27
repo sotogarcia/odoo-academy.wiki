@@ -44,6 +44,6 @@ La **Autoría** indica el origen de la pregunta:
 
 Este matiz resulta importante para reconocer adecuadamente el trabajo de creación de contenido frente a la labor de recopilación o adaptación.
 
-> **NOTA:** Conviene leer también el manifiesto en favor de la [Transparencia y respeto hacia el trabajo de las profesoras](educators-transparency).
+> **NOTA:** Conviene leer también el manifiesto en favor de la [Manifiesto por la transparencia y respeto hacia el trabajo de las profesoras](Manifiesto-transparencia-y-respeto).
 
 

@@ -1,5 +1,3 @@
-# Categorización
-
 La categorización del banco de preguntas es un aspecto clave en su organización y posterior utilización. Una correcta clasificación facilita tanto la búsqueda como la selección eficiente de preguntas en los procesos de elaboración de cuestionarios, ya sea de forma automatizada mediante filtros o de forma manual durante el diseño de las pruebas.
 
 ## Categorización manual
