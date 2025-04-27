@@ -2,7 +2,7 @@
 
 La gestión de la propiedad intelectual de las preguntas en el sistema se organiza en torno a tres elementos fundamentales: **Titular**, **Delegar** y **Autoría**. Cada uno de ellos define distintos niveles de responsabilidad y control sobre los contenidos.
 
-Estos campos se encuentran disponibles en la pestaña **Propiedades** tanto en la [creación](#crear) como en la [modificación](#modificar) de las preguntas.
+Estos campos se encuentran disponibles en la pestaña **Propiedades** tanto en la [creación](questions#crear) como en la [modificación](questions#modificar) de las preguntas.
 
 ![Propiedad intelectual](images/academy-tets-questions-create-form-tabs-properties.png)
 
