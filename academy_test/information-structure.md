@@ -80,3 +80,144 @@ Las etiquetas pueden ser:
 - **Públicas**: compartidas entre todas las personas usuarias de la plataforma. Requieren privilegios elevados para su creación o modificación.
 
 Este sistema proporciona libertad clasificatoria adicional sin interferir en la estructura temática oficial, facilitando enfoques más versátiles en la gestión de preguntas.
+
+
+## Solicitud de nuevos temas
+
+El módulo de test no permite la creación libre de nuevos temas ni versiones por parte de las personas usuarias. Para mantener la coherencia estructural y evitar duplicidades, la incorporación de nuevos contenidos temáticos debe ser gestionada por una persona **administradora** o un **técnico o técnica de formación habilitado/a**.
+
+Para ello, se recomienda formalizar una **solicitud** clara, indicando la información necesaria según el caso.
+
+## Nuevo tema
+
+Cuando se desee incorporar un nuevo tema al banco de preguntas, la solicitud debe incluir:
+
+- **Nombre del tema**: nombre que se mostrará en el sistema y que servirá para localizar preguntas asociadas.
+- **Descripción**: nombre largo o texto explicativo que amplía el significado o alcance del nombre.
+- **Provisional**: indicar **Sí** o **No** según si el tema es definitivo o temporal (por ejemplo, borradores en construcción o normativas en proyecto).
+- **Versión inicial**: fecha o identificador correspondiente a la primera versión del tema.
+- **Categorías**: subdivisión dentro del tema que actuará como segundo nivel de clasificacion. Para cada una de las categorías debe figurar:
+  - **Categoría**: nombre de la categoría que se asociará dentro del tema.
+  - **Descripción**: nombre largo o texto breve que aclare el contenido o finalidad de la categoría.
+  - **Palabras clave**: términos o expresiones regulares, separados por comas, que servirán para autoclasificar preguntas en esta categoría.
+  - **Provisional**: indicar **Sí** o **No** según si la categoría debe considerarse definitiva o de carácter temporal.
+
+> *NOTA:* Las palabras clave admite expresiones regulares y NO hacen distición entre mayúsculas y minúsculas.
+
+> **NOTA:** Una tarea programada del sistema informará a las personas responsables de las preguntas vinculadas a temas o categorías provisionales sobre la necesidad de reclasificarlas. Este aviso facilita el mantenimiento actualizado y estructurado del banco de preguntas, promoviendo que todas las preguntas queden finalmente vinculadas a elementos definitivos.
+
+
+### Formato sugerido 
+
+Para garantizar una correcta interpretación y tramitación de la solicitud, se recomienda seguir el siguiente formato estructurado. Este esquema permite detallar de forma clara y ordenada toda la información necesaria para incorporar nuevas versiones dentro de un tema existente.
+
+```
+Nombre del tema: ____________________________________________________
+Descripción....: ____________________________________________________
+Provisional....: ____________________________________________________
+Versión inicial: ____________________________________________________
+
+Categorías.....:
+┌────────────────┬─────────────────┬──────────────────┬─────────────┐
+│ Categoría      │ Descripción     │ Palabras clave   │ Provisional │
+├────────────────┼─────────────────┼──────────────────┼─────────────┤
+│                │                 │                  │             │
+├────────────────┼─────────────────┼──────────────────┼─────────────┤
+                ···               ···                ···
+├────────────────┼─────────────────┼──────────────────┼─────────────┤
+│                │                 │                  │             │
+└────────────────┴─────────────────┴──────────────────┴─────────────┘
+```
+
+### Ejemplo 
+
+Solicito la creación del tema **Resolución de 7 de mayo de 2014** con versión inicial **23/05/2014**, incluyendo las siguientes categorías y palabras clave asociadas:
+
+---
+
+**Nombre del tema:** *Resolución de 7 de mayo de 2014, de la Secretaría de Estado de Administraciones Públicas*
+
+**Descripción:** *Resolución de 7 de mayo de 2014, de la Secretaría de Estado de Administraciones Públicas, por la que se establece el procedimiento de aprobación y gestión de listas de candidatos a personal funcionario interino de los Cuerpos de la Administración General del Estado, cuya selección se encomienda a la Comisión Permanente de Selección*
+
+**Provisional:** *No*
+
+**Versión inicial:** *23/05/2014*
+
+<div style="font-size: 10pt">
+
+| Categoría  | Descripción                                     | Palabras clave                  | Provisional |
+| ---------- | ----------------------------------------------- | ------------------------------- | ----------- |
+| Preámbulo  |                                                 | \<pre[aá]mbulo\>                | No          |
+| Artículo 1 | Objeto                                          | \<Art[íi]culo 1\>,\<Art\.? ?1\> | No          |
+| Artículo 2 | Aprobación de las listas de candidatos          | \<Art[íi]culo 2\>,\<Art\.? ?2\> | No          |
+| Artículo 3 | Gestión y selección de las listas de candidatos | \<Art[íi]culo 3\>,\<Art\.? ?3\> | No          |
+| Artículo 4 | Nombramiento de funcionarios interinos          | \<Art[íi]culo 4\>,\<Art\.? ?4\> | No          |
+| Artículo 5 | Recursos                                        | \<Art[íi]culo 5\>,\<Art\.? ?5\> | No          |
+| Disposición derogatoria única |                              | \<disposici[oó]n\>              | No          |
+| Firma      |                                                 | \<firma\>                       | No          |
+| Miscelánea |                                                 |                                 | No          |
+| Sin categoría |                                              |                                 | Sí          |
+
+</div>
+
+---
+
+
+## Adición de una versión
+
+En caso de que un tema ya existente sufra una modificación normativa o estructural, se debe solicitar la incorporación de una **nueva versión** indicando:
+
+- **Tema:** nombre completo del tema al que pertenece la nueva versión.
+- **Versión:** fecha o identificador que distingue la nueva versión (por ejemplo, "02/08/2024").
+- **Categorías afectadas:** categorías existentes que deben actualizarse o adaptarse debido a los cambios de versión.
+- **Categorías a añadir:** nuevas categorías que deben incorporarse como parte de la versión.
+- **Categorías a archivar:** categorías que quedarán obsoletas y deben ser desactivadas o archivadas.
+
+> **NOTA:**  
+> Si las **categorías a añadir** requieren información adicional, como **descripción**, **palabras clave** o su carácter **provisional**, debe incluirse una tabla complementaria siguiendo el formato establecido para la solicitud de [nuevos temas](#nuevo-tema).  
+> Esto permite registrar de manera precisa todos los datos necesarios para la correcta configuración de las nuevas categorías en el sistema.
+
+### Formato sugerido 
+
+Para garantizar una correcta interpretación y tramitación de la solicitud, se recomienda seguir el siguiente formato estructurado. Este esquema permite detallar de forma clara y ordenada toda la información necesaria para incorporar nuevas versiones dentro de un tema existente.
+
+```
+┌──────┬───────────┬──────────────────────┬──────────────────────┬─────────────────────────┐
+│ Tema │ Versión   │ Categorías afectadas │ Categorías a añadir  │ Categorías a archivar   │
+├──────┼───────────┼──────────────────────┼──────────────────────┼─────────────────────────┤
+│      │           │                      │                      │                         │
+├──────┼───────────┼──────────────────────┼──────────────────────┼─────────────────────────┤
+      ···         ···                    ···                    ···
+├──────┼───────────┼──────────────────────┼──────────────────────┼─────────────────────────┤
+│      │           │                      │                      │                         │
+└──────┴───────────┴──────────────────────┴──────────────────────┴─────────────────────────┘
+```
+
+### Ejemplo 
+
+Solicito la incorporación de una nueva versión para el tema *Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público*, con fecha **02/08/2024**, en los siguientes términos:
+
+| Tema | Versión | Categorías afectadas | Categorías a añadir | Categorías a archivar |
+| --- | --- | --- | --- | --- |
+| Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público | 02/08/2024 | Artículo 54 | Artículo 55 Bis, Artículo 84 Bis | / |
+
+
+### Procedimiento de incorporación de una nueva versión
+
+Cuando se solicita la incorporación de una nueva versión para un tema existente, el sistema lleva a cabo el siguiente procedimiento de actualización:
+
+- **Preguntas no afectadas:**  
+  La nueva versión se **añade automáticamente** a todas las preguntas vinculadas al tema que **no están relacionadas** con las categorías afectadas por los cambios. Estas preguntas no requieren modificación de su contenido, por lo que continúan disponibles sin necesidad de revisión.
+
+- **Preguntas afectadas:**  
+  Las preguntas vinculadas a las **categorías afectadas** serán **duplicadas**.  
+  - La copia original mantiene su vinculación a las versiones anteriores.
+  - La nueva copia se crea en **estado Borrador** y se vincula exclusivamente a la nueva versión.
+  - Estas nuevas copias deberán ser revisadas, actualizadas y validadas por las personas responsables antes de poder ser utilizadas en test.
+
+- **Notificación a responsables:**  
+  Una vez completado el proceso, el sistema enviará una **notificación automática** a las personas responsables de las preguntas duplicadas.  
+  Esta notificación informará de que tienen preguntas pendientes de revisión y validación, facilitando así la actualización controlada del banco de preguntas.
+
+> **NOTA:** Las preguntas duplicadas permanecerán en estado **Borrador** hasta que sean editadas y marcadas como **Lista** tras su revisión.
+

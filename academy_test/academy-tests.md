@@ -27,12 +27,6 @@ día a día.
 	- [Paso 1](import-wizard#paso-1)
     - [Paso 2](import-wizard#paso-2)
 - [**Categorización**](categorization)
-	- [Estructura](categorization#estructura)
-		- [Temas y categorías](categorization#temas-y-categorías)
-		- [Versiones](categorization#versiones)
-		- [Tipología](categorization#tipología)
-		- [Dificultad](categorization#eificultad)
-		- [Etiquetas](categorization#etiquetas)
 	- [Categorización manual](categorization#categorización-manual)
 	- [Categorización masiva](categorization#categorización-masiva)
 	- [Solicitud de nuevos temas](categorization#solicitud-de-nuevos-temas)
@@ -78,11 +72,11 @@ mensajería y recordatorios que facilita el trabajo colaborativo y el
 seguimiento de tareas pendientes.
 
 - [**La estructura de la información**](information-structure)
-	- Los temas
-	- Las versiones
-	- Las categorías
-	- Los niveles de dificultad
-	- Las etiquetas
+	- [Temas y categorías](information-structure#temas-y-categorías)
+	- [Versiones](information-structure#versiones)
+	- [Tipología](information-structure#tipología)
+	- [Dificultad](information-structure#eificultad)
+	- [Etiquetas](information-structure#etiquetas)
 - [**Los permisos**](permissions)
 	- Titular
 	- Delegar
