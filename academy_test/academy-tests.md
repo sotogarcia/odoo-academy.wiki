@@ -29,6 +29,7 @@ día a día.
 - [**Categorización**](categorization)
 	- [Categorización manual](categorization#categorización-manual)
 	- [Categorización masiva](categorization#categorización-masiva)
+	- [La estructura de la información](information-structure)
 - [**Los test**](test#tests)
 	- [Localizar](test#localizar)
 	- [Crear](test#crear)
