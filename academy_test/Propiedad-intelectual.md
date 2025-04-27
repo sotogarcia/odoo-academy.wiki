@@ -2,7 +2,7 @@ La gestión de las preguntas en el sistema se organiza en torno a tres elementos
 
 Estos campos están disponibles en la pestaña **Propiedades** del formulario, tanto para [las preguntas](las-preguntas#formulario-de-creación-de-preguntas) como para [los test](los-test#Detalles).
 
-![Propiedad intelectual](images/academy-tets-questions-create-form-tabs-properties.png)
+![Propiedad intelectual](images/academy-tets-questions-create-form-tabs-properties-ownership.png)
 
 
 ### Titular
