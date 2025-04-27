@@ -29,7 +29,6 @@ día a día.
 - [**Categorización**](categorization)
 	- [Categorización manual](categorization#categorización-manual)
 	- [Categorización masiva](categorization#categorización-masiva)
-	- [Solicitud de nuevos temas](categorization#solicitud-de-nuevos-temas)
 - [**Los test**](tests)
 	- Localizar
 	- Crear
@@ -77,6 +76,7 @@ seguimiento de tareas pendientes.
 	- [Tipología](information-structure#tipología)
 	- [Dificultad](information-structure#eificultad)
 	- [Etiquetas](information-structure#etiquetas)
+	- [Solicitud de nuevos temas](information-structure#solicitud-de-nuevos-temas)
 - [**Los permisos**](permissions)
 	- Titular
 	- Delegar
