@@ -85,7 +85,7 @@ Las etiquetas pueden ser:
 Este sistema proporciona libertad clasificatoria adicional sin interferir en la estructura temática oficial, facilitando enfoques más versátiles en la gestión de preguntas.
 
 
-## Solicitar nuevos valores
+## Ampliación de la estructura de clasificación
 
 El módulo de test no permite la creación libre de nuevos temas ni versiones por parte de las personas usuarias. Para mantener la coherencia estructural y evitar duplicidades, la incorporación de nuevos contenidos temáticos debe ser gestionada por una persona **administradora** o un **técnico o técnica de formación habilitado/a**.
 

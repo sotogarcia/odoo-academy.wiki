@@ -77,7 +77,7 @@ seguimiento de tareas pendientes.
 		- [Tipología](information-structure#tipología)
 		- [Dificultad](information-structure#eificultad)
 		- [Etiquetas](information-structure#etiquetas)
-	- [Solicitar ampliaciones](information-structure#solicitar-nuevos-valores)
+	- [Ampliación de la estructura de clasificación](information-structure#ampliación-de-la-estructura-de-clasificación)
 		- [Nuevos tema](information-structure#nuevo-tema)
 		- [Nueva versión](information-structure#solicitud-de-nuevos-temas)
 			- [Procedimiento de incorporación](information-structure#procedimiento-de-incorporación-de-una-nueva-versión)
