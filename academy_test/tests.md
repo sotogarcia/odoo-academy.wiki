@@ -2,16 +2,16 @@
 
 Los **test** constituyen la forma principal de presentar al alumnado las preguntas que previamente se han ido añadiendo al banco de preguntas de la plataforma.
 
-El flujo de trabajo habitual consiste en añadir primero las preguntas al banco, clasificarlas adecuadamente, y a partir de ellas construir los test que se utilizarán en procesos evaluativos o de autoevaluación.
+El flujo de trabajo habitual consiste en añadir primero las preguntas al banco, clasificarlas adecuadamente, y a partir de ellas construir los test que se utilizarán.
 
-La incorporación de preguntas existentes a un test puede realizarse de dos formas:
+La **incorporación de preguntas existentes** a un test puede realizarse de dos formas:
 
 - **Manual**: seleccionando directamente las preguntas deseadas de forma individual.
 - **Automática**: utilizando filtros o criterios de búsqueda para que el sistema seleccione un conjunto de preguntas de forma dinámica.
 
-Además, es posible crear **plantillas de test**, que permiten definir estructuras o patrones de selección automáticos. A partir de estas plantillas pueden generarse múltiples test personalizados, adaptados a diferentes grupos, convocatorias o niveles de dificultad.
+Además, es posible crear **[plantillas de test](templates)**, que permiten definir estructuras o patrones de selección automáticos. A partir de estas plantillas pueden generarse múltiples test personalizados, adaptados a diferentes grupos, convocatorias o niveles de dificultad.
 
-También es posible, aunque menos frecuento, incorporar directamente las preguntas al test en el momento de importarlas.
+También es posible, aunque menos frecuente, incorporar directamente las preguntas al test en el momento de importarlas.
 
 Los test generados en la plataforma no están concebidos para tener carácter **permanente** o **definitivo**. La filosofía del módulo está orientada a que los test se **generen en el momento en el que van a ser utilizados**, asegurando así que incorporan la información más actualizada y adecuada al contexto de aplicación.
 
@@ -84,13 +84,11 @@ El botón **Crear** está disponible en la vista de lista o kanban de los tests,
 
 ![Vista kanban de tests](images/test-views-kanban.png)
 
----
 
 ### Formulario de creación de test
 
 Al pulsar el botón **Crear** se abrirá un formulario de configuración compuesto por varias pestañas: **Preguntas**, **Detalles** y **Opciones**.
 
----
 
 ### Preguntas
 
@@ -102,7 +100,6 @@ En esta pestaña se gestionan las preguntas que formarán parte del test. Desde 
 
 ![Formulario - Pestaña Preguntas](images/tet-form-view-questions.png)
 
----
 
 ### Detalles
 
@@ -115,7 +112,6 @@ En esta pestaña se definen los aspectos principales del test, tales como:
 
 ![Formulario - Pestaña Detalles](images/tet-form-view-details.png)
 
----
 
 ### Opciones
 
@@ -129,7 +125,6 @@ Desde esta pestaña se configuran parámetros de presentación y comportamiento,
 
 ![Formulario - Pestaña Opciones](images/tet-form-view-setup.png)
 
----
 
 ## Modificar
 
@@ -141,7 +136,6 @@ Una vez dentro del formulario, pulsa el botón **Editar** ubicado en la esquina 
 
 ![Botón Editar en test](images/academy-tests-questions-edit.png)
 
----
 
 ### Edición de las secciones del test
 
@@ -154,16 +148,20 @@ Cuando el formulario se encuentra en modo edición, es posible modificar cualqui
 Cada una de estas pestañas corresponde a las mismas opciones disponibles durante la creación de un nuevo test.  
 (Véase el apartado [Crear](#crear)).
 
----
 
 ### Cambios en el estado del test
 
 Si durante la modificación se realizan cambios importantes que afectan a la estructura o contenido esencial del test, conviene revisar su estado y, si procede, actualizarlo o pasar a borrador mientras se completan las revisiones necesarias.  
 (Véase también [Estados](#estados)).
 
----
 
 > **NOTA:** Es muy importante asegurarse de **guardar** los cambios pulsando el botón **Guardar** en la parte superior de la pantalla una vez terminada la edición, para que las modificaciones se apliquen correctamente.
+
+## Importar preguntas al test
+
+Existe la posibilidad de emplear el **[Asistente para importación de preguntas](import-wizard)** directamente desde el formulario de test. Este permite incorporar las preguntas al test a la par que se importan al banco de preguntas.
+
+![Iniciar el Asistente](images/tet-form-view-import-question-set.png)
 
 ## Archivar/Desarchivar
 
@@ -185,7 +183,6 @@ Para desarchivar un test:
 
 ![Desarchivar test](images/tet-form-view-unarchive.png)
 
----
 
 ## Eliminar
 
