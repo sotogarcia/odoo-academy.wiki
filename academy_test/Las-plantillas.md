@@ -100,6 +100,11 @@
 - **Incremental:**
 - **Saltar errores:**
 
+## Crear desde programa formativo
+
+![Plantilla base](images/test-template-based-on-training-button.png)
+
+![Opcones de creación](images/test-template-based-on-training.png)
 
 ## Modificar
 
