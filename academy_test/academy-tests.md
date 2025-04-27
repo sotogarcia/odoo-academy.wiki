@@ -35,13 +35,13 @@ día a día.
 	- [Modificar](Los-Test#modificar)
 	- [Archivar y desarchivar](Los-Test#Archivar-y-desarchivar)
 	- [Eliminar](Los-Test#eliminar)
-- [**Las plantillas**](templates)
+- [**Las plantillas**](las-plantillas)
 	- Localizar
 	- Crear
 	- Modificar
 	- Archivar/Desarchivar
 	- Eliminar
-- [**Asistente para la creación de test**](test-creation-wizard)
+- [**Asistente para la creación de test**](Asistente-para-creación-de-test)
 	- Pasos del asistente
 	- Usar una plantilla existente
 	- Indicar los criterios sobre la marcha
@@ -85,7 +85,7 @@ seguimiento de tareas pendientes.
 	- [Titular](propiedad-intelectual#titular)
 	- [Delegar](propiedad-intelectual#delegar)
 	- [Autoría](propiedad-intelectual#autoría)
-- [**Mensajería**](messaging)
+- [**Mensajería**](Mensajería)
 	- Mensajería interna
 	- Recordatorios de categoriación
 	- Recordatorios de revisión pendiente
