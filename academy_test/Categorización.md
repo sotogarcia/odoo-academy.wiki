@@ -91,4 +91,4 @@ Antes de clasificar preguntas, es necesario comprender cómo se organiza la estr
 
 Para ello se disponde de diferntes elementos que permiten organizar las preguntas de manera lógica, facilitar su localización, asegurar la vigencia de los materiales y adaptar los cuestionarios a las necesidades específicas de cada convocatoria o formación.
 
-En la página [La estructura de la información](la-estructura-de-la-información) se describen los criterios de clasificación disponibles en la plataforma.
+En la página [la estructura de la información](la-estructura-de-la-información) se describen los criterios de clasificación disponibles en la plataforma.

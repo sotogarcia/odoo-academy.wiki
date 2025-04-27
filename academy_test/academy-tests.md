@@ -52,7 +52,7 @@ En esta sección se describe el funcionamiento del sistema de impugnaciones,
 una herramienta clave para garantizar la atencuión al alumnado y la mejora 
 continua en la elaboración de preguntas para test.
 
-- [**Las impugnaciones**](impugnments)
+- [**Las impugnaciones**](las-impugnaciones)
     - ¿Cómo se generan?
 	- Sus estados
 	- Localizar
