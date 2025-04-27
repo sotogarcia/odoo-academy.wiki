@@ -2,7 +2,6 @@ El Asistente para **Importar un conjunto de preguntas** está diseñado para fac
 
 Este asistente se compone de **dos pasos** consecutivos:
 
----
 
 ## Paso 1
 
@@ -28,7 +27,6 @@ En el primer paso se definen los atributos generales que se aplicarán al conjun
 
 > **NOTA:** Algunos atributos (como el cambio de titular o la publicación directa) pueden requerir permisos especiales.
 
----
 
 ## Paso 2
 
@@ -77,7 +75,6 @@ En este ejemplo pueden observarse todos los elementos admitidos en la edición c
 
 Para que el sistema procese varias preguntas correctamente, es imprescindible dejar **una línea en blanco entre preguntas**.
 
----
 
 ## Finalizar
 
