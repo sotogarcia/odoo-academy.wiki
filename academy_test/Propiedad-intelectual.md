@@ -1,6 +1,6 @@
 La gestión de las preguntas en el sistema se organiza en torno a tres elementos fundamentales: **Titular**, **Delegar** y **Autoría**. En conjunto, estos elementos definen el nivel de responsabilidad y control sobre los contenidos.
 
-Estos campos están disponibles en la pestaña **Propiedades** del formulario, tanto para [las preguntas](las-preguntas) como para [los test](los-test).
+Estos campos están disponibles en la pestaña **Propiedades** del formulario, tanto para [las preguntas](las-preguntas#formulario-de-creación-de-preguntas) como para [los test](los-test#Detalles).
 
 ![Propiedad intelectual](images/academy-tets-questions-create-form-tabs-properties.png)
 
