@@ -1,6 +1,4 @@
-# Asistente para Importar un conjunto de preguntas
-
-El asistente de importación está diseñado para facilitar la carga de conjuntos de preguntas que comparten características comunes, como tipo, dificultad, clasificación temática o autoría. Es especialmente útil cuando se trabaja con bloques homogéneos de contenido, preparados previamente en formato estructurado.
+El Asistente para **Importar un conjunto de preguntas** está diseñado para facilitar la carga de conjuntos de preguntas que comparten características comunes, como tipo, dificultad, clasificación temática o autoría. Es especialmente útil cuando se trabaja con bloques homogéneos de contenido, preparados previamente en formato estructurado.
 
 Este asistente se compone de **dos pasos** consecutivos:
 
