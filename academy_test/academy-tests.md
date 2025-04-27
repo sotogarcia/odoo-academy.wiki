@@ -72,11 +72,12 @@ seguimiento de tareas pendientes.
 
 - [**La estructura de la información**](information-structure)
 	- [Temas y categorías](information-structure#temas-y-categorías)
-	- [Versiones](information-structure#versiones)
+		- [Solicitud de nuevos temas](information-structure#nuevo-tema)
+	- [Versiones](information-structure#nueva-versión)
+		- [Solicitud de nueva versión](information-structure#solicitud-de-nuevos-temas)
 	- [Tipología](information-structure#tipología)
 	- [Dificultad](information-structure#eificultad)
 	- [Etiquetas](information-structure#etiquetas)
-	- [Solicitud de nuevos temas](information-structure#solicitud-de-nuevos-temas)
 - [**Los permisos**](permissions)
 	- Titular
 	- Delegar

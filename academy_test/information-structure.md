@@ -163,7 +163,7 @@ Solicito la creación del tema **Resolución de 7 de mayo de 2014** con versión
 ---
 
 
-## Adición de una versión
+## Nueva versión
 
 En caso de que un tema ya existente sufra una modificación normativa o estructural, se debe solicitar la incorporación de una **nueva versión** indicando:
 
