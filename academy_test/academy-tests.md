@@ -82,7 +82,7 @@ seguimiento de tareas pendientes.
 		- [Nuevos tema](information-structure#nuevo-tema)
 		- [Nueva versión](information-structure#solicitud-de-nuevos-temas)
 			- [Procedimiento de incorporación](information-structure#procedimiento-de-incorporación-de-una-nueva-versión)
-- [**Los permisos**](permissions)
+- [**Propiedad intelectual**](permissions)
 	- Titular
 	- Delegar
 - [**Mensajería**](messaging)
