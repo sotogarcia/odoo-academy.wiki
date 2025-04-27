@@ -1,5 +1,11 @@
 ## Localizar
 
+![Vista kanban](images/test-template-kanban.png)
+![Vista de lista](images/test-template-list.png)
+
+![Filtros rápidos](images/test-template-quick-filter.png)
+![Filtros predefinidos](images/test-template-predefined-filter.png)
+
 ## Crear
 
 - **Nombre:** 
