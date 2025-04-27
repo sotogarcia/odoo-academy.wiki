@@ -42,7 +42,7 @@ día a día.
 	- Archivar/Desarchivar
 	- Eliminar
 - [**Asistente para la creación de test**](Asistente-para-creación-de-test)
-	- Pasos del asistente
+	- El diálogo
 	- Usar una plantilla existente
 	- Indicar los criterios sobre la marcha
 	
