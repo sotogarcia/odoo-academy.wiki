@@ -11,7 +11,7 @@ La **incorporación de preguntas existentes** a un test puede realizarse de dos 
 
 Además, es posible crear **[plantillas de test](templates)**, que permiten definir estructuras o patrones de selección automáticos. A partir de estas plantillas pueden generarse múltiples test personalizados, adaptados a diferentes grupos, convocatorias o niveles de dificultad.
 
-También es posible, aunque menos frecuente, incorporar directamente las preguntas al test en el momento de importarlas.
+También se puede, aunque es menos frecuente, usar directamente el asistente para **[Importar un conjunto de preguntas](import-wizard)** e importar estas, si no existen en el banco de preguntas, a la vez que se añaden al test.
 
 Los test generados en la plataforma no están concebidos para tener carácter **permanente** o **definitivo**. La filosofía del módulo está orientada a que los test se **generen en el momento en el que van a ser utilizados**, asegurando así que incorporan la información más actualizada y adecuada al contexto de aplicación.
 
@@ -157,7 +157,7 @@ Si durante la modificación se realizan cambios importantes que afectan a la est
 
 > **NOTA:** Es muy importante asegurarse de **guardar** los cambios pulsando el botón **Guardar** en la parte superior de la pantalla una vez terminada la edición, para que las modificaciones se apliquen correctamente.
 
-## Importar preguntas al test
+## Importar un conjunto de preguntas
 
 Existe la posibilidad de emplear el **[Asistente para importación de preguntas](import-wizard)** directamente desde el formulario de test. Este permite incorporar las preguntas al test a la par que se importan al banco de preguntas.
 
