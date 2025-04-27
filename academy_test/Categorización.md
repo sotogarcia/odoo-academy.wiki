@@ -85,3 +85,6 @@ Una vez verificados los datos, basta con confirmar para aplicar la actualizació
 
 > **NOTA:** Esta operación es irreversible desde el propio asistente. Se recomienda utilizar con precaución, especialmente cuando se seleccionan acciones de reemplazo.
 
+## La estructura de la información
+
+> **Rererencia:** Véase sección [La estructura de la información](la-estructura-de-la-información)
