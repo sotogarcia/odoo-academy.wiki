@@ -87,4 +87,8 @@ Una vez verificados los datos, basta con confirmar para aplicar la actualizació
 
 ## La estructura de la información
 
-> **Rererencia:** Véase sección [La estructura de la información](la-estructura-de-la-información)
+Antes de clasificar preguntas, es necesario comprender cómo se organiza la estructura temática en el sistema. Esta estructura permite mantener el contenido ordenado y facilita el trabajo colaborativo, ya que todas las personas implicadas comparten un mismo marco de referencia al seleccionar o revisar preguntas.
+
+Para ello se disponde de diferntes elementos que permiten organizar las preguntas de manera lógica, facilitar su localización, asegurar la vigencia de los materiales y adaptar los cuestionarios a las necesidades específicas de cada convocatoria o formación.
+
+En la página [La estructura de la información](la-estructura-de-la-información) se describen los criterios de clasificación disponibles en la plataforma.
