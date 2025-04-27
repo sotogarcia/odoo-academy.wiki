@@ -22,7 +22,6 @@ día a día.
 	- [Editar como texto](questions#editar-como-texto)
 	- [Estados](questions#estados)
 	- [Eliminar](questions#eliminar)
-	- [Propiedad intelectual](questions#propiedad-intelectual)
 - [**Asistente para importar preguntas**](import-wizard)
 	- [Paso 1](import-wizard#paso-1)
     - [Paso 2](import-wizard#paso-2)
