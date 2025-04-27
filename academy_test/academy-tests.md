@@ -15,13 +15,13 @@ tareas repetitivas, como la importación de preguntas o la generación de nuevos
 exámenes. El objetivo es ayudarte a manejar con fluidez las herramientas del 
 día a día.
 
-- [**Las preguntas**](questions)
-	- [Localizar](questions#localizar)
-	- [Crear](questions#crear)
-	- [Modificar](questions#modificar)
-	- [Editar como texto](questions#editar-como-texto)
-	- [Estados](questions#estados)
-	- [Eliminar](questions#eliminar)
+- [**Las preguntas**](las-preguntas)
+	- [Localizar](las-preguntas#localizar)
+	- [Crear](las-preguntas#crear)
+	- [Modificar](las-preguntas#modificar)
+	- [Editar como texto](las-preguntas#editar-como-texto)
+	- [Estados](las-preguntas#estados)
+	- [Eliminar](las-preguntas#eliminar)
 - [**Asistente para importar preguntas**](import-wizard)
 	- [Paso 1](import-wizard#paso-1)
     - [Paso 2](import-wizard#paso-2)
