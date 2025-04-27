@@ -13,7 +13,7 @@ También se incluye un apartado de **etiquetas**, que pueden utilizarse libremen
 
 A continuación se explican las acciones principales que pueden realizarse sobre las preguntas:
 
-# Localizar
+## Localizar
 
 La acción **Vistas** permite acceder al conjunto de preguntas existentes en el sistema, incluyendo tanto las propias como aquellas creadas por otras personas con permisos para generar contenidos. Desde esta sección es posible consultar, buscar, filtrar y analizar preguntas mediante diferentes tipos de vista, cada una adaptada a un propósito específico.
 
@@ -21,7 +21,7 @@ La acción **Vistas** permite acceder al conjunto de preguntas existentes en el 
 
 Las vistas disponibles son las siguientes:
 
-## Vista Kanban
+### Vista Kanban
 
 La vista **Kanban** muestra las preguntas en forma de tarjetas que permiten una lectura rápida de su enunciado. Esta presentación es especialmente útil para revisar visualmente el contenido de las preguntas sin necesidad de acceder a cada una individualmente. También permite identificar rápidamente las categorías, el autor o el estado, si están configurados para mostrarse en la tarjeta.
 
@@ -29,7 +29,7 @@ La vista **Kanban** muestra las preguntas en forma de tarjetas que permiten una 
 
 > Para más información puede consultar el documento sobre vistas en Odoo [Vistas](common-views#kanban)
 
-## Vista Lista (Tree)
+### Vista Lista (Tree)
 
 La vista **Lista**, también conocida como vista **Tree**, permite visualizar las preguntas en formato de tabla. Esta vista es especialmente relevante, ya que **es la única que permite seleccionar varias preguntas simultáneamente**, facilitando la ejecución de acciones masivas como eliminación, asignación de etiquetas, cambio de dificultad o categorización.
 
@@ -39,7 +39,7 @@ Además, esta vista permite ordenar por cualquier columna (tema, categoría, dif
 
 > Para más información puede consultar el documento sobre vistas en Odoo [Vistas](common-views#lista)
 
-## Vista Pivot
+### Vista Pivot
 
 La vista **Pivot** permite obtener estadísticas sobre el conjunto de preguntas, agrupándolas por diversos campos como tema, autor, nivel de dificultad o estado. Esta vista está orientada al análisis cuantitativo y es útil para supervisar el equilibrio del banco de preguntas, detectar áreas con baja cobertura o identificar autores más activos.
 
@@ -47,7 +47,7 @@ La vista **Pivot** permite obtener estadísticas sobre el conjunto de preguntas,
 
 > Para más información puede consultar el documento sobre vistas en Odoo [Vistas](common-views#pivot)
 
-## Vista Formulario
+### Vista Formulario
 
 La vista **Formulario** permite acceder al detalle completo de una única pregunta. Desde esta vista es posible revisar y editar tanto el enunciado como las respuestas alternativas, el nivel de dificultad, la categorización temática, las etiquetas y cualquier otro aspecto del registro.
 
@@ -63,7 +63,7 @@ Esta es la vista principal para la creación y modificación individual de pregu
 > Explicar vista pivot predeterminada.
 
 
-## Filtrar preguntas
+### Filtrar preguntas
 
 El módulo de gestión de preguntas ofrece múltiples mecanismos para filtrar y localizar registros de forma eficaz. Estos mecanismos permiten reducir el conjunto de preguntas visibles según distintos criterios, ya sea de manera inmediata desde el cuadro de búsqueda, o mediante filtros más estructurados definidos por el sistema o personalizados por la persona usuaria.
 
@@ -71,7 +71,7 @@ A continuación se describen las distintas formas de aplicar filtros, comenzando
 
 > Ver más información general sobre [búsquedas en Odoo](common-search)
 
-### Filtros rápidos desde el campo de búsqueda
+#### Filtros rápidos desde el campo de búsqueda
 
 El cuadro de búsqueda situado en la parte superior de la vista permite realizar búsquedas rápidas introduciendo texto libre. Al comenzar a escribir, se despliega automáticamente una lista de sugerencias que permite seleccionar el campo concreto en el que aplicar la búsqueda.
 
@@ -98,7 +98,7 @@ Por ejemplo, al introducir el valor **"42"**, se muestran opciones como:
 
 Seleccionar una de estas opciones aplica automáticamente un filtro sobre el campo indicado con el valor introducido. Esta herramienta resulta especialmente útil cuando se dispone de información concreta y se desea localizar rápidamente una pregunta por su contenido, identificación o clasificación.
 
-### Filtros predefinidos
+#### Filtros predefinidos
 
 El sistema incorpora una serie de filtros predefinidos que facilitan la localización de preguntas según distintos criterios. Estos filtros permiten acotar la búsqueda de forma rápida y eficiente, mostrando solo los registros relevantes según el contexto de uso.
 
@@ -115,7 +115,7 @@ Los filtros predefinidos habitualmente son los siguientes:
 - **Preguntas para revisar**: muestra únicamente aquellas preguntas que se encuentran en estado «Borrador», y por tanto requieren revisión o validación.
 - **Preguntas dependientes**: muestra exclusivamente aquellas preguntas que requieren de otras preguntas previas para poder ser respondidas.
 
-### Filtros personalizados
+#### Filtros personalizados
 
 Además de los filtros predefinidos, es posible construir **filtros personalizados** que permiten realizar búsquedas específicas combinando condiciones sobre distintos campos del modelo de preguntas. Esta funcionalidad se encuentra en la parte inferior del menú **Filtros**, bajo el título *Añadir filtro personalizado*.
 
@@ -123,7 +123,7 @@ Además de los filtros predefinidos, es posible construir **filtros personalizad
 
 En este apartado pueden añadirse una o más condiciones, seleccionando el campo, el operador lógico (por ejemplo, *es igual a*, *contiene*, *no contiene*, etc.) y el valor correspondiente.
 
-#### Ejemplo práctico
+##### Ejemplo práctico
 
 En la imagen anterior se han definido los siguientes criterios:
 
@@ -142,17 +142,17 @@ La condición se puede expresar de forma lógica como:
 
 Este tipo de combinaciones resulta especialmente útil para localizar conjuntos de preguntas que abordan distintos aspectos de un mismo bloque temático o normativo.
 
-# Crear
+## Crear
 
 Además de consultar y filtrar preguntas existentes, el sistema permite crear nuevas preguntas desde una interfaz sencilla y estructurada. Este proceso comienza con la acción de creación, disponible desde la vista principal del módulo.
 
-## Acceso al botón de creación
+### Acceso al botón de creación
 
 El botón **Crear** se encuentra situado en la parte superior izquierda de la vista de listado de preguntas. Pulsar este botón inicia el proceso de alta de una nueva pregunta.
 
 ![Botón crear](images/academy-tets-questions-create-button.png)
 
-## Formulario de creación de preguntas
+### Formulario de creación de preguntas
 
 Al pulsar el botón **Crear**, se abre un formulario diseñado para introducir toda la información necesaria asociada a una nueva pregunta.
 
@@ -171,7 +171,7 @@ En la parte inferior se encuentran varias pestañas que agrupan configuraciones 
 - **Configuración**: opciones específicas como si será publicada o la justificación de la respuesta.
 - **Dependencia**: configuración de preguntas cuya respuesta está condicionada o vinculadas a otra pregunta previa.
 
-### Propiedades
+#### Propiedades
 
 Esta pestaña permite definir los aspectos fundamentales que caracterizan a la pregunta. Aquí se establecen los valores relacionados con su tipología, clasificación temática, dificultad y metadatos vinculados a la gestión de versiones y propiedad intelectual.
 
@@ -191,7 +191,7 @@ En el bloque **Ownership** se indican:
 - **Delegar**: permite transferir la responsabilidad a otra persona en caso de que la persona titular no pueda hacerse cargo de la misma.
 - **Autoría**: si está marcada se entiende que la pregunta fue creada por la persona titular, en caso contraro se presume que fue obtenida de otra fuente.
 
-#### Adjuntos
+##### Adjuntos
 
 La pestaña **Adjuntos** permite asociar documentos, imágenes u otros archivos relevantes a una pregunta concreta. Esta funcionalidad resulta especialmente útil cuando se necesita complementar la información con material gráfico o documentos de referencia.
 
@@ -199,7 +199,7 @@ La pestaña **Adjuntos** permite asociar documentos, imágenes u otros archivos 
 
 Desde esta pestaña se pueden añadir nuevas líneas, seleccionando archivos desde el sistema y asociándolos directamente al registro de la pregunta.
 
-#### Configuración
+##### Configuración
 
 En esta pestaña se definen aspectos adicionales sobre la presentación o publicación de la pregunta.
 
@@ -210,7 +210,7 @@ Los campos disponibles incluyen:
 - **Descripción**: texto libre que puede utilizarse para aclaraciones, indicaciones para la edición, justificación pedagógica u observaciones internas.
 - **Publicar**: casilla de verificación que determina si la pregunta está habilitada para su uso en test públicos o compartidos.
 
-#### Dependencia
+##### Dependencia
 
 La pestaña **Dependencia** permite indicar relaciones entre preguntas, ya sea porque una pregunta requiere haber respondido a otra previamente, o porque está asociada a un test específico.
 
@@ -221,7 +221,7 @@ Contiene dos bloques:
 - **Tests**: muestra en qué pruebas ha sido utilizada la pregunta.
 - **Preguntas** – *Dependencia directa*: permite seleccionar otra pregunta de la que dependa esta. Esta opción se usa en estructuras condicionales donde la respuesta a una pregunta determina si se presenta otra.
 
-# Modificar
+## Modificar
 
 Para modificar una pregunta existente, primero es necesario acceder a su **vista de formulario**. Esto se hace haciendo clic sobre el título de la pregunta desde la vista de lista. Una vez dentro, se debe pulsar el botón **Editar**, situado en la parte superior izquierda.
 
@@ -243,7 +243,7 @@ Una vez finalizada la edición, es importante asegurarse de que el estado se hay
 - **Lista**: indica que la pregunta está finalizada y disponible para ser utilizada en pruebas evaluativas.
 
 
-# Editar como texto
+## Editar como texto
 
 Además de la edición tradicional mediante formulario, el sistema permite modificar preguntas en formato de texto plano. Esta funcionalidad resulta especialmente útil para realizar correcciones rápidas, revisar múltiples preguntas en bloque o adaptar textos desde fuentes externas.
 
@@ -263,7 +263,7 @@ El formato debe respetar la siguiente estructura:
 - Puede incluirse una **línea previa de descripción** iniciada con el carácter `>`, así como un **preámbulo** antes del enunciado.
 - Debe dejarse **una línea en blanco entre preguntas** para facilitar su separación.
 
-## Ejemplo de formato:
+### Ejemplo de formato:
 
 ```
 > Pregunta de ejemplo tradicional utilizada en contextos humorísticos y de lógica elemental.
@@ -295,13 +295,13 @@ En este ejemplo pueden observarse todos los elementos admitidos en la edición c
 Para que el sistema procese varias preguntas correctamente, es imprescindible dejar **una línea en blanco entre preguntas**.
 
 
-# Estados
+## Estados
 
 Cada pregunta del sistema puede encontrarse en uno de varios **estados funcionales**, que determinan su disponibilidad para ser utilizada en test y otros recursos evaluativos. El cambio de estado está relacionado con el ciclo de edición y validación de las preguntas, y puede gestionarse tanto de forma manual como automatizada.
 
 El estado más habitual en el uso diario es el de **Lista**, correspondiente a las preguntas listas para ser utilizadas. No obstante, existen otros estados, como **Borrador**, que indican que la pregunta aún no está preparada para su uso.
 
-## Borradores
+### Borradores
 
 Una pregunta se encuentra en estado **Borrador** cuando está pendiente de edición, revisión o categorización definitiva. En este estado, la pregunta no está disponible para ser añadida a cuestionarios ni evaluaciones, y debe considerarse como contenido en preparación.
 
@@ -315,7 +315,7 @@ También es posible actualizar el estado de varias preguntas simultáneamente me
 
 ![Cambio masivo](images/academy-tests-questions-massive-status.png)
 
-## Archivadas
+### Archivadas
 
 El archivado es una alternativa prudente a la eliminación definitiva de preguntas. Esta funcionalidad permite retirar temporalmente preguntas del uso activo sin perder su historial, su contenido ni sus referencias. Es especialmente útil para conservar versiones anteriores, evitar duplicados activos o mantener organizado el banco de preguntas sin comprometer datos importantes.
 
@@ -333,7 +333,7 @@ Además, es posible archivar o desarchivar varias preguntas al mismo tiempo desd
 
 ![Quitar de archivo](images/academy-tests-questions-massive-archive.png)
 
-# Eliminar
+## Eliminar
 
 La eliminación de preguntas es una acción irreversible que debe utilizarse con precaución. A diferencia del archivado, que permite recuperar la pregunta más adelante, la eliminación definitiva borra el contenido del sistema y lo desvincula de cualquier test, plantilla o historial asociado.
 
