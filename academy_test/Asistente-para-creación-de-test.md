@@ -5,7 +5,7 @@
 
 ![Criterios](images/test-fill-wizard-criteria.png)
 
-[Criterios](las-plantillas#criterios)
+Para saber más acerca de los [criterios](las-plantillas#criterios), vea la página correspondiente a [las plantillas](las-plantillas).
 
 ### Configuración del test
 
