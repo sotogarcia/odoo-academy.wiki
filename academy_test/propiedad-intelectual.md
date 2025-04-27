@@ -1,5 +1,3 @@
-## Propiedad intelectual
-
 La gestión de la propiedad intelectual de las preguntas en el sistema se organiza en torno a tres elementos fundamentales: **Titular**, **Delegar** y **Autoría**. Cada uno de ellos define distintos niveles de responsabilidad y control sobre los contenidos.
 
 Estos campos se encuentran disponibles en la pestaña **Propiedades** tanto en la [creación](questions#crear) como en la [modificación](questions#modificar) de las preguntas.

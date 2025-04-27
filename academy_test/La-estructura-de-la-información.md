@@ -1,5 +1,3 @@
-# Estructura
-
 Antes de clasificar preguntas, es necesario comprender cómo se organiza la estructura temática en el sistema. Esta estructura permite mantener el contenido ordenado y facilita el trabajo colaborativo, ya que todas las personas implicadas comparten un mismo marco de referencia al seleccionar o revisar preguntas.
 
 ## Elementos de clasificación
