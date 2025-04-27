@@ -1,5 +1,3 @@
-# Los test
-
 Los **test** constituyen la forma principal de presentar al alumnado las preguntas que previamente se han ido añadiendo al banco de preguntas de la plataforma.
 
 El flujo de trabajo habitual consiste en añadir primero las preguntas al banco, clasificarlas adecuadamente, y a partir de ellas construir los test que se utilizarán.
