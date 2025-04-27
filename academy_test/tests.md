@@ -163,7 +163,7 @@ Existe la posibilidad de emplear el **[Asistente para importación de preguntas]
 
 ![Iniciar el Asistente](images/tet-form-view-import-question-set.png)
 
-## Archivar/Desarchivar
+## Archivar y desarchivar
 
 En el sistema de gestión de tests, **archivar** un test es una acción recomendable para aquellos casos en los que se desea retirar un test de uso habitual sin eliminarlo permanentemente. Archivar un test permite conservarlo para consultas futuras, estadísticas o para posibles reutilizaciones posteriores, mientras se oculta de la operativa normal.
 
