@@ -1,9 +1,12 @@
 # Estructura
 
+
+## Elementos de clasificación
+
 Antes de clasificar preguntas, es necesario comprender cómo se organiza la estructura temática en el sistema. Esta estructura permite mantener el contenido ordenado y facilita el trabajo colaborativo, ya que todas las personas implicadas comparten un mismo marco de referencia al seleccionar o revisar preguntas.
 
 
-## Temas y categorías
+### Temas y categorías
 
 La clasificación principal consta de dos niveles: **Tema** y **Categoría**.
 
@@ -34,7 +37,7 @@ Por ejemplo, si el tema es la **Constitución Española**, las categorías podr�
 
 Este sistema jerárquico permite localizar, filtrar y agrupar las preguntas de forma coherente y reutilizable.
 
-## Versiones
+### Versiones
 
 Dado que los contenidos normativos y formativos pueden variar con el tiempo, el sistema incorpora el concepto de **versiones**.
 
@@ -48,7 +51,7 @@ Por ejemplo, en el caso de la **Constitución Española**:
 
 Las preguntas asociadas a esos artículos deben especificar a qué versión hacen referencia. En el caso del artículo 49, es recomendable mantener al menos dos redacciones diferentes: una válida hasta 2023 y otra válida a partir de 2024.
 
-## Tipología
+### Tipología
 
 Las preguntas pueden tener diferentes finalidades y grados de complejidad funcional. Aunque en los cuestionarios predominan las preguntas de tipo **teórico**, el sistema contempla otras tipologías con fines evaluativos diversos.
 
@@ -58,7 +61,7 @@ De forma predeterminada, el módulo incluye los siguientes tipos:
 - **Supuesto:** plantea un escenario o situación que debe ser analizado o resuelto por la persona que responde.
 - **Práctica:** exige aplicar procedimientos, utilizar herramientas o realizar tareas concretas, habitualmente en contextos simulados o reales.
 
-## Dificultad
+### Dificultad
 
 Las preguntas pueden presentar distintos niveles de dificultad, lo que permite modular la exigencia de los cuestionarios. Los niveles predefinidos son los siguientes:
 
@@ -70,7 +73,7 @@ Las preguntas pueden presentar distintos niveles de dificultad, lo que permite m
 
 La dificultad puede combinarse con otros criterios (tipo, tema, versión) para equilibrar la construcción de exámenes o simulacros.
 
-## Etiquetas
+### Etiquetas
 
 Además de los sistemas estructurados de clasificación, el módulo permite aplicar **etiquetas personalizadas**. Las etiquetas ofrecen una forma flexible de organizar el contenido según criterios propios o contextuales (por ejemplo, “tema transversal”, “pendiente de validación”, “uso interno”, etc.).
 
@@ -82,13 +85,13 @@ Las etiquetas pueden ser:
 Este sistema proporciona libertad clasificatoria adicional sin interferir en la estructura temática oficial, facilitando enfoques más versátiles en la gestión de preguntas.
 
 
-## Solicitud de nuevos temas
+## Solicitar nuevos valores
 
 El módulo de test no permite la creación libre de nuevos temas ni versiones por parte de las personas usuarias. Para mantener la coherencia estructural y evitar duplicidades, la incorporación de nuevos contenidos temáticos debe ser gestionada por una persona **administradora** o un **técnico o técnica de formación habilitado/a**.
 
 Para ello, se recomienda formalizar una **solicitud** clara, indicando la información necesaria según el caso.
 
-## Nuevo tema
+### Nuevo tema
 
 Cuando se desee incorporar un nuevo tema al banco de preguntas, la solicitud debe incluir:
 
@@ -107,7 +110,7 @@ Cuando se desee incorporar un nuevo tema al banco de preguntas, la solicitud deb
 > **NOTA:** Una tarea programada del sistema informará a las personas responsables de las preguntas vinculadas a temas o categorías provisionales sobre la necesidad de reclasificarlas. Este aviso facilita el mantenimiento actualizado y estructurado del banco de preguntas, promoviendo que todas las preguntas queden finalmente vinculadas a elementos definitivos.
 
 
-### Formato sugerido 
+#### Formato sugerido 
 
 Para garantizar una correcta interpretación y tramitación de la solicitud, se recomienda seguir el siguiente formato estructurado. Este esquema permite detallar de forma clara y ordenada toda la información necesaria para incorporar nuevas versiones dentro de un tema existente.
 
@@ -129,7 +132,7 @@ Categorías.....:
 └────────────────┴─────────────────┴──────────────────┴─────────────┘
 ```
 
-### Ejemplo 
+#### Ejemplo 
 
 Solicito la creación del tema **Resolución de 7 de mayo de 2014** con versión inicial **23/05/2014**, incluyendo las siguientes categorías y palabras clave asociadas:
 
@@ -163,7 +166,7 @@ Solicito la creación del tema **Resolución de 7 de mayo de 2014** con versión
 ---
 
 
-## Nueva versión
+### Nueva versión
 
 En caso de que un tema ya existente sufra una modificación normativa o estructural, se debe solicitar la incorporación de una **nueva versión** indicando:
 
@@ -177,7 +180,7 @@ En caso de que un tema ya existente sufra una modificación normativa o estructu
 > Si las **categorías a añadir** requieren información adicional, como **descripción**, **palabras clave** o su carácter **provisional**, debe incluirse una tabla complementaria siguiendo el formato establecido para la solicitud de [nuevos temas](#nuevo-tema).  
 > Esto permite registrar de manera precisa todos los datos necesarios para la correcta configuración de las nuevas categorías en el sistema.
 
-### Formato sugerido 
+#### Formato sugerido 
 
 Para garantizar una correcta interpretación y tramitación de la solicitud, se recomienda seguir el siguiente formato estructurado. Este esquema permite detallar de forma clara y ordenada toda la información necesaria para incorporar nuevas versiones dentro de un tema existente.
 
@@ -193,7 +196,7 @@ Para garantizar una correcta interpretación y tramitación de la solicitud, se 
 └──────┴───────────┴──────────────────────┴──────────────────────┴─────────────────────────┘
 ```
 
-### Ejemplo 
+#### Ejemplo 
 
 Solicito la incorporación de una nueva versión para el tema *Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público*, con fecha **02/08/2024**, en los siguientes términos:
 
@@ -202,7 +205,7 @@ Solicito la incorporación de una nueva versión para el tema *Ley 40/2015, de 1
 | Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público | 02/08/2024 | Artículo 54 | Artículo 55 Bis, Artículo 84 Bis | / |
 
 
-### Procedimiento de incorporación de una nueva versión
+#### Procedimiento de incorporación de una nueva versión
 
 Cuando se solicita la incorporación de una nueva versión para un tema existente, el sistema lleva a cabo el siguiente procedimiento de actualización:
 

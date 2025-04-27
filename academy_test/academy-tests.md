@@ -71,14 +71,16 @@ mensajería y recordatorios que facilita el trabajo colaborativo y el
 seguimiento de tareas pendientes.
 
 - [**La estructura de la información**](information-structure)
-	- [Temas y categorías](information-structure#temas-y-categorías)
-		- [Solicitud de nuevos temas](information-structure#nuevo-tema)
-	- [Versiones](information-structure#nueva-versión)
-		- [Solicitud de nueva versión](information-structure#solicitud-de-nuevos-temas)
-		- [Procedimiento de incorporación de una nueva versión](information-structure#procedimiento-de-incorporación-de-una-nueva-versión)
-	- [Tipología](information-structure#tipología)
-	- [Dificultad](information-structure#eificultad)
-	- [Etiquetas](information-structure#etiquetas)
+	- [Elementos de clasificación](information-structure#elementos-de-clasificación)
+		- [Temas y categorías](information-structure#temas-y-categorías)
+		- [Versiones](information-structure#nueva-versión)
+		- [Tipología](information-structure#tipología)
+		- [Dificultad](information-structure#eificultad)
+		- [Etiquetas](information-structure#etiquetas)
+	- [Solicitar ampliaciones](information-structure#solicitar-nuevos-valores)
+		- [Nuevos tema](information-structure#nuevo-tema)
+		- [Nueva versión](information-structure#solicitud-de-nuevos-temas)
+			- [Procedimiento de incorporación](information-structure#procedimiento-de-incorporación-de-una-nueva-versión)
 - [**Los permisos**](permissions)
 	- Titular
 	- Delegar
