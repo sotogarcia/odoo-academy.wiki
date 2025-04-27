@@ -1,10 +1,10 @@
 # Estructura
 
+Antes de clasificar preguntas, es necesario comprender cómo se organiza la estructura temática en el sistema. Esta estructura permite mantener el contenido ordenado y facilita el trabajo colaborativo, ya que todas las personas implicadas comparten un mismo marco de referencia al seleccionar o revisar preguntas.
 
 ## Elementos de clasificación
 
-Antes de clasificar preguntas, es necesario comprender cómo se organiza la estructura temática en el sistema. Esta estructura permite mantener el contenido ordenado y facilita el trabajo colaborativo, ya que todas las personas implicadas comparten un mismo marco de referencia al seleccionar o revisar preguntas.
-
+Estos elementos permiten organizar las preguntas de manera lógica, facilitar su localización, asegurar la vigencia de los materiales y adaptar los cuestionarios a las necesidades específicas de cada convocatoria o formación. A continuación, se describen los criterios de clasificación utilizados en la plataforma.
 
 ### Temas y categorías
 
