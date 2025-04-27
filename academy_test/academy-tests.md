@@ -29,12 +29,12 @@ día a día.
 	- [Categorización manual](categorization#categorización-manual)
 	- [Categorización masiva](categorization#categorización-masiva)
 	- [La estructura de la información](information-structure)
-- [**Los test**](test#tests)
-	- [Localizar](test#localizar)
-	- [Crear](test#crear)
-	- [Modificar](test#modificar)
-	- [Archivar y desarchivar](test#Archivar-y-desarchivar)
-	- [Eliminar](test#eliminar)
+- [**Los test**](tests)
+	- [Localizar](tests#localizar)
+	- [Crear](tests#crear)
+	- [Modificar](tests#modificar)
+	- [Archivar y desarchivar](tests#Archivar-y-desarchivar)
+	- [Eliminar](tests#eliminar)
 - [**Las plantillas**](templates)
 	- Localizar
 	- Crear
