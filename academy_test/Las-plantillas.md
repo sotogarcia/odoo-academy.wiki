@@ -65,11 +65,12 @@
     - `{kind}` para el nombre del tipo de test
     - `{sequence}` para la secuencia automática para tests
     - `{extra}` para información extra (este solo puede ser usado en algunos métodos)
-    
-> **Nota:** Cualquier argumento a la función [strftime](https://docs.python.org/3/library/datetime.html#strftime-and-strptime-format-codes) también es aceptado.
 
-- **Owner:** 
-- **Delegar:** 
+> **Nota:** 
+> También se se aceptan los argumentos de la función [strftime](https://docs.python.org/3/library/datetime.html#strftime-and-strptime-format-codes).
+
+> **Nota:**
+> Para saber más sobre los argumentos **Titular** y **Delegar** vea la página sobre [propiedad intelectual](propiedad-intelectual)
 
 ### Realización
 
@@ -81,8 +82,11 @@
 - **Preámbulo:** 
 - **Descripción:** 
 
-
-
 ## Opciones
 
 ![Opciones](images/test-template-setup.png)
+
+- **Formación:**
+- **Auto-asignar:**
+- **Incremental:**
+- **Saltar errores:**
