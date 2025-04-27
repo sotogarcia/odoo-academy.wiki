@@ -1,12 +1,15 @@
+## Localizar
+
+## Crear
 
 - **Nombre:** 
 - **Descripción:** 
 
-## Criterios
+### Criterios
 
 ![Criterios](images/test-template-criteria.png)
 
-### Criterios · General
+#### Criterios · General
 
 ![General](images/test-template-criteria-general.png)
 
@@ -21,7 +24,7 @@
 - **Autoría:**
 - **Adjuntos:**
 
-### Criterios · Categorización
+#### Criterios · Categorización
 
 ![Categorización](images/test-template-criteria-categorization.png)
 
@@ -30,27 +33,27 @@
 - **Lista de categorías:**
 - **Etiquetas:**
 
-### Criterios · Tests
+#### Criterios · Tests
 
 ![Tests](images/test-template-criteria-tests.png)
 
 - **Agregar línea:**
 - **Usar contexto:**
 
-### Criterios · Preguntas
+#### Criterios · Preguntas
 
 ![Preguntas](images/test-template-criteria-questions.png)
 
 - **Agregar línea:**
 - **Usar contexto:**
 
-### Criterios · Especial
+#### Criterios · Especial
 
 ![Especial](images/test-template-criteria-special.png)
 
 - **Bloque de test:**
 
-## Configuración del test
+### Configuración del test
 
 ![Configuración del test](images/test-template-test.png)
 
@@ -72,7 +75,7 @@
 > **Nota:**
 > Para saber más sobre los argumentos **Titular** y **Delegar** vea la página sobre [propiedad intelectual](propiedad-intelectual)
 
-### Realización
+#### Realización
 
 - **Escala de corrección:** 
 - **Tiempo por:** 
@@ -82,7 +85,7 @@
 - **Preámbulo:** 
 - **Descripción:** 
 
-## Opciones
+### Opciones
 
 ![Opciones](images/test-template-setup.png)
 
@@ -90,3 +93,10 @@
 - **Auto-asignar:**
 - **Incremental:**
 - **Saltar errores:**
+
+
+## Modificar
+
+## Archivar y desarchivar
+
+## Eliminar
