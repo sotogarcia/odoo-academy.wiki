@@ -114,14 +114,42 @@ A continuación se describen las principales funcionalidades de cada una de ella
 
 ### Preguntas
 
-En esta pestaña se gestionan las preguntas que formarán parte del test. Desde aquí se pueden:
+La pestaña **Preguntas** del formulario de creación o edición de un test permite gestionar el listado de preguntas que formarán parte del mismo.  
+Desde esta sección es posible añadir preguntas manualmente, reorganizarlas según el orden deseado y consultar su contenido.
 
-- ![Añadir preguntas manualmente](images/test-views-form-manually-append-question.png)
+#### Añadir preguntas manualmente
 
-- ![Editar el orden de las preguntas](images/test-views-form-change-sequence.png)
+Para añadir preguntas de forma manual al test:
 
-- ![Visualizar el contenido de cada una de ellas](images/test-views-form-open-question.png)
+1. Pulsa el botón **Añadir una línea** disponible en la parte inferior de la tabla de preguntas.
+2. Se abrirá un cuadro de búsqueda que permitirá localizar preguntas existentes en la base de datos.
+3. Una vez localizada la pregunta deseada, selecciónala para incorporarla al listado.
 
+![Añadir pregunta manualmente](images/test-views-form-manually-append-question.png)
+
+Este procedimiento puede repetirse tantas veces como sea necesario para conformar el test de manera personalizada.
+
+#### Ordenar preguntas
+
+El orden en el que aparecen las preguntas puede ser modificado fácilmente:
+
+1. Sitúa el puntero del ratón sobre el icono de **arrastre** situado a la izquierda de cada fila.
+2. Arrastra la pregunta hacia arriba o hacia abajo hasta situarla en la posición deseada.
+
+![Cambiar orden de las preguntas](images/test-views-form-change-sequence.png)
+
+El orden definido en esta pestaña será el que se respete posteriormente al presentar el test al alumnado, salvo que se active la opción de orden aleatorio en la pestaña **Opciones**.
+
+#### Consultar el contenido de una pregunta
+
+Para revisar el contenido de una pregunta añadida al test:
+
+1. Haz clic sobre el nombre de la pregunta en el listado.
+2. Se abrirá una ventana emergente mostrando el contenido completo de la pregunta, sus respuestas alternativas y su configuración asociada.
+
+![Abrir contenido de la pregunta](images/test-views-form-open-question.png)
+
+Esta funcionalidad resulta especialmente útil para comprobar la adecuación de las preguntas seleccionadas sin necesidad de abandonar el formulario de creación del test.
 
 ### Detalles
 
