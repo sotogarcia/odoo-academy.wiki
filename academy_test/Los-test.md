@@ -17,13 +17,14 @@ No obstante, el sistema también permite **guardar** los test generados, conserv
 
 ## Localizar
 
-> **NOTA:** Para más información general sobre [búsquedas en Odoo](common-search).
+Antes de poder crear o modificar un test, es importante saber cómo localizar los tests existentes en la plataforma. Para ello, el sistema ofrece diversas herramientas de búsqueda y visualización que permiten acceder de forma rápida y eficiente a los registros ya creados.
 
-Los tests existentes en el sistema pueden localizarse a través de las distintas vistas disponibles y empleando tanto filtros rápidos como filtros avanzados.
+> **NOTA:**
+> Puede consultar más información sobre las vistas en Odoo en el documento [vistas](common-views).
 
 ### Vistas disponibles
 
-Odoo proporciona diferentes vistas para facilitar la gestión y localización de los tests:
+El módulo pone a disposición varias vistas que permiten consultar los tests en distintos formatos, según la información que se desee priorizar. Estas vistas facilitan tanto la navegación general como la obtención de detalles específicos o estadísticas.
 
 - **Vista Kanban:** muestra cada test como una tarjeta con información básica, como el título, número de preguntas o el número de veces que se ha utilizado.
 
@@ -39,64 +40,87 @@ Odoo proporciona diferentes vistas para facilitar la gestión y localización de
 
 Cada vista puede ser utilizada según las necesidades del momento: exploración general, búsqueda rápida o análisis de datos.
 
-### Filtros rápidos desde el campo de búsqueda
+### Filtrado de resultados
 
-El campo de búsqueda situado en la parte superior permite realizar búsquedas de texto libre. Al comenzar a escribir, se despliega automáticamente una lista de sugerencias que permite buscar directamente en campos específicos como:
+Para acotar el número de resultados mostrados y localizar tests concretos de forma más precisa, el sistema ofrece diferentes opciones de filtrado. Estas opciones incluyen filtros rápidos, filtros predefinidos y la posibilidad de construir filtros personalizados en función de las necesidades de búsqueda.
 
-- **Nombre**
-- **Tema**
-- **Etiquetas**
-- **Responsable**
-- **Tipo de test**
-- **ID del test**
+> **NOTA:**
+> Puede consultar más información al respecto el el documento [Cuadro de búsqueda](common-search).
 
-Esto permite localizar rápidamente un test si se conoce algún dato relevante.
+#### Filtros rápidos desde el campo de búsqueda
+
+El campo de búsqueda situado en la parte superior permite realizar búsquedas de texto libre.  
 
 ![Filtros rápidos](images/test-views-search-quick-filter.png)
 
-### Filtros predefinidos
+Al comenzar a escribir, se despliega automáticamente una lista de sugerencias que permite buscar directamente en campos específicos como:
+
+- **Nombre**: filtra los resultados mostrando únicamente aquellos tests cuyo nombre contenga el texto introducido.
+- **Tema**: filtra los resultados mostrando únicamente los tests vinculados a un tema cuyo nombre contenga el texto introducido.
+- **Etiquetas**: filtra los resultados mostrando únicamente los tests asociados a etiquetas cuyo nombre contenga el texto introducido.
+- **Responsable**: filtra los resultados mostrando únicamente los tests cuya persona responsable contenga el texto introducido en su nombre.
+- **Tipo de test**: filtra los resultados mostrando únicamente los tests cuyo tipo contenga el texto introducido.
+- **ID del test**: filtra los resultados mostrando únicamente los tests cuyo identificador contenga, en orden, las cifras introducidas.
+
+Esto permite localizar rápidamente un test si se conoce algún dato relevante.
+
+#### Filtros predefinidos
 
 El menú **Filtros** incluye filtros preconfigurados que permiten acotar la búsqueda:
+
+![Filtros predefinidos](images/test-views-search-predefined-filters.png)
+
+Los filtros predefinidos actualmente disponibles son los siguientes:
 
 - **Mis tests:** muestra únicamente los tests cuya responsabilidad recae sobre la persona usuaria actual.
 - **No usado:** muestra los tests que todavía no han sido asignados o utilizados.
 
 Estos filtros facilitan acceder rápidamente a los tests relevantes en función del contexto de uso.
 
-![Filtros predefinidos](images/test-views-search-predefined-filters.png)
+#### Filtros personalizados
+
+Además de las opciones de búsqueda rápidas y los filtros predefinidos, el sistema permite construir [filtros personalizados](common-search#búsquedas-avanzadas). Esta funcionalidad resulta especialmente útil cuando se requiere localizar tests basándose en combinaciones específicas de criterios o condiciones avanzadas.
+
+> **NOTA:**
+> Puede consultar más información al respecto en el apartado [búsquedas avanzadas](common-search#búsquedas-avanzadas).
 
 
 ## Crear
-
-Para crear un nuevo test es necesario partir de preguntas previamente existentes en la base de datos. Los tests no contienen preguntas originales creadas directamente en su interior, sino que seleccionan, organizan y presentan preguntas que ya han sido creadas y categorizadas.
 
 Un test puede configurarse manualmente añadiendo preguntas una a una o automáticamente utilizando criterios de selección, como temas, niveles de dificultad o etiquetas.
 
 Además, la plataforma permite generar **plantillas de test** que posteriormente pueden ser utilizadas para crear instancias reales de tests, ya sea de forma manual o automática.
 
-Aunque es posible guardar los tests para su reutilización, la filosofía de la plataforma promueve generar los tests en el momento en que van a ser utilizados, garantizando así que estén actualizados y adaptados al contexto de uso.
+El módulo fue ideado para crear test a partir de las preguntas previamente existentes en la base de datos. Aunque es posible crear preguntas directamente en su interior no se recomienda.
+
+Aunque es posible guardar los tests para su reutilización, la filosofía de desarrollo promueve generar los tests en el momento en que van a ser utilizados, garantizando así que estén actualizados y adaptados al contexto de uso.
 
 ### Localización del botón Crear
 
 El botón **Crear** está disponible en la vista de lista o kanban de los tests, en la parte superior izquierda de la pantalla.
 
-![Vista kanban de tests](images/test-views-kanban.png)
+![Botón crear test](images/test-views-kanban-create-button.png)
 
 
 ### Formulario de creación de test
 
-Al pulsar el botón **Crear** se abrirá un formulario de configuración compuesto por varias pestañas: **Preguntas**, **Detalles** y **Opciones**.
+Una vez pulsado el botón **Crear**, se accede a un formulario que permite configurar todos los aspectos del test.  
+Este formulario está organizado en varias pestañas para facilitar una gestión ordenada y modular de la información: **Preguntas**, **Detalles** y **Opciones**.  
+Cada pestaña recoge un conjunto específico de atributos que definen el contenido, la estructura y las condiciones de uso del test.  
 
+![Formulario - Pestaña Preguntas](images/test-form-view-questions.png)
+
+A continuación se describen las principales funcionalidades de cada una de ellas.
 
 ### Preguntas
 
 En esta pestaña se gestionan las preguntas que formarán parte del test. Desde aquí se pueden:
 
-- Añadir preguntas manualmente.
-- Editar el orden de las preguntas.
-- Visualizar el contenido de cada una de ellas.
+- ![Añadir preguntas manualmente](images/test-views-form-manually-append-question.png)
 
-![Formulario - Pestaña Preguntas](images/test-form-view-questions.png)
+- ![Editar el orden de las preguntas](images/test-views-form-change-sequence.png)
+
+- ![Visualizar el contenido de cada una de ellas](images/test-views-form-open-question.png)
 
 
 ### Detalles
