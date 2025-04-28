@@ -89,9 +89,9 @@ Además de las opciones de búsqueda rápidas y los filtros predefinidos, el sis
 
 Un test puede configurarse manualmente añadiendo preguntas una a una o automáticamente utilizando criterios de selección, como temas, niveles de dificultad o etiquetas.
 
-Además, la plataforma permite generar **plantillas de test** que posteriormente pueden ser utilizadas para crear instancias reales de tests, ya sea de forma manual o automática.
+Además, la plataforma permite generar **[plantillas de test](las-plantillas)** que posteriormente pueden ser utilizadas para crear instancias reales de tests, ya sea de forma manual o automática.
 
-El módulo fue ideado para crear test a partir de las preguntas previamente existentes en la base de datos. Aunque es posible crear preguntas directamente en su interior no se recomienda.
+El módulo fue ideado para crear test a partir de las preguntas previamente existentes en la base de datos. Aunque es posible crearlas directamente en su interior no se recomienda.
 
 Aunque es posible guardar los tests para su reutilización, la filosofía de desarrollo promueve generar los tests en el momento en que van a ser utilizados, garantizando así que estén actualizados y adaptados al contexto de uso.
 
