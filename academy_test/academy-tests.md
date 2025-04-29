@@ -41,7 +41,7 @@ día a día.
 	- Modificar
 	- Archivar/Desarchivar
 	- Eliminar
-- [**Asistente para la creación de test**](Asistente-para-creación-de-test)
+- [**Asistente incorporar preguntas**](asistente-para-incorporar-preguntas)
 	- El diálogo
 	- Usar una plantilla existente
 	- Indicar los criterios sobre la marcha
