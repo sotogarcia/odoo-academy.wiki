@@ -108,18 +108,22 @@ Cada pestaña permite establecer filtros complementarios, ampliar la personaliza
 
 #### Criterios · General
 
+En esta pestaña se definen las condiciones básicas del criterio de selección de preguntas. Cada uno de estos campos actúa como filtro sobre el banco de preguntas.
+
 ![General](images/test-template-criteria-general.png)
 
-- **Nombre:**
-- **Description:**
-- **Tipos:**
-- **Niveles:**
-- **Respuestas:**
-    - **Mínimo:**
-    - **Máximo:**
-- **Responsables:**
-- **Autoría:**
-- **Adjuntos:**
+Los campos disponibles en la ficha **General** son:
+
+- **Nombre:** Nombre interno del criterio. Aunque puede generarse automáticamente, es recomendable personalizarlo para que refleje el objetivo o función del criterio (por ejemplo: Preguntas prácticas de nivel medio).
+- **Description:** Campo opcional para explicar brevemente el propósito del criterio, su uso previsto o cualquier otra observación relevante para su identificación.
+- **Tipos:** Permite seleccionar uno o varios tipos de pregunta (por ejemplo: Teórica, Supuesto, Práctica). Las preguntas seleccionadas deberán coincidir con al menos uno de los tipos indicados. Puede marcarse la opción Excluir para eliminar del conjunto aquellas que coincidan con los tipos seleccionados.
+- **Niveles:** Equivale a los niveles de dificultad. Selecciona las preguntas con los niveles indicados (Fácil, Medio, Difícil, etc.). También permite excluir los niveles seleccionados activando la casilla Excluir.
+- **Respuestas:** Permite definir una rango para la cantidad de respuestas alternativas que debe presentar la respuesta para poder ser incorporada al cuestionario. La opción Excluir invierte la condición y elimina del conjunto las que cumplan el rango.
+    - **Mínimo:** número mínimo de respuestas que debe tener una pregunta para ser considerada.
+    - **Máximo:** número máximo de respuestas que debe tener una pregunta para ser considerada.
+- **Responsables:** Permite incluir o excluir preguntas en función de las personas responsables. Esto resulta útil, por ejemplo, para excluir contenido en revisión o no validado.
+- **Autoría:** Filtra las preguntas según si han sido redactadas directamente por su titular (**Propia**) o si han sido recopiladas o adaptadas de otras fuentes (**De terceros**). Se selecciona en forma de lista desplegable: Sí, No, Indiferente.
+- **Adjuntos:** Filtra por la existencia de archivos adjuntos. Útil para incluir (o excluir) preguntas con soporte gráfico, capturas de pantalla, documentos PDF, etc.
 
 #### Criterios · Categorización
 
