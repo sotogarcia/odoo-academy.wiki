@@ -222,18 +222,18 @@ Para consultar una descripción detallada de cada pestaña y de sus opciones dis
 
 > **NOTA:** Es muy importante asegurarse de **guardar** los cambios pulsando el botón **Guardar** en la parte superior de la pantalla una vez terminada la edición, para que las modificaciones se apliquen correctamente.
 
-## Poblar el test a partir del banco de preguntas
-
-Una vez creado el test, lo más apropiado suele ser emplear el  **[Asistente de importación](asistente-de-importación)** directamente desde el formulario de test. Este permite seleccionar preguntas del banco en base a criterios dados y vincularlas directamente al cuestionario.
-
-![Iniciar el Asistente](images/test-form-view-import-question-set.png)
-
-
 ## Importar un conjunto de preguntas
 
 Existe la posibilidad de emplear el **[Asistente de importación](asistente-de-importación)** directamente desde el formulario de test. Este permite incorporar las preguntas al test a la par que se importan al banco de preguntas.
 
 ![Iniciar el Asistente](images/test-form-view-import-question-set.png)
+
+
+## Rellenar aleatoriamente
+
+Una vez creado el test, lo más apropiado suele ser emplear el  **[Asistente para incorporar preguntas](asistente-para-incorporar-preguntas)** directamente desde el formulario de test. Este permite seleccionar preguntas del banco en base a criterios dados y vincularlas directamente al cuestionario.
+
+![Rellenar aleatoriamente](images/test-form-view-random-questions-action.png.png)
 
 ## Archivar y Desarchivar
 
