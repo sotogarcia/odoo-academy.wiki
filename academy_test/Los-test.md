@@ -102,7 +102,7 @@ El botón **Crear** está disponible en la vista de lista o kanban de los tests,
 ![Botón crear test](images/test-views-kanban-create-button.png)
 
 
-### Formulario de creación de test
+### El formulario de test
 
 Una vez pulsado el botón **Crear**, se accede a un formulario que permite configurar todos los aspectos del test.  
 Este formulario está organizado en varias pestañas para facilitar una gestión ordenada y modular de la información: **Preguntas**, **Detalles** y **Opciones**.  
@@ -112,12 +112,12 @@ Cada pestaña recoge un conjunto específico de atributos que definen el conteni
 
 A continuación se describen las principales funcionalidades de cada una de ellas.
 
-### Preguntas
+#### Preguntas
 
 La pestaña **Preguntas** del formulario de creación o edición de un test permite gestionar el listado de preguntas que formarán parte del mismo.  
 Desde esta sección es posible añadir preguntas manualmente, reorganizarlas según el orden deseado y consultar su contenido.
 
-#### Añadir preguntas manualmente
+##### Añadir preguntas manualmente
 
 Para añadir preguntas de forma manual al test:
 
@@ -129,7 +129,7 @@ Para añadir preguntas de forma manual al test:
 
 Este procedimiento puede repetirse tantas veces como sea necesario para conformar el test de manera personalizada.
 
-#### Ordenar preguntas
+##### Ordenar preguntas
 
 El orden en el que aparecen las preguntas puede ser modificado fácilmente:
 
@@ -140,7 +140,7 @@ El orden en el que aparecen las preguntas puede ser modificado fácilmente:
 
 El orden definido en esta pestaña será el que se respete posteriormente al presentar el test al alumnado, salvo que se active la opción de orden aleatorio en la pestaña **Opciones**.
 
-#### Consultar el contenido de una pregunta
+##### Consultar el contenido de una pregunta
 
 Para revisar el contenido de una pregunta añadida al test:
 
@@ -151,7 +151,7 @@ Para revisar el contenido de una pregunta añadida al test:
 
 Esta funcionalidad resulta especialmente útil para comprobar la adecuación de las preguntas seleccionadas sin necesidad de abandonar el formulario de creación del test.
 
-### Detalles
+#### Detalles
 
 En esta pestaña se definen los aspectos principales del test, tales como:
 
@@ -174,48 +174,51 @@ En esta pestaña se definen los aspectos principales del test, tales como:
 	Relación de nombres de temas (únicos) asociados a las preguntas que forman parte del test.  
 	Esta información se genera de manera automática a partir de las preguntas incluidas, permitiendo identificar rápidamente el ámbito temático del test.
 
-### Opciones
+#### Opciones
 
 Desde esta pestaña se configuran parámetros de presentación y comportamiento, entre los cuales destacan:
 
 ![Formulario - Pestaña Opciones](images/test-form-view-setup.png)
 
 - **Presentación**
-	- **Tipo de test:** 
-	- **Repetir imágenes:** 
+  - **Tipo de test:** permite seleccionar el tipo de cuestionario que se desea generar de entre los disponibles.
+  - **Repetir imágenes:** determina si las imágenes asociadas a preguntas deben ser mostradas en todas las páginas donde las preguntas aparezcan o solo en su primer uso.
+
 - **Bloques**
-	- **Bloques de texto:** 
-	- **Organizar bloques:** 
-	- **Reiniciar numeración:** 
-	- **Saltos de página:** 
-- **Escala de corrección**
-	- **Escala de corrección:** 
-	- **Tiempo por:** 
-	- **Tiempo:** 
-	- **Bloquear tiempo:** 
+  - **Bloques de texto:** permite activar la separación del test en bloques temáticos o lógicos, añadiendo encabezados de texto al comienzo de cada grupo de preguntas.
+  - **Organizar bloques:** organiza automáticamente las preguntas siguiendo el orden de los bloques definidos, garantizando que las preguntas de un mismo bloque se presenten juntas.
+  - **Reiniciar numeración:** al activar esta opción, la numeración de las preguntas se reiniciará en cada nuevo bloque, comenzando siempre desde 1.
+  - **Saltos de página:** permite insertar un salto de página automático al comienzo de cada bloque cuando el test se genera en formato imprimible.
+
+- **Escala de corrección** (opciones útiles sólo para el frontend de test)
+  - **Escala de corrección:** define seleccionar el esquema de valoración utilizado en la corrección del test (por ejemplo, respuestas correctas suman puntos, respuestas incorrectas restan, etc.).
+  - **Tiempo por:** establece la unidad de tiempo asociada a cada pregunta o bloque de preguntas (por ejemplo, minutos por bloque o minutos por test completo).
+  - **Tiempo:** define el límite total de tiempo disponible para completar el test. Puede fijarse manualmente o calcularse automáticamente en función del número de preguntas y la unidad de tiempo seleccionada.
+  - **Bloquear tiempo:** si está activado, el límite de tiempo fijado será estricto y no podrá ser modificado posteriormente por la persona usuaria que realice el test.
 
 ## Modificar
 
-Modificar un test consiste en actualizar cualquiera de sus atributos o componentes: cambiar su título, su configuración, su listado de preguntas o cualquier otra propiedad.
+Es posible actualizar cualquiera de sus atributos o componentes de un test: cambiar su título, su configuración, su listado de preguntas o cualquier otra propiedad.
 
-Para modificar un test es necesario primero acceder a su **vista de formulario**. Desde la vista de kanban, lista o pivot, haz clic sobre el nombre del test que deseas editar.
+Para modificar un test es necesario primero acceder a su **vista de formulario**.  
+Desde la vista de kanban, lista o pivot, haz clic sobre el nombre del test que deseas editar.
 
 Una vez dentro del formulario, pulsa el botón **Editar** ubicado en la esquina superior izquierda.
 
-![Botón Editar en test](images/test-views-edit-button.png.png)
+![Botón Editar en test](images/test-views-edit-button.png)
 
+### Edición del test
 
-### Edición de las secciones del test
+Cuando el formulario se encuentra en modo edición, es posible modificar cualquiera de las pestañas disponibles.  
+Los atributos modificables y las funcionalidades ofrecidas son exactamente las mismas que durante el proceso de creación del test.
 
-Cuando el formulario se encuentra en modo edición, es posible modificar cualquiera de las siguientes pestañas:
+Las pestañas editables son:
 
-- **Preguntas:** Añadir, eliminar o reorganizar las preguntas existentes.
-- **Detalles:** Actualizar la descripción, cambiar el titular, añadir colaboradores, modificar la autoría o asociar nuevos temas.
-- **Opciones:** Ajustar el tipo de test, la escala de corrección, el tiempo asignado, el comportamiento de los bloques de preguntas, entre otros.
+- **Preguntas:** permite añadir nuevas preguntas, eliminar preguntas existentes o reorganizar su orden dentro del test.
+- **Detalles:** permite actualizar la descripción del test, cambiar la persona titular, añadir o modificar colaboradores, actualizar la autoría o asociar nuevos temas derivados de las preguntas incorporadas.
+- **Opciones:** permite ajustar parámetros como el tipo de test, la escala de corrección, el tiempo total asignado o la configuración relativa a los bloques de preguntas.
 
-Cada una de estas pestañas corresponde a las mismas opciones disponibles durante la creación de un nuevo test.  
-(Véase el apartado [Crear](#crear)).
-
+Para consultar una descripción detallada de cada pestaña y de sus opciones disponibles, véase el apartado [Formulario de creación de test](#formulario-de-creación-de-test).
 
 ### Cambios en el estado del test
 
