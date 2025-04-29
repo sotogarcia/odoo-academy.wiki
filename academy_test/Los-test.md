@@ -233,7 +233,7 @@ Existe la posibilidad de emplear el **[Asistente de importación](asistente-de-i
 
 Una vez creado el test, lo más apropiado suele ser emplear el  **[Asistente para incorporar preguntas](asistente-para-incorporar-preguntas)** directamente desde el formulario de test. Este permite seleccionar preguntas del banco en base a criterios dados y vincularlas directamente al cuestionario.
 
-![Rellenar aleatoriamente](images/test-form-view-random-questions-action.png.png)
+![Rellenar aleatoriamente](images/test-form-view-random-questions-action.png)
 
 ## Archivar y Desarchivar
 
