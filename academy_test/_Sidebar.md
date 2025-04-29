@@ -18,7 +18,7 @@
 	- [Localizar](los-test#localizar)
 	- [Crear](los-test#crear)
 	- [Modificar](los-test#modificar)
-	- [Rellenar aleatoriamente](los-test#importar-un-conjunto-de-preguntas)
+	- [Importar un conjunto de preguntas](los-test#importar-un-conjunto-de-preguntas)
 	- [Rellenar aleatoriamente](los-test#rellenar-aleatoriamente)
 	- [Archivar y desarchivar](los-test#archivar-y-desarchivar)
 	- [Eliminar](los-test#eliminar)

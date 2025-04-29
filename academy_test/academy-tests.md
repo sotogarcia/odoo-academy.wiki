@@ -33,6 +33,8 @@ día a día.
 	- [Localizar](Los-Test#localizar)
 	- [Crear](Los-Test#crear)
 	- [Modificar](Los-Test#modificar)
+	- [Importar un conjunto de preguntas](los-test#importar-un-conjunto-de-preguntas)
+	- [Rellenar aleatoriamente](los-test#rellenar-aleatoriamente)
 	- [Archivar y desarchivar](Los-Test#Archivar-y-desarchivar)
 	- [Eliminar](Los-Test#eliminar)
 - [**Las plantillas**](las-plantillas)
