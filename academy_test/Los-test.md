@@ -218,7 +218,7 @@ Las pestañas editables son:
 - **Detalles:** permite actualizar la descripción del test, cambiar la persona titular, añadir o modificar colaboradores, actualizar la autoría o asociar nuevos temas derivados de las preguntas incorporadas.
 - **Opciones:** permite ajustar parámetros como el tipo de test, la escala de corrección, el tiempo total asignado o la configuración relativa a los bloques de preguntas.
 
-Para consultar una descripción detallada de cada pestaña y de sus opciones disponibles, véase el apartado [Formulario de creación de test](#formulario-de-creación-de-test).
+Para consultar una descripción detallada de cada pestaña y de sus opciones disponibles, véase el apartado [El formulario de test](#el-formulario-de-test).
 
 ### Cambios en el estado del test
 
