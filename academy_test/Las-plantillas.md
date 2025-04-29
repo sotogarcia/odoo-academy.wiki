@@ -98,11 +98,11 @@ Una misma plantilla puede contener varias líneas de criterio, lo que permite co
 
 En los siguientes subapartados se describirá en detalle cada una de las pestañas del formulario de criterio:
 
-- **[Criterios · General](criterios-·-general)**
-- **[Criterios · Categorización](criterios · categorización)**
-- **[Criterios · Tests](criterios-·-tests)**
-- **[Criterios · Preguntas](criterios-·-preguntas)**
-- **[Criterios · Especial](criterios-·-especial)**
+- **[Criterios · General](#criterios-·-general)**
+- **[Criterios · Categorización](#criterios-·-categorización)**
+- **[Criterios · Tests](#criterios-·-tests)**
+- **[Criterios · Preguntas](#criterios-·-preguntas)**
+- **[Criterios · Especial](#criterios-·-especial)**
 
 Cada pestaña permite establecer filtros complementarios, ampliar la personalización del criterio y afinar la selección de preguntas según el propósito de la plantilla.
 
