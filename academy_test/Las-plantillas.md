@@ -1,6 +1,8 @@
+Las plantillas son estructuras reutilizables que permiten generar tests automáticamente a partir de criterios definidos previamente. Para gestionar o reutilizar una plantilla, el primer paso es localizarla dentro del sistema. 
+
 ## Localizar
 
-Las plantillas son estructuras reutilizables que permiten generar tests automáticamente a partir de criterios definidos previamente. Para gestionar o reutilizar una plantilla, el primer paso es localizarla dentro del sistema. El módulo ofrece varias herramientas de búsqueda que permiten encontrar fácilmente la plantilla deseada en función del nombre, la persona responsable, el tipo de formación u otros atributos asociados.
+El módulo ofrece varias herramientas de búsqueda que permiten encontrar fácilmente la plantilla deseada en función del nombre, la persona responsable, el tipo de formación u otros atributos asociados.
 
 ## Vistas
 
@@ -37,7 +39,7 @@ La vista de formulario permite acceder al detalle completo de una plantilla para
 - **Configuración del test:** Permite establecer parámetros generales como el tipo de test, titularidad o formación vinculada.
 - **Opciones**: Define aspectos como el número total de preguntas o la aleatoriedad.
 
-![Vista de formulario](images/test-template-criteria.png)
+![Vista de formulario](images/test-template-form.png)
 
 Esta vista es imprescindible para el diseño y mantenimiento de plantillas personalizadas.
 
@@ -68,6 +70,8 @@ Este tipo de filtro resulta especialmente práctico para focalizarse en el traba
 Además de las opciones de búsqueda rápidas y los filtros predefinidos, el sistema permite construir [filtros personalizados](common-search#búsquedas-avanzadas). Esta funcionalidad resulta especialmente útil cuando se requiere localizar tests basándose en combinaciones específicas de criterios o condiciones avanzadas.
 
 ## Crear
+
+![Botón Crear](test-template-kanban-create-button.png)
 
 - **Nombre:** 
 - **Descripción:** 
@@ -168,6 +172,8 @@ Además de las opciones de búsqueda rápidas y los filtros predefinidos, el sis
 ![Opcones de creación](images/test-template-based-on-training.png)
 
 ## Modificar
+
+![Botón Editar](images/test-template-form-edit-button.png)
 
 ## Archivar y desarchivar
 
