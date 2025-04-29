@@ -71,14 +71,40 @@ Además de las opciones de búsqueda rápidas y los filtros predefinidos, el sis
 
 ## Crear
 
+Al crear una nueva plantilla se está definiendo un conjunto de criterios que podrán ser utilizados posteriormente para generar tests de forma automática. 
+
+Las plantillas pueden utilizarse tanto de forma directa —creando un nuevo test a partir de ellas— como integradas dentro del [Asistente para incorporar preguntas](asistente-para-incorporar-preguntas), que permite poblar tests ya existentes o crear nuevos ejercicios desde cero a partir del banco de preguntas.
+
 ![Botón Crear](images/test-template-kanban-create-button.png)
 
-- **Nombre:** 
-- **Descripción:** 
+Una vez que se pulsa el botón Crear, ya sea en la vista Kanban o en la vista Lista (tree), se accede al formulario de creación de una nueva plantilla. Desde este formulario es posible completar directamente la información básica, que permite identificar la plantilla de forma clara en la vista general y durante su uso posterior.
+
+- **Nombre:**
+	Título representativo de la plantilla. Será el nombre con el que se muestre en las vistas de lista y kanban, así como en el asistente para generar tests. Se recomienda utilizar un nombre descriptivo y conciso, como por ejemplo: Repaso de Word – Formato de página o Simulacro C1 AGE – Tema 12.
+- **Descripción:**
+	Campo opcional que permite ampliar información sobre la finalidad o el contenido de la plantilla. Puede emplearse para indicar criterios pedagógicos, nivel de dificultad global, destinatarios o recomendaciones de uso.
+
+A continuación, se deberán definir los criterios que determinarán qué preguntas serán seleccionadas automáticamente del banco cuando se utilice esta plantilla. Estos se configuran en la pestaña Criterios, mediante líneas individuales que pueden agruparse, combinarse o excluirse según las necesidades.
 
 ### Criterios
 
+Las plantillas de test se basan en uno o varios criterios de selección que definen cómo se extraerán las preguntas desde el banco general de preguntas. Cada línea de criterio actúa como una regla que filtra y selecciona preguntas en función de distintos parámetros como el tema, la dificultad, el tipo de pregunta, la autoría o incluso criterios específicos relacionados con tests ya existentes.
+
 ![Criterios](images/test-template-criteria.png)
+
+Para añadir un nuevo criterio, simplemente haz clic en el enlace Agregar línea. Esto abrirá un formulario donde podrás definir las condiciones de selección que se deben cumplir para que una pregunta sea considerada.
+
+Una misma plantilla puede contener varias líneas de criterio, lo que permite construir tests con secciones diferenciadas (por ejemplo, una parte teórica y otra práctica), o incorporar criterios excluyentes y contextuales para un mayor control del contenido.
+
+En los siguientes subapartados se describirá en detalle cada una de las pestañas del formulario de criterio:
+
+- **[Criterios · General]**(criterios-·-general)
+- **[Criterios · Categorización]**(criterios · categorización)
+- **[Criterios · Tests]**(criterios-·-tests)
+- **[Criterios · Preguntas]**(criterios-·-preguntas)
+- **[Criterios · Especial]**(criterios-·-especial)
+
+Cada pestaña permite establecer filtros complementarios, ampliar la personalización del criterio y afinar la selección de preguntas según el propósito de la plantilla.
 
 #### Criterios · General
 
