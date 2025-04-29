@@ -48,12 +48,20 @@ Para facilitar la localización de plantillas dentro de grandes volúmenes de da
 
 ### Filtros rápidos
 
+Filtros rápidos
+La barra de búsqueda situada en la parte superior permite realizar búsquedas inmediatas introduciendo texto libre. Al escribir una palabra clave, el sistema ofrece sugerencias que permiten filtrar directamente por campos como el Nombre de la plantilla.
+
 ![Filtros rápidos](images/test-template-quick-filter.png)
+
+Este método es útil cuando se conoce parte del título o algún término relacionado, agilizando así la localización de una plantilla específica.
 
 ### Filtros predefinidos
 
+El sistema ofrece también filtros predefinidos accesibles desde el menú desplegable Filtros. Entre ellos se encuentra el filtro Mis plantillas, que muestra únicamente las plantillas creadas o gestionadas por la persona usuaria actual.
+
 ![Filtros predefinidos](images/test-template-predefined-filter.png)
 
+Este tipo de filtro resulta especialmente práctico para focalizarse en el trabajo propio, sin interferencias de plantillas ajenas.
 
 ### Filtros personalizados
 
