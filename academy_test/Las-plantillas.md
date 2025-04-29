@@ -71,7 +71,7 @@ Además de las opciones de búsqueda rápidas y los filtros predefinidos, el sis
 
 ## Crear
 
-![Botón Crear](test-template-kanban-create-button.png)
+![Botón Crear](images/test-template-kanban-create-button.png)
 
 - **Nombre:** 
 - **Descripción:** 
