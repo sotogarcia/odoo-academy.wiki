@@ -155,26 +155,44 @@ Esta funcionalidad resulta especialmente útil para comprobar la adecuación de 
 
 En esta pestaña se definen los aspectos principales del test, tales como:
 
-- **Descripción:** Información general sobre el contenido del test.
-- **Clasificación:** Códigos o etiquetas internas de organización.
-- **Titularidad:** Persona responsable del test, autoría y colaboradores.
-- **Temas asociados:** Temas o bloques de contenido sobre los cuales versa el test.
-
 ![Formulario - Pestaña Detalles](images/test-form-view-details.png)
 
+- **Descripción**
+	- **Última edición:** fecha en la que se realizaron las últimas modificaciones relevantes en el test. Este campo se actualiza automáticamente.
+	- **Descripción:** texto libre que permite resumir el contenido, la finalidad o el contexto del test. Es útil para identificarlo rápidamente o para proporcionar información adicional a otras personas usuarias.
+
+- **Clasificación**
+	- **Código:** identificador interno opcional que permite referenciar el test de forma rápida en comunicaciones internas o informes.
+	- **Etiquetas:** conjunto de etiquetas asociadas al test que permiten su clasificación adicional según criterios libres o transversales, facilitando su localización mediante filtros.
+
+- **Titularidad:**
+
+	Véase el documento [Propiedad intelectual](propiedad-intelectual) para más información sobre cómo se asigna y gestiona la responsabilidad del test.
+	  
+- **Temas:**
+
+	Relación de nombres de temas (únicos) asociados a las preguntas que forman parte del test.  
+	Esta información se genera de manera automática a partir de las preguntas incluidas, permitiendo identificar rápidamente el ámbito temático del test.
 
 ### Opciones
 
 Desde esta pestaña se configuran parámetros de presentación y comportamiento, entre los cuales destacan:
 
-- **Tipo de test:** Común, de práctica, de supuestos, etc.
-- **Bloques de texto:** Agrupar preguntas en bloques o mantenerlas de forma individual.
-- **Escala de corrección:** Cómo se evaluarán las respuestas.
-- **Tiempo asignado:** Tiempo máximo disponible para completar el test.
-- **Organización de las preguntas:** Saltos de página, reinicio de numeraciones, etc.
-
 ![Formulario - Pestaña Opciones](images/test-form-view-setup.png)
 
+- **Presentación**
+	- **Tipo de test:** 
+	- **Repetir imágenes:** 
+- **Bloques**
+	- **Bloques de texto:** 
+	- **Organizar bloques:** 
+	- **Reiniciar numeración:** 
+	- **Saltos de página:** 
+- **Escala de corrección**
+	- **Escala de corrección:** 
+	- **Tiempo por:** 
+	- **Tiempo:** 
+	- **Bloquear tiempo:** 
 
 ## Modificar
 
@@ -184,7 +202,7 @@ Para modificar un test es necesario primero acceder a su **vista de formulario**
 
 Una vez dentro del formulario, pulsa el botón **Editar** ubicado en la esquina superior izquierda.
 
-![Botón Editar en test](images/academy-tests-questions-edit.png)
+![Botón Editar en test](images/test-views-edit-button.png.png)
 
 
 ### Edición de las secciones del test
