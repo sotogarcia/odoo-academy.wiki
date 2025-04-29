@@ -224,7 +224,7 @@ Para consultar una descripción detallada de cada pestaña y de sus opciones dis
 
 ## Poblar el test a partir del banco de preguntas
 
-Una vez creado el test, lo más apropiado suele ser emplear el  **[Asistente de importación](asistente-de-importación)** directamente desde el formulario de test. Este permite incorporar las preguntas al test a la par que se importan al banco de preguntas.
+Una vez creado el test, lo más apropiado suele ser emplear el  **[Asistente de importación](asistente-de-importación)** directamente desde el formulario de test. Este permite seleccionar preguntas del banco en base a criterios dados y vincularlas directamente al cuestionario.
 
 ![Iniciar el Asistente](images/test-form-view-import-question-set.png)
 
