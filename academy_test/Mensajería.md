@@ -123,4 +123,50 @@ La estrella junto al nombre del autor indica que un evento puede destacarse. En 
 
 # Buenas prácticas de uso
 
-<desarrollar>
+El *chatter* de Odoo permite registrar mensajes, notas internas, actividades y cambios asociados a un registro. Su uso adecuado mejora la comunicación, el seguimiento y la transparencia en los procesos. A continuación se enumeran algunas recomendaciones clave para sacarle el máximo partido:
+
+## Mantener la comunicación clara y profesional
+
+- Emplear un lenguaje respetuoso, neutro y comprensible.
+- Evitar expresiones ambiguas, jergas o abreviaciones innecesarias.
+- Ante situaciones sensibles, optar por una redacción objetiva y conciliadora.
+
+## Usar mensajes para la comunicación externa
+
+- Utilizar **Enviar mensaje** para informar a las personas seguidoras del registro.
+- Adjuntar archivos o hacer menciones cuando sea relevante.
+- Revisar la lista de destinatarios antes de enviar el mensaje.
+
+## Reservar las notas internas para el equipo
+
+- Usar **Poner una nota** para registrar información útil para el equipo interno.
+- Documentar decisiones, dudas o información técnica no visible externamente.
+
+## Planificar actividades con propósito
+
+- Crear actividades con fecha y persona responsable.
+- Utilizar los tipos de actividad disponibles para diferenciar tareas (llamada, reunión...).
+- Marcar como completadas las actividades una vez resueltas, añadiendo un comentario si es necesario.
+
+## Gestionar seguidores con criterio
+
+- Añadir solo a quienes realmente deban recibir actualizaciones del registro.
+- Revisar y actualizar periódicamente la lista de seguidores.
+- Usar **Añadir canales** para incluir grupos completos cuando proceda.
+
+## Evitar la sobrecarga de notificaciones
+
+- No usar el *chatter* como herramienta de chat.
+- Evitar comentarios triviales o poco relevantes.
+- Para conversaciones prolongadas, utilizar medios alternativos y dejar constancia en el *chatter* solo del resumen final.
+
+## Usar las estrellas como marcador personal
+
+- Activar la estrella para marcar mensajes importantes de forma personal.
+- No confundir este marcador con tareas pendientes ni indicadores de seguimiento colectivo.
+
+## Revisar el historial antes de actuar
+
+- Leer las entradas previas del *chatter* antes de realizar cambios o responder.
+- Verificar qué decisiones o acciones se han tomado anteriormente para evitar duplicidades.
+
