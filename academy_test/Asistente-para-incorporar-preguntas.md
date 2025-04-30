@@ -1,5 +1,7 @@
 El asistente para rellenar aleatoriamente un test permite incorporar preguntas desde el banco de forma automatizada. Para ello, se pueden usar líneas de criterios previamente definidas en una plantilla o bien crear criterios de selección directamente en el momento, conocidos como criterios "al vuelo". Esta herramienta es especialmente útil para generar tests personalizados y variados, respetando los filtros y reglas establecidos.
 
+---
+
 ## El diálogo
 
 El diálogo de configuración está organizado en varias pestañas que permiten definir qué preguntas se añadirán al test, cómo se comportará, y cómo se vinculará a formaciones o usuarios. En la parte superior se encuentran los parámetros principales del proceso de relleno:
@@ -76,6 +78,8 @@ Esta pestaña permite ajustar aspectos adicionales relacionados con la generaci�
 
 ---
 
+---
+
 ## Utilizar una plantilla existente
 
 El asistente para rellenar aleatoriamente un test permite cargar directamente las **líneas de criterios** definidas previamente en una **plantilla**.  
@@ -84,6 +88,8 @@ Para ello, basta con seleccionar la plantilla deseada en el campo **Plantilla** 
 Una vez seleccionada, todas las líneas de criterios de dicha plantilla se importarán al asistente, permitiendo generar el test conforme a las condiciones especificadas.  
 Aunque estas líneas provengan de una plantilla, **pueden editarse, añadirse o eliminarse libremente en el asistente** sin que eso afecte a la plantilla original.  
 Esto permite adaptar sobre la marcha los criterios sin alterar la configuración base que puede seguir siendo utilizada en el futuro.
+
+---
 
 ---
 

@@ -1,5 +1,7 @@
 La categorización del banco de preguntas es un aspecto clave en su organización y posterior utilización. Una correcta clasificación facilita tanto la búsqueda como la selección eficiente de preguntas en los procesos de elaboración de cuestionarios, ya sea de forma automatizada mediante filtros o de forma manual durante el diseño de las pruebas.
 
+---
+
 ## Categorización manual
 
 El módulo de test proporciona una **vista específica** para realizar la **categorización manual** de preguntas de forma rápida y visual. Esta funcionalidad resulta útil cuando se requiere revisar y asignar atributos de clasificación (tema, categoría, tipo, dificultad, etc.) a preguntas que ya están en el sistema.
@@ -39,6 +41,7 @@ Los campos pueden modificarse directamente desde esta vista. Los cambios se guar
 
 > **NOTA:** La modificación manual en esta vista es especialmente útil para tareas de curación de contenidos o revisiones colaborativas del banco de preguntas.
 
+---
 
 ## Categorización masiva
 
@@ -84,6 +87,8 @@ Los campos disponibles son:
 Una vez verificados los datos, basta con confirmar para aplicar la actualización masiva de atributos.
 
 > **NOTA:** Esta operación es irreversible desde el propio asistente. Se recomienda utilizar con precaución, especialmente cuando se seleccionan acciones de reemplazo.
+
+---
 
 ## La estructura de la información
 

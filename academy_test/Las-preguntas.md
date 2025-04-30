@@ -13,6 +13,8 @@ También se incluye un apartado de **etiquetas**, que pueden utilizarse libremen
 
 A continuación se explican las acciones principales que pueden realizarse sobre las preguntas:
 
+---
+
 ## Localizar
 
 La acción **Vistas** permite acceder al conjunto de preguntas existentes en el sistema, incluyendo tanto las propias como aquellas creadas por otras personas con permisos para generar contenidos. Desde esta sección es posible consultar, buscar, filtrar y analizar preguntas mediante diferentes tipos de vista, cada una adaptada a un propósito específico.
@@ -142,6 +144,8 @@ La condición se puede expresar de forma lógica como:
 
 Este tipo de combinaciones resulta especialmente útil para localizar conjuntos de preguntas que abordan distintos aspectos de un mismo bloque temático o normativo.
 
+---
+
 ## Crear
 
 Además de consultar y filtrar preguntas existentes, el sistema permite crear nuevas preguntas desde una interfaz sencilla y estructurada. Este proceso comienza con la acción de creación, disponible desde la vista principal del módulo.
@@ -221,6 +225,8 @@ Contiene dos bloques:
 - **Tests**: muestra en qué pruebas ha sido utilizada la pregunta.
 - **Preguntas** – *Dependencia directa*: permite seleccionar otra pregunta de la que dependa esta. Esta opción se usa en estructuras condicionales donde la respuesta a una pregunta determina si se presenta otra.
 
+---
+
 ## Modificar
 
 Para modificar una pregunta existente, primero es necesario acceder a su **vista de formulario**. Esto se hace haciendo clic sobre el título de la pregunta desde la vista de lista. Una vez dentro, se debe pulsar el botón **Editar**, situado en la parte superior izquierda.
@@ -242,6 +248,7 @@ Una vez finalizada la edición, es importante asegurarse de que el estado se hay
 - **Borrador**: se utiliza mientras la pregunta está siendo redactada, corregida o revisada.
 - **Lista**: indica que la pregunta está finalizada y disponible para ser utilizada en pruebas evaluativas.
 
+---
 
 ## Editar como texto
 
@@ -294,6 +301,7 @@ En este ejemplo pueden observarse todos los elementos admitidos en la edición c
 
 Para que el sistema procese varias preguntas correctamente, es imprescindible dejar **una línea en blanco entre preguntas**.
 
+---
 
 ## Estados
 
@@ -332,6 +340,8 @@ Para volver a activar una pregunta archivada, basta con acceder nuevamente a **A
 Además, es posible archivar o desarchivar varias preguntas al mismo tiempo desde la vista de lista, utilizando la selección múltiple y el menú de acciones disponibles.
 
 ![Quitar de archivo](images/academy-tests-questions-massive-archive.png)
+
+---
 
 ## Eliminar
 

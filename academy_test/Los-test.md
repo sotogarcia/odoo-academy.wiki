@@ -15,6 +15,8 @@ Los test generados en la plataforma no están concebidos para tener carácter **
 
 No obstante, el sistema también permite **guardar** los test generados, conservarlos para futuras revisiones, o utilizarlos como referencia para nuevos procesos de evaluación o ajuste de contenidos. Estos test almacenados se puden clasificar mediante etiquetas para localizarlos con rapidez.
 
+---
+
 ## Localizar
 
 Antes de poder crear o modificar un test, es importante saber cómo localizar los tests existentes en la plataforma. Para ello, el sistema ofrece diversas herramientas de búsqueda y visualización que permiten acceder de forma rápida y eficiente a los registros ya creados.
@@ -84,6 +86,7 @@ Además de las opciones de búsqueda rápidas y los filtros predefinidos, el sis
 > **NOTA:**
 > Puede consultar más información al respecto en el apartado [búsquedas avanzadas](common-search#búsquedas-avanzadas).
 
+---
 
 ## Crear
 
@@ -196,6 +199,8 @@ Desde esta pestaña se configuran parámetros de presentación y comportamiento,
   - **Tiempo:** define el límite total de tiempo disponible para completar el test. Puede fijarse manualmente o calcularse automáticamente en función del número de preguntas y la unidad de tiempo seleccionada.
   - **Bloquear tiempo:** si está activado, el límite de tiempo fijado será estricto y no podrá ser modificado posteriormente por la persona usuaria que realice el test.
 
+---
+
 ## Modificar
 
 Es posible actualizar cualquiera de sus atributos o componentes de un test: cambiar su título, su configuración, su listado de preguntas o cualquier otra propiedad.
@@ -222,18 +227,23 @@ Para consultar una descripción detallada de cada pestaña y de sus opciones dis
 
 > **NOTA:** Es muy importante asegurarse de **guardar** los cambios pulsando el botón **Guardar** en la parte superior de la pantalla una vez terminada la edición, para que las modificaciones se apliquen correctamente.
 
+---
+
 ## Importar un conjunto de preguntas
 
 Existe la posibilidad de emplear el **[Asistente de importación](asistente-de-importación)** directamente desde el formulario de test. Este permite incorporar las preguntas al test a la par que se importan al banco de preguntas.
 
 ![Iniciar el Asistente](images/test-form-view-import-question-set.png)
 
+---
 
 ## Rellenar aleatoriamente
 
 Una vez creado el test, lo más apropiado suele ser emplear el  **[Asistente para incorporar preguntas](asistente-para-incorporar-preguntas)** directamente desde el formulario de test. Este permite seleccionar preguntas del banco en base a criterios dados y vincularlas directamente al cuestionario.
 
 ![Rellenar aleatoriamente](images/test-form-view-random-questions-action.png)
+
+---
 
 ## Archivar y Desarchivar
 
@@ -255,6 +265,7 @@ Para desarchivar un test:
 
 ![Desarchivar test](images/test-form-view-unarchive.png)
 
+---
 
 ## Eliminar
 

@@ -37,9 +37,9 @@
     - **[Eliminar](#eliminar)**
     - **[Crear un test](#crear-un-test)**
 - [**Asistente incorporar preguntas**](asistente-para-incorporar-preguntas)
-    - El diálogo
-    - Usar una plantilla existente
-    - Indicar los criterios sobre la marcha
+    - [El diálogo](el-diálogo)
+    - [Usar una plantilla existente](usar-una-plantilla-existente)
+    - [Indicar los criterios sobre la marcha](indicar-los-criterios-sobre-la-marcha)
     
 ## Impugnaciones
 

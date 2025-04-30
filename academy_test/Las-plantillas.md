@@ -1,5 +1,7 @@
 Las plantillas son estructuras reutilizables que permiten generar tests automáticamente a partir de criterios definidos previamente. Para gestionar o reutilizar una plantilla, el primer paso es localizarla dentro del sistema. 
 
+---
+
 ## Localizar
 
 El módulo ofrece varias herramientas de búsqueda que permiten encontrar fácilmente la plantilla deseada en función del nombre, la persona responsable, el tipo de formación u otros atributos asociados.
@@ -66,6 +68,8 @@ Este tipo de filtro resulta especialmente práctico para focalizarse en el traba
 #### Filtros personalizados
 
 Además de las opciones de búsqueda rápidas y los filtros predefinidos, el sistema permite construir [filtros personalizados](common-search#búsquedas-avanzadas). Esta funcionalidad resulta especialmente útil cuando se requiere localizar tests basándose en combinaciones específicas de criterios o condiciones avanzadas.
+
+---
 
 ---
 
@@ -280,6 +284,8 @@ Esta sección incluye parámetros complementarios que definen el comportamiento 
 
 ---
 
+---
+
 ## Crear desde programa formativo
 
 Las plantillas también pueden generarse automáticamente a partir de los temas asociados a una acción formativa concreta. Para ello, basta con pulsar el botón **Plantilla base**, disponible en la vista de lista o kanban de plantillas.
@@ -309,6 +315,8 @@ Una vez configurados estos parámetros, basta con pulsar **Nueva plantilla** par
 
 ---
 
+---
+
 ## Modificar
 
 Modificar una plantilla permite actualizar cualquiera de sus atributos: nombre, descripción, líneas de criterios, configuración del test o parámetros de ejecución.
@@ -330,6 +338,8 @@ Recuerda que todos los cambios realizados deben guardarse antes de abandonar el 
 
 ---
 
+---
+
 ## Editar las líneas
 
 El botón **Editar líneas**, ubicado en la parte superior del formulario, muestra las líneas que componen la plantilla actual en vista de lista, de forma que cada una de ellas pueda ser editada cómodamente.
@@ -338,6 +348,8 @@ El botón **Editar líneas**, ubicado en la parte superior del formulario, muest
 
 > **NOTA**:
 > También es posible modificar las líneas directamente en el formulario de la plantilla.
+
+---
 
 ---
 
@@ -357,6 +369,8 @@ Para volver a activar una plantilla archivada, utiliza la opción **Desarchivar*
 
 ---
 
+---
+
 ## Eliminar
 
 Eliminar una plantilla en Odoo supone su **borrado definitivo** de la base de datos. Esta acción es **irreversible**, por lo que debe usarse con precaución. Siempre que sea posible, se recomienda **archivar** la plantilla en lugar de suprimirla, ya que así se mantiene accesible en caso de necesitarla más adelante.
@@ -364,6 +378,8 @@ Eliminar una plantilla en Odoo supone su **borrado definitivo** de la base de da
 La opción **Suprimir** está disponible desde el botón **Acción** que aparece en la parte superior tanto de la **vista de formulario** como de la **vista de lista** de plantillas.
 
 ![Suprimir](images/academy-tets-template-delete.png)
+
+---
 
 ---
 

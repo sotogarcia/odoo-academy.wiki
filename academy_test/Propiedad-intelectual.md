@@ -4,8 +4,9 @@ Estos campos están disponibles en la pestaña **Propiedades** del formulario, t
 
 ![Propiedad intelectual](images/academy-tets-questions-create-form-tabs-properties-ownership.png)
 
+---
 
-### Titular
+## Titular
 
 Cada pregunta debe tener asignada de forma obligatoria una persona **Titular**, que asume la responsabilidad principal sobre ella.
 
@@ -19,8 +20,9 @@ La persona titular puede haber redactado directamente la pregunta o haberla adap
 
 El campo **Titular** permite asignar o modificar la titularidad, pudiendo elegir entre cualquier persona usuaria activa en la plataforma.
 
+---
 
-### Delegar
+## Delegar
 
 En determinadas circunstancias, el titular puede no estar disponible para gestionar una pregunta o puede decidir delegar su administración en otra persona usuaria de la plataforma.
 
@@ -32,8 +34,9 @@ La **Delegación** permite que otra persona:
 
 La delegación debe ser expresa y queda registrada en el campo **Delegar**. En ningún caso la delegación implica la pérdida de la titularidad original.
 
+---
 
-### Autoría
+## Autoría
 
 La **Autoría** indica el origen de la pregunta:
 
