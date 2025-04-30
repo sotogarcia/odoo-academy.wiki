@@ -100,6 +100,10 @@ Cada entrada en el historial muestra:
 - El **tipo de acción** (cambio, mensaje, nota...).
 - El **detalle del cambio** (por ejemplo, valores antes y después).
 
+### Ejemplo
+
+La siguiente imagen captura un hipotécito Chatter, siendo el usuario activo *Mehmed II*.
+
 ![El chatter](images/chatter.png)
 
 En la imagen de ejemplo se observan dos eventos históricos destacados:
@@ -114,9 +118,6 @@ En la imagen de ejemplo se observan dos eventos históricos destacados:
 **Seguidores visibles**
 
 En la parte superior derecha, se muestra que el usuario *Mehmed II* está siguiendo este registro. Los seguidores recibirán notificaciones cuando se produzcan cambios o se añadan mensajes.
-
-> **NOTA:**
-> Puesto que es el único seguidor y que se muestra el texto **Siguiendo** junto con un visto de color verde, podemos presumir que *Mehmed II* es el usuario activo en este momento.
 
 **Marcar como favorito**
 
