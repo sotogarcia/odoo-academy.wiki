@@ -67,13 +67,18 @@ una herramienta clave para garantizar la atencuión al alumnado y la mejora
 continua en la elaboración de preguntas para test.
 
 - [**Las impugnaciones**](las-impugnaciones)
-    - ¿Cómo se generan?
-    - Sus estados
-    - Localizar
-    - Contestar
-    - Cerrar y/o archivar
-    - Eliminar
-- Directrices en el trato con el alumnado
+    - **[Cómo se generan](las-impugnaciones#cómo-se-generan)**
+    - **[Sus estados](las-impugnaciones#sus-estados)**
+    - **[Localizar](las-impugnaciones#localizar)**
+        - **[Vistas](las-impugnaciones#vistas)**
+        - **[Filtros](las-impugnaciones#filtros)**
+    - **[Contestar](las-impugnaciones#contestar)**
+        - **[Paso 1 · Réplica](las-impugnaciones#paso-1--réplica)**
+        - **[Paso 2 · Opciones](las-impugnaciones#paso-2--réplica)**
+    - **[Cerrar](las-impugnaciones#cerrar)**
+    - **[Archivar y desarchivar](las-impugnaciones#archivar-y-desarchivar)**
+    - **[Eliminar](las-impugnaciones#eliminar)**
+- [Directrices para responder impugnaciones](las-impugnaciones#directrices-para-responder-impugnaciones)
 
 --- 
 
