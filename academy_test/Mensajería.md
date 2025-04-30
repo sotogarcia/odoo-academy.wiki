@@ -92,27 +92,30 @@ Los canales actúan como seguidores grupales, por lo que cualquier mensaje o acc
 
 ## Historial de actividad
 
-## Historial de actividad
+El historial de actividad recoge, en orden cronológico, todas las acciones registradas en un documento: cambios en campos, mensajes, notas y otros eventos relevantes. Este registro permite conocer con detalle quién hizo qué, cuándo y cómo, favoreciendo la trazabilidad y la transparencia en la gestión.
 
-El historial de actividad muestra de forma cronológica todas las acciones relevantes que han tenido lugar sobre un registro. Esto incluye mensajes, notas, cambios realizados en los campos, actualizaciones de estado, y cualquier otra interacción registrada en el chatter.
+Cada entrada en el historial muestra:
+- La **fecha** del evento.
+- La **persona o entidad** que lo realizó.
+- El **tipo de acción** (cambio, mensaje, nota...).
+- El **detalle del cambio** (por ejemplo, valores antes y después).
 
-Gracias a este historial, es posible seguir la evolución completa de un registro, identificar cuándo y por qué se produjeron ciertos cambios, y saber quién los llevó a cabo.
+En la imagen de ejemplo se observan dos eventos históricos destacados:
 
-![El chatter](images\chatter.png)
+- **11 de mayo del 330**:  
+  El usuario *Flavio Valerio Constantino* realizó un cambio en el campo **Nombre**, modificando el valor de *Byzántion* a *Kōnstantinoúpolis*.  
+  Este evento está resaltado con una estrella dorada, indicando que ha sido marcado como importante.
 
-En el ejemplo proporcionado:
+- **Un buen día del 667 a.E.C.**:  
+  *Byzas* registró una nota con el texto "Colonia creada", visible también en el historial como una acción anterior.
 
-- **29 de mayo de 1453**: El usuario "Mehmed II" realizó un cambio en el campo *Nombre*, modificando el valor de "Konstantinoupolis" a "İstanbul". Este cambio queda registrado automáticamente por el sistema, sin necesidad de intervención manual.
-  
-- **Un buen día del 667 a.E.C.**: El usuario "Byzas" añadió una nota histórica indicando que la colonia fue fundada. Este mensaje aparece en el historial con su respectiva fecha.
+**Seguidores visibles**
 
-Cada entrada en el historial incluye:
-- La fecha del evento.
-- El nombre de la persona que realizó la acción.
-- Una breve descripción de lo que ocurrió.
-- (En algunos casos) Un desglose de los campos modificados y sus nuevos valores.
+En la parte superior derecha, se muestra que el usuario *Mehmed II* está siguiendo este registro. Los seguidores recibirán notificaciones cuando se produzcan cambios o se añadan mensajes.
 
-Este historial se encuentra siempre en la parte inferior del chatter, y se actualiza automáticamente con cada interacción registrada.
+**Marcar como favorito**
+
+La estrella junto al nombre del autor indica que un evento puede destacarse. En la imagen, el cambio realizado por *Flavio Valerio Constantino* está marcado como favorito, mientras que la acción de *Byzas* muestra una estrella sin activar, indicando que también puede destacarse si se desea.
 
 --- 
 
