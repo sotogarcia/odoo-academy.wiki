@@ -1,17 +1,16 @@
 Las plantillas son estructuras reutilizables que permiten generar tests automáticamente a partir de criterios definidos previamente. Para gestionar o reutilizar una plantilla, el primer paso es localizarla dentro del sistema. 
 
+---
+
 ## Localizar
 
 El módulo ofrece varias herramientas de búsqueda que permiten encontrar fácilmente la plantilla deseada en función del nombre, la persona responsable, el tipo de formación u otros atributos asociados.
 
----
-
-## Vistas
+### Vistas
 
 El sistema proporciona diferentes vistas para facilitar la consulta y edición de las plantillas: Kanban, Lista y Formulario. Cada vista se adapta a distintos usos: desde la exploración visual rápida hasta la edición detallada de criterios. En función del objetivo, se puede alternar entre ellas para una experiencia más eficiente y contextualizada.
 
-
-### Vista Kanban
+#### Vista Kanban
 
 La vista Kanban presenta cada plantilla como una tarjeta visual, mostrando información clave como el nombre, número de criterios configurados, número de preguntas estimadas y tipo de formación asociado.
 Además, incluye un botón Nuevo test que permite generar directamente un test a partir de la plantilla seleccionada.
@@ -20,7 +19,7 @@ Además, incluye un botón Nuevo test que permite generar directamente un test a
 
 Esta vista resulta especialmente útil para una revisión rápida y para la creación inmediata de tests desde plantillas conocidas.
 
-### Vista de lista
+#### Vista de lista
 
 La vista de lista muestra las plantillas organizadas en una tabla, lo que facilita una visión más estructurada y ordenada de los datos. Se incluyen columnas como:
 
@@ -33,7 +32,7 @@ La vista de lista muestra las plantillas organizadas en una tabla, lo que facili
 
 Esta vista es especialmente útil para ordenar, filtrar o comparar múltiples plantillas de un vistazo.
 
-### Vista de Formulario
+#### Vista de Formulario
 
 La vista de formulario permite acceder al detalle completo de una plantilla para su creación o edición. Está dividida en varias pestañas:
 
@@ -45,13 +44,11 @@ La vista de formulario permite acceder al detalle completo de una plantilla para
 
 Esta vista es imprescindible para el diseño y mantenimiento de plantillas personalizadas.
 
----
-
-## Filtros
+### Filtros
 
 Para facilitar la localización de plantillas dentro de grandes volúmenes de datos, se dispone de múltiples opciones de filtrado. Estas incluyen filtros rápidos mediante texto libre, filtros predefinidos como “Mis plantillas”, y filtros personalizados que permiten definir condiciones complejas. Estas opciones agilizan el acceso a las plantillas más relevantes en cada momento.
 
-### Filtros rápidos
+#### Filtros rápidos
 
 Filtros rápidos
 La barra de búsqueda situada en la parte superior permite realizar búsquedas inmediatas introduciendo texto libre. Al escribir una palabra clave, el sistema ofrece sugerencias que permiten filtrar directamente por campos como el Nombre de la plantilla.
@@ -60,7 +57,7 @@ La barra de búsqueda situada en la parte superior permite realizar búsquedas i
 
 Este método es útil cuando se conoce parte del título o algún término relacionado, agilizando así la localización de una plantilla específica.
 
-### Filtros predefinidos
+#### Filtros predefinidos
 
 El sistema ofrece también filtros predefinidos accesibles desde el menú desplegable Filtros. Entre ellos se encuentra el filtro Mis plantillas, que muestra únicamente las plantillas creadas o gestionadas por la persona usuaria actual.
 
@@ -68,7 +65,7 @@ El sistema ofrece también filtros predefinidos accesibles desde el menú desple
 
 Este tipo de filtro resulta especialmente práctico para focalizarse en el trabajo propio, sin interferencias de plantillas ajenas.
 
-### Filtros personalizados
+#### Filtros personalizados
 
 Además de las opciones de búsqueda rápidas y los filtros predefinidos, el sistema permite construir [filtros personalizados](common-search#búsquedas-avanzadas). Esta funcionalidad resulta especialmente útil cuando se requiere localizar tests basándose en combinaciones específicas de criterios o condiciones avanzadas.
 
