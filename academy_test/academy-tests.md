@@ -40,19 +40,19 @@ día a día.
     - [Archivar y desarchivar](Los-Test#Archivar-y-desarchivar)
     - [Eliminar](Los-Test#eliminar)
 - [**Las plantillas**](las-plantillas)
-    - **[Localizar](#localizar)**
-        - **[Vistas](#vistas)**
-        - **[Filtros](#filtros)**
-    - **[Crear](#crear)**
-        - **[Criterios](#criterios)**
-        - **[Configuración del test](#configuración-del-test)**
-        - **[Opciones](#opciones)**
-    - **[Crear desde programa formativo](#crear-desde-programa-formativo)**
-    - **[Modificar](#modificar)**
-    - **[Editar las líneas](#editar-las-líneas)**
-    - **[Archivar y desarchivar](#archivar-y-desarchivar)**
-    - **[Eliminar](#eliminar)**
-    - **[Crear un test](#crear-un-test)**
+    - [Localizar](#localizar)
+        - [Vistas](#vistas)
+        - [Filtros](#filtros)
+    - [Crear](#crear)
+        - [Criterios](#criterios)
+        - [Configuración del test](#configuración-del-test)
+        - [Opciones](#opciones)
+    - [Crear desde programa formativo](#crear-desde-programa-formativo)
+    - [Modificar](#modificar)
+    - [Editar las líneas](#editar-las-líneas)
+    - [Archivar y desarchivar](#archivar-y-desarchivar)
+    - [Eliminar](#eliminar)
+    - [Crear un test](#crear-un-test)
 - [**Asistente incorporar preguntas**](asistente-para-incorporar-preguntas)
     - [El diálogo](el-diálogo)
     - [Usar una plantilla existente](usar-una-plantilla-existente)
@@ -67,18 +67,18 @@ una herramienta clave para garantizar la atencuión al alumnado y la mejora
 continua en la elaboración de preguntas para test.
 
 - [**Las impugnaciones**](las-impugnaciones)
-    - **[Cómo se generan](las-impugnaciones#cómo-se-generan)**
-    - **[Sus estados](las-impugnaciones#sus-estados)**
-    - **[Localizar](las-impugnaciones#localizar)**
-        - **[Vistas](las-impugnaciones#vistas)**
-        - **[Filtros](las-impugnaciones#filtros)**
-    - **[Contestar](las-impugnaciones#contestar)**
-        - **[Paso 1 · Réplica](las-impugnaciones#paso-1--réplica)**
-        - **[Paso 2 · Opciones](las-impugnaciones#paso-2--réplica)**
-    - **[Cerrar](las-impugnaciones#cerrar)**
-    - **[Archivar y desarchivar](las-impugnaciones#archivar-y-desarchivar)**
-    - **[Eliminar](las-impugnaciones#eliminar)**
-- [Directrices para responder impugnaciones](las-impugnaciones#directrices-para-responder-impugnaciones)
+    - [Cómo se generan](las-impugnaciones#cómo-se-generan)
+    - [Sus estados](las-impugnaciones#sus-estados)
+    - [Localizar](las-impugnaciones#localizar)
+        - [Vistas](las-impugnaciones#vistas)
+        - [Filtros](las-impugnaciones#filtros)
+    - [Contestar](las-impugnaciones#contestar)
+        - [Paso 1 · Réplica](las-impugnaciones#paso-1--réplica)
+        - [Paso 2 · Opciones](las-impugnaciones#paso-2--réplica)
+    - [Cerrar](las-impugnaciones#cerrar)
+    - [Archivar y desarchivar](las-impugnaciones#archivar-y-desarchivar)
+    - [Eliminar](las-impugnaciones#eliminar)
+- [**Directrices para responder impugnaciones**](las-impugnaciones#directrices-para-responder-impugnaciones)
 
 --- 
 
