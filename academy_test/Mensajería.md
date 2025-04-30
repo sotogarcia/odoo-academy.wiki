@@ -115,6 +115,9 @@ En la imagen de ejemplo se observan dos eventos históricos destacados:
 
 En la parte superior derecha, se muestra que el usuario *Mehmed II* está siguiendo este registro. Los seguidores recibirán notificaciones cuando se produzcan cambios o se añadan mensajes.
 
+> **NOTA:**
+> Puesto que es el único seguidor y que se muestra el texto **Siguiendo** junto con un visto de color verde, podemos presumir que *Mehmed II* es el usuario activo en este momento.
+
 **Marcar como favorito**
 
 La estrella junto al nombre del autor indica que un evento puede destacarse. En la imagen, el cambio realizado por *Flavio Valerio Constantino* está marcado como favorito, mientras que la acción de *Byzas* muestra una estrella sin activar, indicando que también puede destacarse si se desea.
