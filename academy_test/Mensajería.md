@@ -6,7 +6,7 @@ Odoo disponde de una potente herramienta de mensajería integrada que permite ce
 
 El chatter es el área situada en la parte inferior derecha de la vista de formulario de muchos modelos en Odoo. A través de él se pueden registrar mensajes, notas internas, actividades programadas y cambios relevantes sobre el registro actual.
 
-![El chatter](images\chatter.png)
+![El chatter](images/chatter.png)
 
 No todos los modelos de Odoo disponen de chatter. Además, cuando está presente, las funcionalidades disponibles pueden variar: algunos modelos pueden no permitir la planificación de actividades o mostrar solo el historial de cambios.
 
@@ -99,6 +99,8 @@ Cada entrada en el historial muestra:
 - La **persona o entidad** que lo realizó.
 - El **tipo de acción** (cambio, mensaje, nota...).
 - El **detalle del cambio** (por ejemplo, valores antes y después).
+
+![El chatter](images/chatter.png)
 
 En la imagen de ejemplo se observan dos eventos históricos destacados:
 
