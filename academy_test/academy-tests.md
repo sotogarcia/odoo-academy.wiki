@@ -107,8 +107,13 @@ seguimiento de tareas pendientes.
     - [Delegar](propiedad-intelectual#delegar)
     - [Autoría](propiedad-intelectual#autoría)
 - [**Mensajería**](Mensajería)
-    - Mensajería interna
-    - Recordatorios de categoriación
-    - Recordatorios de revisión pendiente
-    - Notificacione de impugnación
-    
+    - [El chatter](mensajería#el-chatter)
+        - [Elementos](mensajería#elementos)
+            - [Mensajes](mensajería#mensajes)
+            - [Notas internas](mensajería#notas-internas)
+            - [Actividades](mensajería#actividades)
+    - [Seguimiento](mensajería#seguimiento)
+        - [Seguidores](mensajería#seguidores)
+        - [Canales](mensajería#canales)
+    - [Historial de actividad](mensajería#historial-de-actividad)
+    - [Buenas prácticas de uso](mensajería#buenas-prácticas-de-uso)
