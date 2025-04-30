@@ -11,7 +11,7 @@ Existen dos formas principales de acceder a esta vista:
 
 ### Acceder desde el asistente para importar preguntas
 
-La forma más habitual de utilizar esta herramienta es tras importar nuevas preguntas. Para ello, basta con marcar la opción **Verificación posterior** en el [Asistente para importación](import-wizard). Al finalizar la importación, se redirige automáticamente a la vista de **Categorización manual** para completar los atributos necesarios.
+La forma más habitual de utilizar esta herramienta es tras importar nuevas preguntas. Para ello, basta con marcar la opción **Verificación posterior** en el [Asistente para importación](asistente-de-importación). Al finalizar la importación, se redirige automáticamente a la vista de **Categorización manual** para completar los atributos necesarios.
 
 
 ### Acceder a partir de un conjunto de preguntas seleccionado
