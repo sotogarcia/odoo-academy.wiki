@@ -102,7 +102,7 @@ Cada entrada en el historial muestra:
 
 ### Ejemplo
 
-La siguiente imagen captura un hipotécito Chatter, siendo el usuario activo *Mehmed II*.
+La siguiente imagen captura un hipotético Chatter, siendo el usuario activo *Mehmed II*.
 
 ![El chatter](images/chatter.png)
 
