@@ -159,4 +159,52 @@ La opción **Suprimir** se encuentra en el menú **Acción** en la parte superio
 
 ![Acción de eliminar](images/impugnments-view-form-delete.png)
 
+--- 
+
+# Directrices para responder impugnaciones
+
+Al atender impugnaciones planteadas por el alumnado, es fundamental mantener un enfoque profesional, pedagógico y respetuoso. A continuación, se presentan una serie de buenas prácticas que deben seguirse en todo momento:
+
+## 1. Usar un tono cordial y respetuoso
+
+Evitar cualquier forma de condescendencia o juicio. Comenzar con un saludo breve y finalizar con una despedida amable, si procede.
+
+> Ejemplo:  
+> *Gracias por tu consulta. Vamos a revisar el planteamiento.*
+
+## 2. Mensajes claros, directos y transparentes
+
+Responder de forma comprensible, evitando tecnicismos innecesarios. Explicar los motivos de la corrección aplicada y justificar la respuesta con base normativa o argumentativa, si procede.
+
+> Ejemplo:  
+> *La respuesta correcta es la opción b) porque así lo indica el artículo X de la normativa Y...*
+
+## 3. Reconocer los errores si los hubiera
+
+Si la impugnación está justificada, admitir el error sin rodeos, explicar la causa (si se conoce) y detallar las medidas correctivas aplicadas.
+
+> Ejemplo:  
+> *Efectivamente, la clave estaba equivocada. Ya ha sido corregida y se actualizarán los resultados del test.*
+
+## 4. Evitar respuestas genéricas
+
+Personalizar la respuesta teniendo en cuenta el contenido específico impugnado. El alumnado valora que su consulta haya sido revisada con atención.
+
+## 5. Fomentar el aprendizaje
+
+Aprovechar la impugnación como oportunidad para reforzar contenidos, aclarar conceptos o recomendar recursos complementarios.
+
+> Ejemplo:  
+> *Este tema suele generar confusión. Se recomienda revisar la página 42 del manual o el vídeo del tema 5.*
+
+## 6. Actuar con imparcialidad
+
+Evaluar las impugnaciones aplicando los mismos criterios en todos los casos, sin dejarse influir por la identidad de quien presenta la consulta.
+
+## 7. Dejar constancia adecuada
+
+Registrar claramente la respuesta dada en la plataforma. Esto facilita el seguimiento y la trazabilidad de la decisión tomada.
+
+> **Nota final:**  
+> La comunicación en torno a impugnaciones forma parte del proceso formativo y puede influir en la confianza del alumnado en el sistema de evaluación. Es una oportunidad para fortalecer la credibilidad y demostrar el compromiso con la calidad educativa.
 

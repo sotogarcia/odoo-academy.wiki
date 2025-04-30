@@ -50,12 +50,12 @@
         - **[Vistas](las-impugnaciones#vistas)**
         - **[Filtros](las-impugnaciones#filtros)**
     - **[Contestar](las-impugnaciones#contestar)**
-        - **[Paso 1 · Réplica](las-impugnaciones##paso-1--réplica)**
-        - **[Paso 2 · Opciones](las-impugnaciones##paso-2--réplica)**
+        - **[Paso 1 · Réplica](las-impugnaciones#paso-1--réplica)**
+        - **[Paso 2 · Opciones](las-impugnaciones#paso-2--réplica)**
     - **[Cerrar](las-impugnaciones#cerrar)**
     - **[Archivar y desarchivar](las-impugnaciones#archivar-y-desarchivar)**
     - **[Eliminar](las-impugnaciones#eliminar)**
-- Directrices en el trato con el alumnado
+- [Directrices para responder impugnaciones](las-impugnaciones#directrices-para-responder-impugnaciones)
 
 ## Consideraciones
 
