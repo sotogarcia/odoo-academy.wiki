@@ -2,7 +2,7 @@ Una **impugnación** es una petición formal realizada por una persona usuaria (
 
 --- 
 
-## ¿Cómo se generan?
+## Cómo se generan
 
 Las impugnaciones se generan desde herramientas frontend de evaluación conectadas a la plataforma Odoo. Estas herramientas permiten al alumnado resolver cuestionarios e impugnar directamente preguntas mientras los realizan o revisan. Los datos recogidos son almacenados, gestionados y clasificados en Odoo, donde se lleva a cabo todo el seguimiento por parte del equipo docente o de soporte. Una vez atendidas, las respuestas volverán a presentarse en la plataforma original, cerrando así el ciclo de comunicación entre estudiante y gestor/a.
 
@@ -128,7 +128,7 @@ La segunda pestaña muestra información técnica adicional sobre el usuario y l
 
 --- 
 
-## Cerrar y/o archivar
+## Cerrar
 
 Una vez una impugnación ha sido atendida y no requiere más interacción, se puede **cerrar** para dejar constancia de que se ha resuelto definitivamente.  
 Esto se hace pulsando el botón **Cerrar** en la parte superior derecha del formulario.
