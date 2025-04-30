@@ -23,19 +23,19 @@
     - [Archivar y desarchivar](los-test#archivar-y-desarchivar)
     - [Eliminar](los-test#eliminar)
 - [**Las plantillas**](las-plantillas)
-    - **[Localizar](localizar)**
-        - **[Vistas](vistas)**
-        - **[Filtros](filtros)**
-    - **[Crear](crear)**
-        - **[Criterios](criterios)**
-        - **[Configuración del test](Configuración-del-test)**
-        - **[Opciones](opciones)**
-    - **[Crear desde programa formativo](rear-desde-programa-formativo)**
-    - **[Modificar](modificar)**
-    - **[Editar las líneas](editar-las-líneas)**
-    - **[Archivar y desarchivar](archivar-y-desarchivar)**
-    - **[Eliminar](eliminar)**
-    - **[Crear un test](crear-un-test)**
+    - **[Localizar](#localizar)**
+        - **[Vistas](#vistas)**
+        - **[Filtros](#filtros)**
+    - **[Crear](#crear)**
+        - **[Criterios](#criterios)**
+        - **[Configuración del test](#configuración-del-test)**
+        - **[Opciones](#opciones)**
+    - **[Crear desde programa formativo](#crear-desde-programa-formativo)**
+    - **[Modificar](#modificar)**
+    - **[Editar las líneas](#editar-las-líneas)**
+    - **[Archivar y desarchivar](#archivar-y-desarchivar)**
+    - **[Eliminar](#eliminar)**
+    - **[Crear un test](#crear-un-test)**
 - [**Asistente incorporar preguntas**](asistente-para-incorporar-preguntas)
     - El diálogo
     - Usar una plantilla existente
