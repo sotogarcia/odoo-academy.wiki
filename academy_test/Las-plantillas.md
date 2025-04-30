@@ -4,6 +4,8 @@ Las plantillas son estructuras reutilizables que permiten generar tests automát
 
 El módulo ofrece varias herramientas de búsqueda que permiten encontrar fácilmente la plantilla deseada en función del nombre, la persona responsable, el tipo de formación u otros atributos asociados.
 
+---
+
 ## Vistas
 
 El sistema proporciona diferentes vistas para facilitar la consulta y edición de las plantillas: Kanban, Lista y Formulario. Cada vista se adapta a distintos usos: desde la exploración visual rápida hasta la edición detallada de criterios. En función del objetivo, se puede alternar entre ellas para una experiencia más eficiente y contextualizada.
@@ -43,6 +45,7 @@ La vista de formulario permite acceder al detalle completo de una plantilla para
 
 Esta vista es imprescindible para el diseño y mantenimiento de plantillas personalizadas.
 
+---
 
 ## Filtros
 
@@ -68,6 +71,8 @@ Este tipo de filtro resulta especialmente práctico para focalizarse en el traba
 ### Filtros personalizados
 
 Además de las opciones de búsqueda rápidas y los filtros predefinidos, el sistema permite construir [filtros personalizados](common-search#búsquedas-avanzadas). Esta funcionalidad resulta especialmente útil cuando se requiere localizar tests basándose en combinaciones específicas de criterios o condiciones avanzadas.
+
+---
 
 ## Crear
 
@@ -278,17 +283,98 @@ Esta sección incluye parámetros complementarios que definen el comportamiento 
     Si se activa esta opción, el sistema **continuará generando el test incluso si se encuentra con errores** en algunas líneas de criterio (por ejemplo, si no se encuentran preguntas que cumplan los filtros).  
     Las líneas fallidas se ignorarán silenciosamente. Si está desactivado, el proceso se interrumpirá al primer error.
 
+---
+
+## Editar las líneas
+
+academy-tets-template-edit-lines.png
+
+---
 
 ## Crear desde programa formativo
 
+---
+
+## Crear desde programa formativo
+
+Las plantillas también pueden generarse automáticamente a partir de los temas asociados a una acción formativa concreta. Para ello, basta con pulsar el botón **Plantilla base**, disponible en la vista de lista o kanban de plantillas.
+
 ![Plantilla base](images/test-template-based-on-training-button.png)
 
-![Opcones de creación](images/test-template-based-on-training.png)
+Al hacerlo, se abrirá un asistente que permite configurar la generación de la plantilla a partir de la estructura del programa formativo.
+
+![Opciones de creación](images/test-template-based-on-training.png)
+
+El asistente solicitará el **Tipo de plantilla:** que determinará cuántas y cómo se añadirán las líneas a la plantilla. Se puede optar por:
+- **Básica**  
+    Se generará una línea de criterios para cada **unidad de competencia** o **módulo de formación**.
+- **Extendida**  
+    Se generará una línea de criterios para cada **tema de test** vinculado a las unidades de competencia.
+
+> La opción extendida permite un mayor grado de segmentación, útil cuando los temas cubren contenidos muy específicos o cuando se necesita un control más preciso sobre los criterios de inclusión de preguntas.
+
+- **Reserva:**  
+  Permite indicar el **número de preguntas de reserva** que se desea añadir. Estas preguntas se seleccionarán aplicando el conjunto de criterios de todas las líneas generadas, usando una lógica **OR** entre línea (es decir, que cumplan cualquiera de las líneas de criterios).
+
+- **Bloque:**  
+  Define el **bloque de test** al cual se asociarán las preguntas de reserva. Esta opción es útil para mantener agrupadas las preguntas extra o generar secciones específicas dentro del test.
+
+Una vez configurados estos parámetros, basta con pulsar **Nueva plantilla** para que el sistema genere automáticamente la estructura inicial.
+
+---
+
+## Crear un test
+
+El botón **Nuevo test**, situado en la parte superior derecha de la vista de formulario de una plantilla, permite generar de forma inmediata un test utilizando las preguntas que cumplan los criterios establecidos en dicha plantilla.
+
+![Nuevo test](images/academy-tets-template-new-test.png)
+
+Una vez pulsado, el sistema seleccionará automáticamente las preguntas del banco que coincidan con las condiciones definidas en las líneas de criterios, y las organizará en un nuevo test listo para su edición o uso.
+
+Los tests generados a partir de una plantilla pueden consultarse fácilmente desde el mismo formulario de la plantilla. Para ello, basta con hacer clic en el botón **Ver tests**, ubicado en la parte superior.
+
+![Ver tests](images/academy-tets-template-view-tests.png)
+
+---
 
 ## Modificar
 
+Modificar una plantilla permite actualizar cualquiera de sus atributos: nombre, descripción, líneas de criterios, configuración del test o parámetros de ejecución.
+
+Para realizar cualquier cambio, primero es necesario acceder a la **vista de formulario** de la plantilla. Una vez allí, pulsa el botón **Editar**, situado en la parte superior izquierda de la pantalla.
+
 ![Botón Editar](images/test-template-form-edit-button.png)
+
+Al activar el modo edición, podrás:
+
+- Cambiar el nombre o descripción de la plantilla.
+- Añadir, modificar o eliminar líneas de criterios.
+- Ajustar las opciones de configuración del test.
+
+Recuerda que todos los cambios realizados deben guardarse antes de abandonar el formulario, usando el botón **Guardar** que aparecerá tras activar el modo de edición.
+
+---
 
 ## Archivar y desarchivar
 
+En Odoo, archivar una plantilla no significa eliminarla, sino ocultarla de las vistas habituales del sistema. Esta funcionalidad es útil para mantener organizada la lista de plantillas, evitando mostrar aquellas que ya no están en uso pero que podrían necesitarse en el futuro.
+
+La opción **Archivar** está disponible en el menú desplegable **Acción**, ubicado en la parte superior de la vista de formulario y también en la vista de lista.
+
+![Archivar](images/academy-tets-template-archive.png)
+
+Una vez archivada, la plantilla dejará de mostrarse en los listados normales. Para localizar plantillas archivadas, se debe aplicar un filtro en el buscador estableciendo el campo **Activo** como **Falso** (`activo = False`).
+
+Para volver a activar una plantilla archivada, utiliza la opción **Desarchivar**, que también se encuentra en el botón **Acción** de la vista de formulario o de lista.
+
+![Desarchivar](images/academy-tets-template-unarchive.png)
+
+---
+
 ## Eliminar
+
+Eliminar una plantilla en Odoo supone su **borrado definitivo** de la base de datos. Esta acción es **irreversible**, por lo que debe usarse con precaución. Siempre que sea posible, se recomienda **archivar** la plantilla en lugar de suprimirla, ya que así se mantiene accesible en caso de necesitarla más adelante.
+
+La opción **Suprimir** está disponible desde el botón **Acción** que aparece en la parte superior tanto de la **vista de formulario** como de la **vista de lista** de plantillas.
+
+![Suprimir](images/academy-tets-template-delete.png)
