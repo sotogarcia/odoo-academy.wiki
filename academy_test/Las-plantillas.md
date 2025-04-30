@@ -80,9 +80,9 @@ Las plantillas pueden utilizarse tanto de forma directa —creando un nuevo test
 Una vez que se pulsa el botón Crear, ya sea en la vista Kanban o en la vista Lista (tree), se accede al formulario de creación de una nueva plantilla. Desde este formulario es posible completar directamente la información básica, que permite identificar la plantilla de forma clara en la vista general y durante su uso posterior.
 
 - **Nombre:**
-	Título representativo de la plantilla. Será el nombre con el que se muestre en las vistas de lista y kanban, así como en el asistente para generar tests. Se recomienda utilizar un nombre descriptivo y conciso, como por ejemplo: Repaso de Word – Formato de página o Simulacro C1 AGE – Tema 12.
+    Título representativo de la plantilla. Será el nombre con el que se muestre en las vistas de lista y kanban, así como en el asistente para generar tests. Se recomienda utilizar un nombre descriptivo y conciso, como por ejemplo: Repaso de Word – Formato de página o Simulacro C1 AGE – Tema 12.
 - **Descripción:**
-	Campo opcional que permite ampliar información sobre la finalidad o el contenido de la plantilla. Puede emplearse para indicar criterios pedagógicos, nivel de dificultad global, destinatarios o recomendaciones de uso.
+    Campo opcional que permite ampliar información sobre la finalidad o el contenido de la plantilla. Puede emplearse para indicar criterios pedagógicos, nivel de dificultad global, destinatarios o recomendaciones de uso.
 
 A continuación, se deberán definir los criterios que determinarán qué preguntas serán seleccionadas automáticamente del banco cuando se utilice esta plantilla. Estos se configuran en la pestaña Criterios, mediante líneas individuales que pueden agruparse, combinarse o excluirse según las necesidades.
 
@@ -127,73 +127,157 @@ Los campos disponibles en la ficha **General** son:
 
 #### Criterios · Categorización
 
+Esta pestaña permite filtrar preguntas según su estructura clasificatoria formal: temas, versiones, categorías y etiquetas. Es útil para ajustar la selección de contenidos de manera precisa y coherente con la organización del banco de preguntas.
+
 ![Categorización](images/test-template-criteria-categorization.png)
 
-- **Tema:**
-- **Versiones:**
-- **Lista de categorías:**
-- **Etiquetas:**
+Los campos disponibles en la ficha **Categorización** son:
+
+- **Agregar línea**
+
+    - **Tema:**  
+      Permite seleccionar uno o varios temas a los que deben pertenecer las preguntas. Al pulsar en **Agregar línea**, se despliega una tabla que permite asociar cada tema con versiones y categorías concretas.
+
+    - **Versiones:**  
+      Para cada tema seleccionado, es posible acotar aún más el criterio especificando una o varias versiones. De este modo, solo se tendrán en cuenta las preguntas vigentes para las versiones indicadas.
+
+    - **Lista de categorías:**  
+      Al asociar un tema, se puede precisar qué categorías (artículos, secciones, apartados…) deben incluirse dentro de ese tema. Esta triple vinculación (tema, versión, categoría) permite un filtrado extremadamente específico.
+
+- **Excluir:** (para líneas de categoría) 
+    Permite usar las líneas añadidas para excluir las coincidencias en lugar de incluirlas.
+
+- **Etiquetas:**  
+    Posibilita incluir o excluir preguntas con etiquetas concretas. Estas etiquetas pueden representar estados, temáticas transversales, grupos de interés u otros criterios personalizados.  
+    Marcar la casilla **Excluir** invertirá el comportamiento, eliminando del conjunto las preguntas que tengan esas etiquetas.
+
+- **Excluir:** (para etiquetas) 
+    También permite excluir las preguntas vinculadas a las etiquetas seleccionadas en lugar de incluirlas.
+
+> Esta pestaña permite realizar una segmentación temática detallada, muy útil cuando se desea construir pruebas sobre normativas concretas, temas específicos o con un control riguroso sobre versiones y subclasificaciones.
 
 #### Criterios · Tests
 
+Esta pestaña permite seleccionar preguntas en función de los tests en los que ya han sido utilizadas anteriormente. Es especialmente útil para evitar repeticiones o, por el contrario, para reutilizar contenido validado en situaciones similares.
+
 ![Tests](images/test-template-criteria-tests.png)
 
-- **Agregar línea:**
-- **Usar contexto:**
+Los campos disponibles en la ficha **Test** son:
+
+- **Agregar línea:**  
+    Permite añadir uno o varios tests como referencia. Una vez seleccionados, se podrá aplicar el criterio de inclusión o exclusión de las preguntas que forman parte de esos tests.  
+    Por ejemplo, se pueden seleccionar tests previos para **excluir** sus preguntas del nuevo test que se va a generar, evitando así repeticiones.
+
+- **Excluir:** 
+    Permite excluir las preguntas empleadas en las etiquetas seleccionadas en lugar de incluirlas.
+
+- **Usar contexto:**  
+    Esta opción activa el uso del **contexto actual** de forma que se usen automáticamente todos los test asociados a la formación indicada en las [opciones](#opciones) de la plantilla.
+    Es útil cuando se desea incluir (o excluir) automáticamente las preguntas ya presentadas al alumnado con anterioridad.
 
 #### Criterios · Preguntas
 
+Esta pestaña permite incluir o excluir preguntas específicas de forma manual, independientemente de los criterios establecidos en otras pestañas.
+
 ![Preguntas](images/test-template-criteria-questions.png)
 
-- **Agregar línea:**
-- **Usar contexto:**
+Los campos disponibles en la ficha **Preguntas** son:
+
+- **Agregar línea:**  
+  Permite seleccionar directamente preguntas concretas del banco y añadirlas como parte del criterio. Estas preguntas se añadirán al test generado siempre que se cumplan las condiciones del criterio global, salvo que se indique lo contrario.
+
+- **Usar contexto:**  
+  Activa el uso de preguntas que ya estén siendo manejadas en el contexto actual (por ejemplo, durante la edición de un test). Esto puede servir para asegurar que no se repitan preguntas en distintas secciones del mismo test o para mantener una coherencia entre distintos bloques.
+
+- **Excluir:**  
+  Al marcar esta opción, las preguntas seleccionadas serán excluidas del conjunto resultante, aunque cumplan el resto de condiciones del criterio.  
+  Es especialmente útil para evitar preguntas desactualizadas, no deseadas o que ya han sido utilizadas previamente en ejercicios similares.
 
 #### Criterios · Especial
 
+Esta pestaña permite definir opciones avanzadas de organización dentro del test generado, en particular la vinculación de las preguntas seleccionadas mediante esta línea con un **bloque específico** del test.
+
 ![Especial](images/test-template-criteria-special.png)
 
-- **Bloque de test:**
+El único campo disponible en la ficha **Especial** es:
+
+- **Bloque de test:**  
+  Permite asignar todas las preguntas obtenidas por esta línea de criterio a un bloque concreto dentro del test.  
+  Los bloques de test permiten dividir el cuestionario en secciones diferenciadas (por ejemplo: *Parte teórica*, *Práctica informática*, *Preguntas de repaso*, etc.).
 
 ### Configuración del test
 
+Esta sección permite definir los parámetros generales que se aplicarán automáticamente al test generado a partir de la plantilla.
+
 ![Configuración del test](images/test-template-test.png)
 
+Los campos disponibles en la ficha **Preguntas** son:
 
-- **Tipo de test:** 
-- **Patrón de nombre:** 
-    - `{template}` para el nombre de la plantilla
-    - `{training}` para el nombre de la formación relacionada (si se ha establecido)
-    - `{uid}` para el nombre del usuario activo
-    - `{owner}` para el nombre del titular
-    - `{scale}` para el nombre de la escala de corrección
-    - `{kind}` para el nombre del tipo de test
-    - `{sequence}` para la secuencia automática para tests
-    - `{extra}` para información extra (este solo puede ser usado en algunos métodos)
+- **Tipo de test:**  
+  Define la categoría o naturaleza del test que se va a generar (por ejemplo: *simulacro*, *repaso*, *evaluación final*). Este valor se asignará automáticamente al test resultante.
 
-> **Nota:** 
-> También se se aceptan los argumentos de la función [strftime](https://docs.python.org/3/library/datetime.html#strftime-and-strptime-format-codes).
+- **Patrón de nombre:**  
+  Permite establecer un nombre dinámico para los tests generados a partir de esta plantilla. Se puede utilizar texto fijo combinado con variables entre llaves, que serán sustituidas en tiempo real por sus valores correspondientes.
 
-> **Nota:**
-> Para saber más sobre los argumentos **Titular** y **Delegar** vea la página sobre [propiedad intelectual](propiedad-intelectual)
+  Las variables disponibles son:
 
-#### Realización
+  - `{template}`: nombre de la plantilla.
+  - `{training}`: nombre de la formación relacionada (si se ha indicado).
+  - `{uid}`: nombre del usuario activo en el momento de generar el test.
+  - `{owner}`: nombre de la persona titular.
+  - `{scale}`: nombre de la escala de corrección aplicada.
+  - `{kind}`: tipo de test definido.
+  - `{sequence}`: número de secuencia automática asignado al test.
+  - `{extra}`: campo auxiliar para añadir información adicional en ciertos contextos específicos.
 
-- **Escala de corrección:** 
-- **Tiempo por:** 
-- **Tiempo:** 
-- **Bloquear el tiempo:** 
+  > **Nota:**  
+  > También se aceptan los argumentos de la función [`strftime`](https://docs.python.org/3/library/datetime.html#strftime-and-strptime-format-codes) para formatear fechas, como `%Y` (año), `%m` (mes), `%d` (día), etc.
 
-- **Preámbulo:** 
-- **Descripción:** 
+  > **Nota:**  
+  > Para más información sobre los campos **Titular** y **Delegar**, consulte la sección sobre [propiedad intelectual](propiedad-intelectual).
+
+- **Realización**: (opciones para el frontend)
+
+    - **Escala de corrección:**  
+      Define el sistema de evaluación que se aplicará al test (por ejemplo: puntuación directa, penalización por error, respuestas en blanco, etc.). Esta escala será utilizada al corregir automáticamente los resultados.
+
+    - **Tiempo por:**  
+      Determina si el tiempo asignado al test se calcula **por número de preguntas** o si se establece de forma **fija**.  
+      - Si se selecciona *por número de preguntas*, el campo **Tiempo** definirá los minutos por cada pregunta (por ejemplo: 1 minuto/pregunta).  
+      - Si se elige un valor fijo, el campo **Tiempo** indicará la duración total del test en minutos.
+
+    - **Tiempo:**  
+      Tiempo total asignado al test (en minutos). Su interpretación depende del modo seleccionado en **Tiempo por**.
+
+    - **Bloquear el tiempo:**  
+      Si está activado, no se permitirá modificar el tiempo en el test generado desde la plantilla. Esto asegura que todos los tests derivados mantengan la duración establecida originalmente.
+
+- **Preámbulo:**  
+  Texto introductorio que aparecerá antes del inicio del test. Puede incluir instrucciones, advertencias, contexto o normas para la realización del cuestionario.
+
+- **Descripción:**  
+  Campo libre para añadir información adicional que no será visible directamente durante la ejecución del test, pero que puede ser útil para los responsables del mismo o para futuras ediciones.
 
 ### Opciones
 
 ![Opciones](images/test-template-setup.png)
 
-- **Formación:**
-- **Auto-asignar:**
-- **Incremental:**
-- **Saltar errores:**
+Esta sección incluye parámetros complementarios que definen el comportamiento del sistema al generar tests a partir de la plantilla. Permiten establecer cómo y dónde se generará el test, y qué hacer en caso de errores durante el proceso.
+
+- **Formación:**  
+    Permite asociar la plantilla a una formación (actividad, acción, módulo,...) concreta. Esta vinculación sirve para contextualizar los tests generados y, en algunos casos, completar automáticamente otras propiedades como el nombre (si se usa `{training}` en el patrón).
+
+- **Auto-asignar:**  
+    Si está activado, los tests generados a partir de esta plantilla se asignarán automáticamente a la formación indicada arriba.  
+    Esta opción es útil para automatizar flujos de trabajo y distribuir los tests de forma inmediata.
+
+- **Incremental:**  
+    Indica que la plantilla puede utilizarse en múltiples ocasiones para construir un test de forma excluyendo las preguntas ya empleadas.
+    
+- **Saltar errores:**  
+    Si se activa esta opción, el sistema **continuará generando el test incluso si se encuentra con errores** en algunas líneas de criterio (por ejemplo, si no se encuentran preguntas que cumplan los filtros).  
+    Las líneas fallidas se ignorarán silenciosamente. Si está desactivado, el proceso se interrumpirá al primer error.
+
 
 ## Crear desde programa formativo
 
