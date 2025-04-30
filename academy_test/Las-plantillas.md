@@ -280,6 +280,35 @@ Esta sección incluye parámetros complementarios que definen el comportamiento 
 
 ---
 
+## Crear desde programa formativo
+
+Las plantillas también pueden generarse automáticamente a partir de los temas asociados a una acción formativa concreta. Para ello, basta con pulsar el botón **Plantilla base**, disponible en la vista de lista o kanban de plantillas.
+
+![Plantilla base](images/test-template-based-on-training-button.png)
+
+Al hacerlo, se abrirá un asistente que permite configurar la generación de la plantilla a partir de la estructura del programa formativo.
+
+![Opciones de creación](images/test-template-based-on-training.png)
+
+El asistente solicitará el **Tipo de plantilla:** que determinará cuántas y cómo se añadirán las líneas a la plantilla. Se puede optar por:
+- **Básica**  
+    Se generará una línea de criterios para cada **unidad de competencia** o **módulo de formación**.
+- **Extendida**  
+    Se generará una línea de criterios para cada **tema de test** vinculado a las unidades de competencia.
+
+> La opción extendida permite un mayor grado de segmentación, útil cuando los temas cubren contenidos muy específicos o cuando se necesita un control más preciso sobre los criterios de inclusión de preguntas.
+
+- **Reserva:**  
+  Permite indicar el **número de preguntas de reserva** que se desea añadir. Estas preguntas se seleccionarán aplicando el conjunto de criterios de todas las líneas generadas, usando una lógica **OR** entre línea (es decir, que cumplan cualquiera de las líneas de criterios).
+
+- **Bloque:**  
+  Define el **bloque de test** al cual se asociarán las preguntas de reserva. Esta opción es útil para mantener agrupadas las preguntas extra o generar secciones específicas dentro del test.
+
+Una vez configurados estos parámetros, basta con pulsar **Nueva plantilla** para que el sistema genere automáticamente la estructura inicial.
+
+
+---
+
 ## Modificar
 
 Modificar una plantilla permite actualizar cualquiera de sus atributos: nombre, descripción, líneas de criterios, configuración del test o parámetros de ejecución.
@@ -294,7 +323,21 @@ Al activar el modo edición, podrás:
 - Añadir, modificar o eliminar líneas de criterios.
 - Ajustar las opciones de configuración del test.
 
+> **NOTA**
+> Los atributos y **[criterios](#criterios)** modificables son los mismos explicados en la sección **[Crear](#crear)**.
+
 Recuerda que todos los cambios realizados deben guardarse antes de abandonar el formulario, usando el botón **Guardar** que aparecerá tras activar el modo de edición.
+
+---
+
+## Editar las líneas
+
+El botón **Editar líneas**, ubicado en la parte superior del formulario, muestra las líneas que componen la plantilla actual en vista de lista, de forma que cada una de ellas pueda ser editada cómodamente.
+
+![Editar líneas](images/academy-tets-template-edit-lines.png)
+
+> **NOTA**:
+> También es posible modificar las líneas directamente en el formulario de la plantilla.
 
 ---
 
@@ -324,17 +367,6 @@ La opción **Suprimir** está disponible desde el botón **Acción** que aparece
 
 ---
 
-## Editar las líneas
-
-El botón **Editar líneas**, ubicado en la parte superior del formulario, muestra las líneas que componen la plantilla actual en vista de lista, de forma que cada una de ellas pueda ser editada cómodamente.
-
-![Editar líneas](images/academy-tets-template-edit-lines.png)
-
-> **NOTA**:
-> También es posible modificar las líneas directamente en el formulario de la plantilla.
-
----
-
 ## Crear un test
 
 El botón **Nuevo test**, situado en la parte superior derecha de la vista de formulario de una plantilla, permite generar de forma inmediata un test utilizando las preguntas que cumplan los criterios establecidos en dicha plantilla.
@@ -346,33 +378,4 @@ Una vez pulsado, el sistema seleccionará automáticamente las preguntas del ban
 Los tests generados a partir de una plantilla pueden consultarse fácilmente desde el mismo formulario de la plantilla. Para ello, basta con hacer clic en el botón **Ver tests**, ubicado en la parte superior.
 
 ![Ver tests](images/academy-tets-template-view-tests.png)
-
-
----
-
-## Crear desde programa formativo
-
-Las plantillas también pueden generarse automáticamente a partir de los temas asociados a una acción formativa concreta. Para ello, basta con pulsar el botón **Plantilla base**, disponible en la vista de lista o kanban de plantillas.
-
-![Plantilla base](images/test-template-based-on-training-button.png)
-
-Al hacerlo, se abrirá un asistente que permite configurar la generación de la plantilla a partir de la estructura del programa formativo.
-
-![Opciones de creación](images/test-template-based-on-training.png)
-
-El asistente solicitará el **Tipo de plantilla:** que determinará cuántas y cómo se añadirán las líneas a la plantilla. Se puede optar por:
-- **Básica**  
-    Se generará una línea de criterios para cada **unidad de competencia** o **módulo de formación**.
-- **Extendida**  
-    Se generará una línea de criterios para cada **tema de test** vinculado a las unidades de competencia.
-
-> La opción extendida permite un mayor grado de segmentación, útil cuando los temas cubren contenidos muy específicos o cuando se necesita un control más preciso sobre los criterios de inclusión de preguntas.
-
-- **Reserva:**  
-  Permite indicar el **número de preguntas de reserva** que se desea añadir. Estas preguntas se seleccionarán aplicando el conjunto de criterios de todas las líneas generadas, usando una lógica **OR** entre línea (es decir, que cumplan cualquiera de las líneas de criterios).
-
-- **Bloque:**  
-  Define el **bloque de test** al cual se asociarán las preguntas de reserva. Esta opción es útil para mantener agrupadas las preguntas extra o generar secciones específicas dentro del test.
-
-Una vez configurados estos parámetros, basta con pulsar **Nueva plantilla** para que el sistema genere automáticamente la estructura inicial.
 

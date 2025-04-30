@@ -1,69 +1,77 @@
 ## Uso diario
 
 - [**Las preguntas**](las-preguntas)
-	- [Localizar](las-preguntas#localizar)
-	- [Crear](las-preguntas#crear)
-	- [Modificar](las-preguntas#modificar)
-	- [Editar como texto](las-preguntas#editar-como-texto)
-	- [Estados](las-preguntas#estados)
-	- [Eliminar](las-preguntas#eliminar)
+    - [Localizar](las-preguntas#localizar)
+    - [Crear](las-preguntas#crear)
+    - [Modificar](las-preguntas#modificar)
+    - [Editar como texto](las-preguntas#editar-como-texto)
+    - [Estados](las-preguntas#estados)
+    - [Eliminar](las-preguntas#eliminar)
 - [**Asistente de importación**](asistente-de-importación)
-	- [Paso 1](asistente-de-importación#paso-1)
+    - [Paso 1](asistente-de-importación#paso-1)
     - [Paso 2](asistente-de-importación#paso-2)
 - [**Categorización**](categorización)
-	- [Categorización manual](categorización#categorización-manual)
-	- [Categorización masiva](categorización#categorización-masiva)
-	- [La estructura de la información](categorización#la-estructura-de-la-información)
+    - [Categorización manual](categorización#categorización-manual)
+    - [Categorización masiva](categorización#categorización-masiva)
+    - [La estructura de la información](categorización#la-estructura-de-la-información)
 - [**Los test**](los-test)
-	- [Localizar](los-test#localizar)
-	- [Crear](los-test#crear)
-	- [Modificar](los-test#modificar)
-	- [Importar un conjunto de preguntas](los-test#importar-un-conjunto-de-preguntas)
-	- [Rellenar aleatoriamente](los-test#rellenar-aleatoriamente)
-	- [Archivar y desarchivar](los-test#archivar-y-desarchivar)
-	- [Eliminar](los-test#eliminar)
+    - [Localizar](los-test#localizar)
+    - [Crear](los-test#crear)
+    - [Modificar](los-test#modificar)
+    - [Importar un conjunto de preguntas](los-test#importar-un-conjunto-de-preguntas)
+    - [Rellenar aleatoriamente](los-test#rellenar-aleatoriamente)
+    - [Archivar y desarchivar](los-test#archivar-y-desarchivar)
+    - [Eliminar](los-test#eliminar)
 - [**Las plantillas**](las-plantillas)
-	- Localizar
-	- Crear
-	- Modificar
-	- Archivar/Desarchivar
-	- Eliminar
+    - **Localizar**
+        - ** Vistas**
+        - ** Filtros**
+    - **Crear**
+        - **Criterios**
+        - **Configuración del test**
+        - **Opciones**
+    - **Crear desde programa formativo**
+    - **Modificar**
+    - **Editar las líneas**
+    - **Archivar y desarchivar**
+    - **Eliminar**
+    - **Crear un test**
 - [**Asistente incorporar preguntas**](asistente-para-incorporar-preguntas)
-	- El diálogo
-	- Usar una plantilla existente
-	- Indicar los criterios sobre la marcha
-	
+    - El diálogo
+    - Usar una plantilla existente
+    - Indicar los criterios sobre la marcha
+    
 ## Impugnaciones
 
 - [**Las impugnaciones**](las-impugnaciones)
     - ¿Cómo se generan?
-	- Sus estados
-	- Localizar
-	- Contestar
-	- Cerrar y/o archivar
-	- Eliminar
+    - Sus estados
+    - Localizar
+    - Contestar
+    - Cerrar y/o archivar
+    - Eliminar
 - Directrices en el trato con el alumnado
 
 ## Consideraciones
 
 - [**La estructura de la información**](la-estructura-de-la-información)
-	- [Elementos de clasificación](la-estructura-de-la-información#elementos-de-clasificación)
-		- [Temas y categorías](la-estructura-de-la-información#temas-y-categorías)
-		- [Versiones](la-estructura-de-la-información#nueva-versión)
-		- [Tipología](la-estructura-de-la-información#tipología)
-		- [Dificultad](la-estructura-de-la-información#eificultad)
-		- [Etiquetas](la-estructura-de-la-información#etiquetas)
-	- [Ampliación de la estructura de clasificación](la-estructura-de-la-información#ampliación-de-la-estructura-de-clasificación)
-		- [Nuevos tema](la-estructura-de-la-información#nuevo-tema)
-		- [Nueva versión](la-estructura-de-la-información#solicitud-de-nuevos-temas)
-			- [Procedimiento de incorporación](la-estructura-de-la-información#procedimiento-de-incorporación-de-una-nueva-versión)
+    - [Elementos de clasificación](la-estructura-de-la-información#elementos-de-clasificación)
+        - [Temas y categorías](la-estructura-de-la-información#temas-y-categorías)
+        - [Versiones](la-estructura-de-la-información#nueva-versión)
+        - [Tipología](la-estructura-de-la-información#tipología)
+        - [Dificultad](la-estructura-de-la-información#eificultad)
+        - [Etiquetas](la-estructura-de-la-información#etiquetas)
+    - [Ampliación de la estructura de clasificación](la-estructura-de-la-información#ampliación-de-la-estructura-de-clasificación)
+        - [Nuevos tema](la-estructura-de-la-información#nuevo-tema)
+        - [Nueva versión](la-estructura-de-la-información#solicitud-de-nuevos-temas)
+            - [Procedimiento de incorporación](la-estructura-de-la-información#procedimiento-de-incorporación-de-una-nueva-versión)
 - [**Propiedad intelectual**](propiedad-intelectual)
-	- [Titular](propiedad-intelectual#titular)
-	- [Delegar](propiedad-intelectual#delegar)
-	- [Autoría](propiedad-intelectual#autoría)
+    - [Titular](propiedad-intelectual#titular)
+    - [Delegar](propiedad-intelectual#delegar)
+    - [Autoría](propiedad-intelectual#autoría)
 - [**Mensajería**](Mensajería)
-	- Mensajería interna
-	- Recordatorios de categoriación
-	- Recordatorios de revisión pendiente
-	- Notificacione de impugnación
-	
+    - Mensajería interna
+    - Recordatorios de categoriación
+    - Recordatorios de revisión pendiente
+    - Notificacione de impugnación
+    
