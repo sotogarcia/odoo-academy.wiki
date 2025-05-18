@@ -42,7 +42,7 @@ En dicha página encontrarás un enlace con el texto **Restablecer contraseña**
 
 ![Restablecer contraseña](images/login-reset-password-button.png)
 
-Al hacer clic en ese enlace, serás redirigido al formulario de recuperación de acceso, cuya apariencia es similar a la siguiente:
+Al hacer clic en ese enlace, serás redirigido al formulario de recuperación de acceso `/web/reset_password`, cuya apariencia es similar a la siguiente:
 
 ![Formulario de restablecimiento](images/reset_password.png)
 
