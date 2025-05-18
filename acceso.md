@@ -1,45 +1,56 @@
-Este documento explica cómo acceder a la plataforma Odoo, desde el momento en que se recibe la invitación hasta el procedimiento para restablecer una contraseña en caso de olvido.
+Este documento ofrece una guía paso a paso para acceder a la plataforma Odoo, desde la recepción del correo de invitación hasta las opciones disponibles para recuperar el acceso en caso de haber olvidado la contraseña.
 
 ## Invitación
 
-Un administrador del sistema crea la cuenta de usuario asociándola a la dirección de correo electrónico de la persona interesada. Una vez creada, el usuario recibirá un **correo electrónico de invitación** con un enlace.
+La creación de una nueva cuenta en Odoo debe ser gestionada por un administrador del sistema, quien la asociará a la dirección de correo electrónico de la persona interesada.
 
-Ese enlace permite acceder a una página donde podrá **establecer su contraseña personal**.  
-La contraseña se guarda cifrada, por lo que **nadie más puede conocerla ni recuperarla**.
+Una vez creada la cuenta, se enviará un **correo electrónico de invitación** a la dirección proporcionada. Este mensaje incluirá un enlace que permite acceder a una página donde el usuario podrá **definir su contraseña personal**.
+
+Las contraseñas se almacenan de forma cifrada, por lo que **nadie más puede conocerlas ni recuperarlas**. En caso de pérdida, será necesario restablecerla mediante el procedimiento indicado más adelante.
 
 ### Sobre las contraseñas
 
-Algunos consejos para elegir una buena contraseña:
+A continuación, se ofrecen algunas recomendaciones para crear una contraseña segura:
 
-- Usa al menos 8 caracteres.
+- Utiliza al menos 8 caracteres.
 - Combina letras mayúsculas y minúsculas, números y símbolos.
-- Evita usar información personal (fechas de nacimiento, nombres, etc.).
-- No reutilices contraseñas de otros servicios.
+- Evita datos personales fácilmente identificables, como nombres, fechas de nacimiento o direcciones.
+- No reutilices contraseñas que ya hayas usado en otros servicios.
 
-Se recomienda **cambiar la contraseña al menos cada 6 meses** para mantener la seguridad de la cuenta.
+Para mantener un nivel adecuado de seguridad, se recomienda **cambiar la contraseña al menos cada seis meses**.
 
 ## Iniciar sesión
 
-Para iniciar sesión, visita la dirección correspondiente seguida de `/web/login`.
+Para acceder a la plataforma, visita la dirección correspondiente al sitio web. En la parte superior derecha encontrarás un enlace con el texto **«Identificarse»**, que lleva a la página de inicio de sesión: `/web/login`.
 
-![Iniciar sesión](login.png)
+![Iniciar sesión](images/login.png)
+
+Una vez en la página de inicio de sesión:
 
 1. Introduce tu nombre de usuario (normalmente, tu dirección de correo electrónico).
 2. Escribe tu contraseña.
-3. Haz clic en **Iniciar sesión**.
+3. Haz clic en **Iniciar Sesión**.
+
+Tras iniciar sesión, serás **redirigido automáticamente a la página de inicio** asociada a tu cuenta de usuario.
+
 
 ## Restablecer la contraseña
 
-En la misma página de inicio de sesión existe un enlace llamado **¿Olvidaste tu contraseña?**, que lleva al formulario de restablecimiento:
+En la misma página de inicio de sesión encontrarás un enlace llamado **Restablecer contraseña**, que lleva al formulario de recuperación de acceso:
 
-![Restablecer la contraseña](reset_password.png)
+![Restablecer la contraseña](images/reset_password.png)
 
 Una vez allí:
 
 1. Introduce la dirección de correo electrónico asociada a tu cuenta de Odoo.
-2. Recibirás un **correo electrónico con un enlace** para restablecer la contraseña.
-3. Ese enlace es de **un solo uso** y **no sirve para iniciar sesión posteriormente**. Solo se utiliza para establecer una nueva contraseña.
+2. Recibirás un **correo electrónico con instrucciones** para restablecer tu contraseña, que incluirá un enlace directo al formulario de establecimiento de nueva contraseña.
 
----
+Al hacer clic en el enlace recibido, accederás a un formulario como el siguiente:
 
-Si tienes problemas para acceder, ponte en contacto con el administrador del sistema.
+![Establecer la contraseña nueva](images/set-new-password.png)
+
+Allí podrás introducir una nueva contraseña y confirmarla.
+
+> **NOTA:** El enlace para restablecer la contraseña es de **uso único** y **no permite iniciar sesión directamente**. Solo sirve para establecer una nueva contraseña válida.
+
+
