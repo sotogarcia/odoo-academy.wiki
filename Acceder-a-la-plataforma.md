@@ -36,25 +36,41 @@ Tras iniciar sesión, serás **redirigido automáticamente a la página de inici
 
 ## Restablecer la contraseña
 
-En la misma página de inicio de sesión encontrarás un enlace llamado **Restablecer contraseña**.
+Si has olvidado tu contraseña o no puedes acceder a tu cuenta, puedes restablecerla fácilmente desde la página de inicio de sesión.
 
-![Restablecer cotnraseña](images/login-reset-password-button.png)
+En dicha página encontrarás un enlace con el texto **Restablecer contraseña**, ubicado debajo del botón de inicio de sesión.
 
-Pulsar sobre ese enlace te redireccionará hacia el formulario de recuperación de acceso, el cual tiene una apariencia similar a la siguiente:
+![Restablecer contraseña](images/login-reset-password-button.png)
+
+Al hacer clic en ese enlace, serás redirigido al formulario de recuperación de acceso, cuya apariencia es similar a la siguiente:
 
 ![Formulario de restablecimiento](images/reset_password.png)
 
-Una vez en el formulario de restablecimiento:
+En esta página:
 
 1. Introduce la dirección de correo electrónico **asociada a tu cuenta de Odoo**.
-2. Recibirás un **correo electrónico con instrucciones** para restablecer tu contraseña, que incluirá un enlace directo al formulario de establecimiento de nueva contraseña.
+2. Haz clic en **Confirmar**.  
+   En unos instantes recibirás un **correo electrónico con un enlace y las instrucciones necesarias** para continuar con el proceso.
 
-Al hacer clic en el enlace recibido por correo, accederás a un formulario como el siguiente:
+Ese enlace te llevará directamente a un formulario donde podrás establecer una nueva contraseña:
 
 ![Establecer la contraseña nueva](images/set-new-password.png)
 
-En él podrás introducir una nueva contraseña y confirmarla.
+En este formulario deberás:
 
-> **NOTA:** El enlace para restablecer la contraseña es de **uso único** y **no permite iniciar sesión directamente**. Solo sirve para establecer una nueva contraseña válida.
+- Confirmar tu dirección de correo electrónico (que ya vendrá pre-rellenada),
+- Introducir la nueva contraseña,
+- Confirmarla nuevamente escribiéndola por segunda vez,
+- Y hacer clic en **Confirmar** para finalizar el proceso.
+
+> **NOTAS IMPORTANTES:**
+>
+> - El enlace para restablecer la contraseña es **de un solo uso** y tiene una validez limitada en el tiempo.
+> - No puede usarse para iniciar sesión directamente; su única función es permitirte definir una nueva contraseña.
+> - Si en el futuro vuelves a olvidar tu contraseña, puedes repetir este mismo procedimiento cuantas veces sea necesario.
+> - Si no recibes el correo de restablecimiento, revisa tu carpeta de **correo no deseado (spam)** o contacta con el administrador del sistema para obtener asistencia.
+
+Este mecanismo es la única forma disponible para recuperar el acceso a tu cuenta en caso de olvidar la contraseña, ya que Odoo **no almacena las contraseñas en texto plano** y nadie —ni siquiera los administradores— puede consultarlas ni recuperarlas manualmente.
+
 
 
